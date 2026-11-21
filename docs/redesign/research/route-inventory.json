@@ -1,0 +1,3414 @@
+{
+  "generated_utc": "2026-11-16T22:03:23.810859+00:00",
+  "repo_root": "C:\\Users\\ah_an\\OneDrive\\Desktop\\insightgaps\\insightgaps.github.io",
+  "audit_findings": {
+    "search_pagefind": {
+      "search_page_refs": [
+        "/_pagefind/pagefind-ui.css",
+        "/_pagefind/pagefind-ui.js"
+      ],
+      "repo_bundle_dir": "pagefind/ (no underscore)",
+      "pagefind_index_present": false,
+      "package_json": false,
+      "note": "search/index.html loads /_pagefind/* (404 live); repo ships /pagefind/*; no index fragments; npm run search:index cannot run (no package.json)"
+    },
+    "analysis_nav_404": [
+      {
+        "group": "nav",
+        "href": "/analysis/"
+      },
+      {
+        "group": "footer_nav",
+        "href": "/analysis/"
+      }
+    ],
+    "trust_route_duplication": {
+      "root_vs_trust_sha256": {
+        "corrections/index.html": "3733b482b27a14f3b85861b6631ab7d2f0ab499372e90a38db5bbd05f2bde3d2",
+        "trust/corrections/index.html": "3733b482b27a14f3b85861b6631ab7d2f0ab499372e90a38db5bbd05f2bde3d2",
+        "methodology/index.html": "d2875eb596d4b572b0ba1b5d254a7ee45458241690199af1163bfb5f4550bd71",
+        "trust/methodology/index.html": "d2875eb596d4b572b0ba1b5d254a7ee45458241690199af1163bfb5f4550bd71"
+      },
+      "note": "trust/corrections+trust/methodology are byte-identical to root copies; canonicals point at root paths"
+    },
+    "nojs_cinematic_scenes": {
+      "investigations/blood-routes/index.html": {
+        "active_initial": 1,
+        "inactive_initial": 4,
+        "noscript_fallback": false
+      },
+      "investigations/the-lead-belt/index.html": {
+        "active_initial": 1,
+        "inactive_initial": 4,
+        "noscript_fallback": false
+      },
+      "investigations/the-missing-variable/index.html": {
+        "active_initial": 1,
+        "inactive_initial": 4,
+        "noscript_fallback": false
+      },
+      "investigations/the-impunity-machine/index.html": {
+        "active_initial": 1,
+        "inactive_initial": 4,
+        "noscript_fallback": false
+      }
+    },
+    "legacy_alt_routes_indexable": [
+      "investigations/blood-routes-best/index.html",
+      "investigations/the-impunity-machine-best/index.html",
+      "investigations/the-lead-belt-best/index.html"
+    ],
+    "theme_toggle_orphan": {
+      "referenced_by": [],
+      "file": "theme-toggle.js (tracked at root)"
+    },
+    "contact_mechanism": {
+      "forms": 0,
+      "mailto": false,
+      "note": "text-only email in prose; no form, no backend, no mailto link"
+    },
+    "unlinked_public_routes": [
+      "investigations/blood-routes-best/index.html",
+      "investigations/blood-routes-story/index.html",
+      "investigations/blood-routes-v2/index.html",
+      "investigations/the-impunity-machine-best/index.html",
+      "investigations/the-impunity-machine-v2/index.html",
+      "investigations/the-impunity-machine/detailed/index.html",
+      "investigations/the-impunity-machine/tracker/index.html",
+      "investigations/the-lead-belt-best/index.html",
+      "investigations/the-lead-belt-v2/index.html",
+      "investigations/the-lead-belt/methodology/index.html",
+      "privacy/index.html"
+    ],
+    "hosting_metadata_conflict": {
+      "site_json_hosting_note": "Static site deployed via Cloudflare Pages. No runtime infrastructure.",
+      "wrangler_toml": "Cloudflare Pages (git-integrated)",
+      "deployment_lock": "GitHub Pages root, CNAME www.insightgaps.com (per docs/publication/PRODUCTION_DEPLOYMENT_LOCK.md)",
+      "cname": "www.insightgaps.com"
+    },
+    "evidence_owner_held_datasets": {
+      "build_script_known_missing": [
+        "BD-INV-002_Master_Evidence_File.xlsx",
+        "BD-INV-003_LeadBelt_MasterDataset_v5.csv",
+        "BD-INV-003_LeadBelt_MasterDataset_v5.xlsx",
+        "PP-ANA-001_PropertyPreservation_MasterDataset.xlsx"
+      ],
+      "note": "absent from repo by design (owner-held); replication command in lead-belt methodology cites one"
+    }
+  },
+  "counts": {
+    "total_tracked_files": 452,
+    "public_html_routes": 33,
+    "public_assets": 125,
+    "protected_files": 193,
+    "protected_html": 157,
+    "excluded_files": 101,
+    "sitemap_urls": 38,
+    "broken_local_ref_pages": 1
+  },
+  "exclusions": [
+    "docs/README.md",
+    "docs/WEBSITE_BLUEPRINT.md",
+    "docs/archive/README.md",
+    "docs/archive/sessions/ANTIGRAVITY.md",
+    "docs/archive/sessions/EXECUTION_STATUS_2026-09-03.md",
+    "docs/archive/sessions/OWNER_DECISIONS_REQUIRED.md",
+    "docs/archive/sessions/OWNER_DECISION_PACKET.md",
+    "docs/archive/sessions/PHASE5_FINAL_EXECUTION_REPORT.md",
+    "docs/archive/sessions/PHASE6_FINAL_PUBLICATION_REPORT.md",
+    "docs/archive/sessions/PREPARED_CHANGES.md",
+    "docs/archive/sessions/REPORT_AUDIT_HANDOFF.md",
+    "docs/archive/sessions/REPORT_AUDIT_HANDOFF_NEXT_PHASE.md",
+    "docs/archive/sessions/REPORT_AUDIT_INPUT_REQUIREMENTS.md",
+    "docs/archive/sessions/REPORT_FORENSIC_AUDIT_PHASE_3.md",
+    "docs/archive/sessions/REPORT_IMPLEMENTATION_COMPLETION.md",
+    "docs/archive/sessions/REPORT_IMPLEMENTATION_REPORT.md",
+    "docs/archive/sessions/REPORT_QA_REPORT.md",
+    "docs/archive/sessions/REPORT_SEO_AUDIT.md",
+    "docs/archive/sessions/REPORT_SYSTEM_ARCHITECTURE_PHASE_3.md",
+    "docs/archive/sessions/REPORT_VISUALIZATION_STRATEGY.md",
+    "docs/archive/sessions/WEBSITE_EXECUTION_COMPLETION_REPORT.md",
+    "docs/governance/03-content-architecture.md",
+    "docs/governance/04-content-schema.md",
+    "docs/governance/04a-design-tokens.md",
+    "docs/governance/04b-component-rules.md",
+    "docs/governance/04c-page-specs.md",
+    "docs/governance/04d-template-specs.md",
+    "docs/governance/06-ai-workflow.md",
+    "docs/governance/07-insightgaps-os.md",
+    "docs/governance/08-negative-rules.md",
+    "docs/governance/09-data-standards.md",
+    "docs/governance/10-editorial-tone-standards.md",
+    "docs/governance/README.md",
+    "docs/office/README.md",
+    "docs/office/agents/01-topic-scout.md",
+    "docs/office/agents/02-researcher.md",
+    "docs/office/agents/03-data-analyst.md",
+    "docs/office/agents/04-fact-checker-bulletproofer.md",
+    "docs/office/agents/05-visual-designer.md",
+    "docs/office/agents/06-ui-designer.md",
+    "docs/office/agents/07-editor.md",
+    "docs/office/agents/08-seo-discovery.md",
+    "docs/office/agents/09-publisher.md",
+    "docs/office/agents/10-corrections-impact-tracker.md",
+    "docs/office/design-system/README.md",
+    "docs/office/design-system/components.md",
+    "docs/office/design-system/templates/page-archive.html",
+    "docs/office/design-system/templates/page-corrections.html",
+    "docs/office/design-system/templates/page-evidence.html",
+    "docs/office/design-system/templates/page-home.html",
+    "docs/office/design-system/templates/page-investigation.html",
+    "docs/office/design-system/templates/page-methodology.html",
+    "docs/office/design-system/templates/page-search.html",
+    "docs/office/design-system/templates/page-topic-intake.html",
+    "docs/office/story/the-missing-variable/story-spine.md",
+    "docs/office/templates/chart-spec.md",
+    "docs/office/templates/correction-entry-template.md",
+    "docs/office/templates/data-dictionary-and-cleaning-spec.md",
+    "docs/office/templates/evidence-appendix-template.html",
+    "docs/office/templates/fact-check-bulletproof-matrix.md",
+    "docs/office/templates/impact-log-template.md",
+    "docs/office/templates/research-plan.md",
+    "docs/office/templates/short-investigation-template.html",
+    "docs/office/templates/topic-intake-memo.md",
+    "docs/office/workflow/01-idea-intake.md",
+    "docs/office/workflow/02-research-planning.md",
+    "docs/office/workflow/03-dataset-build-and-clean.md",
+    "docs/office/workflow/04-independent-verification.md",
+    "docs/office/workflow/05-visual-and-chart-production.md",
+    "docs/office/workflow/06-short-story-drafting.md",
+    "docs/office/workflow/07-editing-and-refinement.md",
+    "docs/office/workflow/08-seo-and-schema-markup.md",
+    "docs/office/workflow/09-pre-publication-audit-and-publish.md",
+    "docs/office/workflow/10-corrections-and-impact-tracking.md",
+    "docs/office/workflow/handoff-protocol.md",
+    "docs/phase3/VISUAL_RESEARCH_NOTES.md",
+    "docs/publication/IMPUNITY_MACHINE_ARCHITECTURE_RECOMMENDATION.md",
+    "docs/publication/IMPUNITY_MACHINE_ASSET_INVENTORY.md",
+    "docs/publication/IMPUNITY_MACHINE_CLAIM_INVENTORY.md",
+    "docs/publication/IMPUNITY_MACHINE_DATA_AUDIT.md",
+    "docs/publication/IMPUNITY_MACHINE_IMPLEMENTATION_REPORT.md",
+    "docs/publication/IMPUNITY_MACHINE_METHOD_RECONSTRUCTION.md",
+    "docs/publication/IMPUNITY_MACHINE_WEBSITE_UPGRADE_PLAN.md",
+    "docs/publication/LEAD_BELT_RELEASE_CHECKLIST.md",
+    "docs/publication/LEAD_BELT_WEBSITE_UPGRADE_PLAN.md",
+    "docs/publication/PRODUCTION_DEPLOYMENT_LOCK.md",
+    "docs/rules-and-methods.md",
+    "docs/runbook.md",
+    "docs/topic-ideas-generator.md",
+    "scripts/build.py",
+    "scripts/bureau.py",
+    "scripts/sync_root.py",
+    "scripts/validate.py",
+    "templates/archive.html",
+    "templates/base.html",
+    "templates/home.html",
+    "templates/listing.html",
+    "templates/macros.html",
+    "templates/standard.html",
+    "tests/parity_check.py",
+    "tests/test_validate.py"
+  ],
+  "routes": [
+    {
+      "path": "404.html",
+      "title": "Page Not Found — Insight Gaps Bureau",
+      "canonical": null,
+      "h1": [
+        "This page does not exist, or it has moved."
+      ],
+      "meta": {
+        "viewport": "width=device-width, initial-scale=1.0",
+        "description": "Independent forensic data journalism from Dhaka, Bangladesh.",
+        "theme-color": "#16130f",
+        "twitter:card": "summary_large_image",
+        "twitter:image": "https://www.insightgaps.com/assets/img/og-image.png",
+        "twitter:image:alt": "Insight Gaps Bureau wordmark: Evidence before narrative. Wordmark only, not a photograph.",
+        "twitter:title": "Page Not Found",
+        "twitter:description": "Independent forensic data journalism from Dhaka, Bangladesh."
+      },
+      "og": {
+        "og:type": "website",
+        "og:site_name": "Insight Gaps Bureau",
+        "og:title": "Page Not Found",
+        "og:description": "Independent forensic data journalism from Dhaka, Bangladesh.",
+        "og:url": "https://www.insightgaps.com/404.html",
+        "og:image": "https://www.insightgaps.com/assets/img/og-image.png",
+        "og:image:width": "1200",
+        "og:image:height": "630",
+        "og:image:alt": "Insight Gaps Bureau wordmark: Evidence before narrative. Independent forensic data journalism from Dhaka. Wordmark only, not a photograph and not chart data."
+      },
+      "css": [
+        "/assets/css/style.css"
+      ],
+      "js": [],
+      "inline_js": true,
+      "forms": [],
+      "meta_refresh": null,
+      "local_refs": [
+        "/",
+        "/about/",
+        "/about/#funding",
+        "/archive/",
+        "/assets/css/style.css",
+        "/contact/",
+        "/corrections/",
+        "/evidence/",
+        "/feed.xml",
+        "/investigations/",
+        "/methodology/",
+        "/methodology/#ethics",
+        "/methodology/#verification",
+        "/search/"
+      ],
+      "external_links": [],
+      "fetches": [],
+      "pagefind": false,
+      "zero_state_markers": [],
+      "broken_local_refs": [],
+      "type": "error-404",
+      "uri": "/404.html",
+      "expected_canonical": "https://www.insightgaps.com/404.html",
+      "canonical_mismatch": false,
+      "og_image_absolute": true,
+      "noindex": false
+    },
+    {
+      "path": "about/index.html",
+      "title": "About the Bureau — Insight Gaps Bureau",
+      "canonical": "https://www.insightgaps.com/about/",
+      "h1": [
+        "About the Bureau"
+      ],
+      "meta": {
+        "viewport": "width=device-width, initial-scale=1.0",
+        "description": "About the Insight Gaps Bureau: independent forensic data journalism from Dhaka, Bangladesh. Accountability investigations built entirely from public official records.",
+        "theme-color": "#16130f",
+        "twitter:card": "summary_large_image",
+        "twitter:image": "https://www.insightgaps.com/assets/img/og-image.png",
+        "twitter:title": "About the Bureau — Insight Gaps Bureau",
+        "twitter:description": "About the Insight Gaps Bureau: independent forensic data journalism from Dhaka, Bangladesh."
+      },
+      "og": {
+        "og:type": "website",
+        "og:site_name": "Insight Gaps Bureau",
+        "og:title": "About the Bureau — Insight Gaps Bureau",
+        "og:description": "About the Insight Gaps Bureau: independent forensic data journalism from Dhaka, Bangladesh. Accountability investigations built entirely from public official records.",
+        "og:url": "https://www.insightgaps.com/about/",
+        "og:image": "https://www.insightgaps.com/assets/img/og-image.png",
+        "og:image:width": "1200",
+        "og:image:height": "630",
+        "og:image:alt": "Insight Gaps Bureau wordmark: Evidence before narrative. Independent forensic data journalism from Dhaka."
+      },
+      "css": [
+        "/assets/css/style.css"
+      ],
+      "js": [],
+      "inline_js": true,
+      "forms": [],
+      "meta_refresh": null,
+      "local_refs": [
+        "/",
+        "/about/",
+        "/about/#funding",
+        "/archive/",
+        "/assets/css/style.css",
+        "/contact/",
+        "/corrections/",
+        "/evidence/",
+        "/feed.xml",
+        "/investigations/",
+        "/investigations/blood-routes/",
+        "/investigations/the-impunity-machine/",
+        "/investigations/the-lead-belt/",
+        "/methodology/",
+        "/methodology/#ethics",
+        "/methodology/#verification",
+        "/search/"
+      ],
+      "external_links": [],
+      "fetches": [],
+      "pagefind": false,
+      "zero_state_markers": [],
+      "broken_local_refs": [],
+      "type": "about",
+      "uri": "/about/",
+      "expected_canonical": "https://www.insightgaps.com/about/",
+      "canonical_mismatch": false,
+      "og_image_absolute": true,
+      "noindex": false
+    },
+    {
+      "path": "archive/index.html",
+      "title": "Archive — Insight Gaps Bureau",
+      "canonical": "https://www.insightgaps.com/archive/",
+      "h1": [
+        "Archive"
+      ],
+      "meta": {
+        "viewport": "width=device-width, initial-scale=1.0",
+        "description": "Archive of published investigations from the Insight Gaps Bureau.",
+        "theme-color": "#16130f",
+        "twitter:card": "summary_large_image",
+        "twitter:image": "https://www.insightgaps.com/assets/img/og-image.png",
+        "twitter:title": "Archive — Insight Gaps Bureau",
+        "twitter:description": "Archive of published investigations."
+      },
+      "og": {
+        "og:type": "website",
+        "og:site_name": "Insight Gaps Bureau",
+        "og:title": "Archive — Insight Gaps Bureau",
+        "og:description": "Archive of published investigations from the Insight Gaps Bureau.",
+        "og:url": "https://www.insightgaps.com/archive/",
+        "og:image": "https://www.insightgaps.com/assets/img/og-image.png",
+        "og:image:width": "1200",
+        "og:image:height": "630",
+        "og:image:alt": "Insight Gaps Bureau wordmark: Evidence before narrative."
+      },
+      "css": [
+        "/assets/css/style.css"
+      ],
+      "js": [],
+      "inline_js": true,
+      "forms": [],
+      "meta_refresh": null,
+      "local_refs": [
+        "/",
+        "/about/",
+        "/about/#funding",
+        "/archive/",
+        "/assets/css/style.css",
+        "/corrections/",
+        "/evidence/",
+        "/feed.xml",
+        "/in-progress/",
+        "/investigations/",
+        "/investigations/blood-routes/",
+        "/investigations/the-impunity-machine/",
+        "/investigations/the-lead-belt/",
+        "/methodology/",
+        "/methodology/#ethics",
+        "/methodology/#verification",
+        "/search/"
+      ],
+      "external_links": [],
+      "fetches": [],
+      "pagefind": false,
+      "zero_state_markers": [],
+      "broken_local_refs": [],
+      "type": "archive",
+      "uri": "/archive/",
+      "expected_canonical": "https://www.insightgaps.com/archive/",
+      "canonical_mismatch": false,
+      "og_image_absolute": true,
+      "noindex": false
+    },
+    {
+      "path": "contact/index.html",
+      "title": "Contact — Insight Gaps Bureau",
+      "canonical": "https://www.insightgaps.com/contact/",
+      "h1": [
+        "Contact"
+      ],
+      "meta": {
+        "viewport": "width=device-width, initial-scale=1.0",
+        "description": "Contact the Insight Gaps Bureau, submit a tip, or report a correction.",
+        "theme-color": "#16130f",
+        "twitter:card": "summary_large_image",
+        "twitter:image": "https://www.insightgaps.com/assets/img/og-image.png",
+        "twitter:image:alt": "Insight Gaps Bureau wordmark: Evidence before narrative. Wordmark only, not a photograph.",
+        "twitter:title": "Contact",
+        "twitter:description": "Contact the Insight Gaps Bureau, submit a tip, or report a correction."
+      },
+      "og": {
+        "og:type": "website",
+        "og:site_name": "Insight Gaps Bureau",
+        "og:title": "Contact",
+        "og:description": "Contact the Insight Gaps Bureau, submit a tip, or report a correction.",
+        "og:url": "https://www.insightgaps.com/contact/",
+        "og:image": "https://www.insightgaps.com/assets/img/og-image.png",
+        "og:image:width": "1200",
+        "og:image:height": "630",
+        "og:image:alt": "Insight Gaps Bureau wordmark: Evidence before narrative. Independent forensic data journalism from Dhaka. Wordmark only, not a photograph and not chart data."
+      },
+      "css": [
+        "/assets/css/style.css"
+      ],
+      "js": [],
+      "inline_js": true,
+      "forms": [],
+      "meta_refresh": null,
+      "local_refs": [
+        "/",
+        "/about/",
+        "/about/#funding",
+        "/archive/",
+        "/assets/css/style.css",
+        "/corrections/",
+        "/evidence/",
+        "/feed.xml",
+        "/investigations/",
+        "/methodology/",
+        "/methodology/#ethics",
+        "/methodology/#verification",
+        "/search/",
+        "/trust/corrections/"
+      ],
+      "external_links": [],
+      "fetches": [],
+      "pagefind": false,
+      "zero_state_markers": [],
+      "broken_local_refs": [],
+      "type": "contact",
+      "uri": "/contact/",
+      "expected_canonical": "https://www.insightgaps.com/contact/",
+      "canonical_mismatch": false,
+      "og_image_absolute": true,
+      "noindex": false
+    },
+    {
+      "path": "corrections/index.html",
+      "title": "Corrections Policy &amp; Public Log — Insight Gaps Bureau",
+      "canonical": "https://www.insightgaps.com/corrections/",
+      "h1": [
+        "Corrections Policy &amp; Log"
+      ],
+      "meta": {
+        "viewport": "width=device-width, initial-scale=1.0",
+        "description": "Permanent, append-only corrections log of Insight Gaps Bureau. Every revision is dated, documented on the story, and preserved here.",
+        "theme-color": "#16130f",
+        "twitter:card": "summary_large_image",
+        "twitter:image": "https://www.insightgaps.com/assets/img/og-image.png",
+        "twitter:title": "Corrections Policy &amp; Public Log — Insight Gaps Bureau",
+        "twitter:description": "Permanent, append-only corrections log of Insight Gaps Bureau."
+      },
+      "og": {
+        "og:type": "website",
+        "og:site_name": "Insight Gaps Bureau",
+        "og:title": "Corrections Policy &amp; Public Log — Insight Gaps Bureau",
+        "og:description": "Permanent, append-only corrections log of Insight Gaps Bureau. Every revision is dated, documented on the story, and preserved here.",
+        "og:url": "https://www.insightgaps.com/corrections/",
+        "og:image": "https://www.insightgaps.com/assets/img/og-image.png",
+        "og:image:width": "1200",
+        "og:image:height": "630",
+        "og:image:alt": "Insight Gaps Bureau wordmark: Evidence before narrative. Independent forensic data journalism from Dhaka."
+      },
+      "css": [
+        "/assets/css/style.css"
+      ],
+      "js": [],
+      "inline_js": true,
+      "forms": [],
+      "meta_refresh": null,
+      "local_refs": [
+        "/",
+        "/about/",
+        "/about/#funding",
+        "/archive/",
+        "/assets/css/style.css",
+        "/contact/",
+        "/corrections/",
+        "/evidence/",
+        "/feed.xml",
+        "/investigations/",
+        "/methodology/",
+        "/methodology/#ethics",
+        "/methodology/#verification",
+        "/search/"
+      ],
+      "external_links": [],
+      "fetches": [],
+      "pagefind": false,
+      "zero_state_markers": [],
+      "broken_local_refs": [],
+      "type": "corrections",
+      "uri": "/corrections/",
+      "expected_canonical": "https://www.insightgaps.com/corrections/",
+      "canonical_mismatch": false,
+      "og_image_absolute": true,
+      "noindex": false
+    },
+    {
+      "path": "evidence/index.html",
+      "title": "Evidence and data — Insight Gaps Bureau",
+      "canonical": "https://www.insightgaps.com/evidence/",
+      "h1": [
+        "Evidence and data"
+      ],
+      "meta": {
+        "viewport": "width=device-width, initial-scale=1.0",
+        "description": "Public evidence packages, datasets, and source documentation for published investigations.",
+        "theme-color": "#16130f",
+        "twitter:card": "summary_large_image",
+        "twitter:image": "https://www.insightgaps.com/assets/img/og-image.png",
+        "twitter:image:alt": "Insight Gaps Bureau wordmark: Evidence before narrative. Wordmark only, not a photograph.",
+        "twitter:title": "Evidence and data",
+        "twitter:description": "Public evidence packages, datasets, and source documentation for published investigations."
+      },
+      "og": {
+        "og:type": "website",
+        "og:site_name": "Insight Gaps Bureau",
+        "og:title": "Evidence and data",
+        "og:description": "Public evidence packages, datasets, and source documentation for published investigations.",
+        "og:url": "https://www.insightgaps.com/evidence/",
+        "og:image": "https://www.insightgaps.com/assets/img/og-image.png",
+        "og:image:width": "1200",
+        "og:image:height": "630",
+        "og:image:alt": "Insight Gaps Bureau wordmark: Evidence before narrative. Independent forensic data journalism from Dhaka. Wordmark only, not a photograph and not chart data."
+      },
+      "css": [
+        "/assets/css/style.css"
+      ],
+      "js": [],
+      "inline_js": true,
+      "forms": [],
+      "meta_refresh": null,
+      "local_refs": [
+        "/",
+        "/about/",
+        "/about/#funding",
+        "/archive/",
+        "/assets/css/style.css",
+        "/corrections/",
+        "/data/BD-INV-001.csv",
+        "/data/BD-INV-002.csv",
+        "/data/BD-INV-003.csv",
+        "/evidence/",
+        "/feed.xml",
+        "/investigations/",
+        "/investigations/blood-routes/",
+        "/investigations/the-impunity-machine/",
+        "/investigations/the-lead-belt/",
+        "/methodology/",
+        "/methodology/#ethics",
+        "/methodology/#verification",
+        "/search/"
+      ],
+      "external_links": [],
+      "fetches": [],
+      "pagefind": false,
+      "zero_state_markers": [],
+      "broken_local_refs": [],
+      "type": "evidence",
+      "uri": "/evidence/",
+      "expected_canonical": "https://www.insightgaps.com/evidence/",
+      "canonical_mismatch": false,
+      "og_image_absolute": true,
+      "noindex": false
+    },
+    {
+      "path": "in-progress/index.html",
+      "title": "In progress — Insight Gaps Bureau",
+      "canonical": "https://www.insightgaps.com/in-progress/",
+      "h1": [
+        "Reporting in progress — no findings yet"
+      ],
+      "meta": {
+        "viewport": "width=device-width, initial-scale=1.0",
+        "description": "Reporting in progress — no findings yet.",
+        "theme-color": "#16130f",
+        "robots": "noindex, nofollow",
+        "twitter:card": "summary_large_image",
+        "twitter:image": "https://www.insightgaps.com/assets/img/og-image.png",
+        "twitter:image:alt": "Insight Gaps Bureau wordmark: Evidence before narrative. Wordmark only, not a photograph.",
+        "twitter:title": "In progress",
+        "twitter:description": "Reporting in progress — no findings yet."
+      },
+      "og": {
+        "og:type": "website",
+        "og:site_name": "Insight Gaps Bureau",
+        "og:title": "In progress",
+        "og:description": "Reporting in progress — no findings yet.",
+        "og:url": "https://www.insightgaps.com/in-progress/",
+        "og:image": "https://www.insightgaps.com/assets/img/og-image.png",
+        "og:image:width": "1200",
+        "og:image:height": "630",
+        "og:image:alt": "Insight Gaps Bureau wordmark: Evidence before narrative. Independent forensic data journalism from Dhaka. Wordmark only, not a photograph and not chart data."
+      },
+      "css": [
+        "/assets/css/style.css"
+      ],
+      "js": [],
+      "inline_js": true,
+      "forms": [],
+      "meta_refresh": null,
+      "local_refs": [
+        "/",
+        "/about/",
+        "/about/#funding",
+        "/archive/",
+        "/assets/css/style.css",
+        "/corrections/",
+        "/evidence/",
+        "/feed.xml",
+        "/investigations/",
+        "/methodology/",
+        "/methodology/#ethics",
+        "/methodology/#verification",
+        "/search/"
+      ],
+      "external_links": [],
+      "fetches": [],
+      "pagefind": false,
+      "zero_state_markers": [],
+      "broken_local_refs": [],
+      "type": "in-progress",
+      "uri": "/in-progress/",
+      "expected_canonical": "https://www.insightgaps.com/in-progress/",
+      "canonical_mismatch": false,
+      "og_image_absolute": true,
+      "noindex": true
+    },
+    {
+      "path": "index.html",
+      "title": "Forensic Data Journalism from Dhaka — Insight Gaps Bureau",
+      "canonical": "https://www.insightgaps.com/",
+      "h1": [
+        "Evidence before narrative."
+      ],
+      "meta": {
+        "viewport": "width=device-width, initial-scale=1.0",
+        "description": "Independent forensic data journalism from Dhaka, Bangladesh. Investigations into contamination, institutional failure, and accountability gaps.",
+        "theme-color": "#16130f",
+        "twitter:card": "summary_large_image",
+        "twitter:image": "https://www.insightgaps.com/assets/img/og-image.png",
+        "twitter:title": "Forensic Data Journalism from Dhaka",
+        "twitter:description": "Independent forensic data journalism from Dhaka, Bangladesh."
+      },
+      "og": {
+        "og:type": "website",
+        "og:site_name": "Insight Gaps Bureau",
+        "og:title": "Forensic Data Journalism from Dhaka",
+        "og:description": "Independent forensic data journalism from Dhaka, Bangladesh. Investigations into contamination, institutional failure, and accountability gaps.",
+        "og:url": "https://www.insightgaps.com/",
+        "og:image": "https://www.insightgaps.com/assets/img/og-image.png",
+        "og:image:width": "1200",
+        "og:image:height": "630",
+        "og:image:alt": "Insight Gaps Bureau wordmark: Evidence before narrative. Independent forensic data journalism from Dhaka."
+      },
+      "css": [
+        "/assets/css/style.css"
+      ],
+      "js": [],
+      "inline_js": true,
+      "forms": [],
+      "meta_refresh": null,
+      "local_refs": [
+        "/",
+        "/about/",
+        "/about/#funding",
+        "/analysis/property-preservation/",
+        "/archive/",
+        "/assets/css/style.css",
+        "/assets/img/charts/blood-gap.svg",
+        "/assets/img/charts/impunity-rates.svg",
+        "/assets/img/charts/lead-exceedance.svg",
+        "/assets/img/hero-insightgaps-overview.svg",
+        "/corrections/",
+        "/evidence/",
+        "/feed.xml",
+        "/in-progress/",
+        "/investigations/",
+        "/investigations/blood-routes/",
+        "/investigations/the-impunity-machine/",
+        "/investigations/the-lead-belt/",
+        "/methodology/",
+        "/methodology/#ethics",
+        "/methodology/#verification",
+        "/preservation/",
+        "/search/"
+      ],
+      "external_links": [],
+      "fetches": [],
+      "pagefind": false,
+      "zero_state_markers": [],
+      "broken_local_refs": [],
+      "type": "home",
+      "uri": "/",
+      "expected_canonical": "https://www.insightgaps.com/",
+      "canonical_mismatch": false,
+      "og_image_absolute": true,
+      "noindex": false
+    },
+    {
+      "path": "investigations/blood-routes-best/index.html",
+      "title": "Blood Routes — Insight Gaps Bureau",
+      "canonical": "https://www.insightgaps.com/investigations/blood-routes-best/",
+      "h1": [
+        "Blood Routes, Told Again"
+      ],
+      "meta": {
+        "viewport": "width=device-width, initial-scale=1.0",
+        "description": "Blood Routes, best combined version: Bangladesh road deaths at six times the official count, the joma contract, the Phoenix pattern, and four unpublished datasets. Claims 7/7, gaps flagged.",
+        "theme-color": "#16130f",
+        "twitter:card": "summary_large_image",
+        "twitter:image": "https://www.insightgaps.com/assets/img/og-image.png",
+        "twitter:image:alt": "Insight Gaps Bureau wordmark: Evidence before narrative. Wordmark only, not a photograph.",
+        "twitter:title": "Blood Routes",
+        "twitter:description": "Blood Routes, best combined version: Bangladesh road deaths at six times the official count, the joma contract, the Phoenix pattern, and four unpublished datasets. Claims 7/7, gaps flagged."
+      },
+      "og": {
+        "og:type": "website",
+        "og:site_name": "Insight Gaps Bureau",
+        "og:title": "Blood Routes",
+        "og:description": "Blood Routes, best combined version: Bangladesh road deaths at six times the official count, the joma contract, the Phoenix pattern, and four unpublished datasets. Claims 7/7, gaps flagged.",
+        "og:url": "https://www.insightgaps.com/investigations/blood-routes-best/",
+        "og:image": "https://www.insightgaps.com/assets/img/og-image.png",
+        "og:image:width": "1200",
+        "og:image:height": "630",
+        "og:image:alt": "Insight Gaps Bureau wordmark: Evidence before narrative. Independent forensic data journalism from Dhaka. Wordmark only, not a photograph and not chart data."
+      },
+      "css": [
+        "/assets/css/style.css"
+      ],
+      "js": [],
+      "inline_js": true,
+      "forms": [],
+      "meta_refresh": null,
+      "local_refs": [
+        "/",
+        "/about/",
+        "/archive/",
+        "/assets/css/style.css",
+        "/assets/img/charts/blood-dedup.svg",
+        "/assets/img/charts/blood-eid-adha.svg",
+        "/assets/img/charts/blood-gap.svg",
+        "/assets/img/charts/blood-hotspots.svg",
+        "/assets/img/charts/blood-joma.svg",
+        "/assets/img/charts/blood-night.svg",
+        "/assets/img/charts/blood-phoenix.svg",
+        "/assets/img/charts/new/blood-counting-definitions.svg",
+        "/assets/img/charts/new/blood-eid-fitr-daily.svg",
+        "/assets/img/charts/new/blood-four-voids-schematic.svg",
+        "/assets/img/charts/new/blood-v2-arithmetic-check.svg",
+        "/assets/img/hero-blood-routes-gemini.jpg",
+        "/claims/BD-INV-001.json",
+        "/contact/",
+        "/data/BD-INV-001.csv",
+        "/evidence/",
+        "/feed.xml",
+        "/investigations/",
+        "/investigations/blood-routes/",
+        "/investigations/blood-routes/evidence/",
+        "/search/",
+        "/trust/ai-use/",
+        "/trust/corrections/",
+        "/trust/methodology/"
+      ],
+      "external_links": [],
+      "fetches": [],
+      "pagefind": true,
+      "zero_state_markers": [],
+      "broken_local_refs": [],
+      "type": "investigation",
+      "uri": "/investigations/blood-routes-best/",
+      "expected_canonical": "https://www.insightgaps.com/investigations/blood-routes-best/",
+      "canonical_mismatch": false,
+      "og_image_absolute": true,
+      "noindex": false
+    },
+    {
+      "path": "investigations/blood-routes-story/index.html",
+      "title": "Blood Routes, A Story — Insight Gaps Bureau",
+      "canonical": "https://www.insightgaps.com/investigations/blood-routes-story/",
+      "h1": [
+        "Blood Routes, A Story"
+      ],
+      "meta": {
+        "viewport": "width=device-width, initial-scale=1.0",
+        "description": "DRAFT PILOT — Blood Routes told as a story, not a report: an Eid rush, two counts, a contract that rewards racing, a banned fleet that returns under new names, and four datasets the public cannot see. Every claim is graded and sourced; judgment is left to the reader.",
+        "theme-color": "#16130f",
+        "robots": "noindex, nofollow",
+        "twitter:card": "summary_large_image",
+        "twitter:image": "https://www.insightgaps.com/assets/img/og-image.png",
+        "twitter:image:alt": "Insight Gaps Bureau wordmark: Evidence before narrative. Wordmark only, not a photograph.",
+        "twitter:title": "Blood Routes, A Story",
+        "twitter:description": "DRAFT PILOT — Blood Routes told as a story, not a report: an Eid rush, two counts, a contract that rewards racing, a banned fleet that returns under new names, and four datasets the public cannot see. Every claim is graded and sourced; judgment is left to the reader."
+      },
+      "og": {
+        "og:type": "website",
+        "og:site_name": "Insight Gaps Bureau",
+        "og:title": "Blood Routes, A Story",
+        "og:description": "DRAFT PILOT — Blood Routes told as a story, not a report: an Eid rush, two counts, a contract that rewards racing, a banned fleet that returns under new names, and four datasets the public cannot see. Every claim is graded and sourced; judgment is left to the reader.",
+        "og:url": "https://www.insightgaps.com/investigations/blood-routes-story/",
+        "og:image": "https://www.insightgaps.com/assets/img/og-image.png",
+        "og:image:width": "1200",
+        "og:image:height": "630",
+        "og:image:alt": "Insight Gaps Bureau wordmark: Evidence before narrative. Independent forensic data journalism from Dhaka. Wordmark only, not a photograph and not chart data."
+      },
+      "css": [
+        "/assets/css/style.css"
+      ],
+      "js": [],
+      "inline_js": true,
+      "forms": [],
+      "meta_refresh": null,
+      "local_refs": [
+        "/",
+        "/about/",
+        "/archive/",
+        "/assets/css/style.css",
+        "/assets/img/charts/blood-dedup.svg",
+        "/assets/img/charts/blood-eid-adha.svg",
+        "/assets/img/charts/blood-gap.svg",
+        "/assets/img/charts/blood-hotspots.svg",
+        "/assets/img/charts/blood-joma.svg",
+        "/assets/img/charts/blood-night.svg",
+        "/assets/img/charts/blood-phoenix.svg",
+        "/claims/BD-INV-001.json",
+        "/contact/",
+        "/data/BD-INV-001.csv",
+        "/evidence/",
+        "/feed.xml",
+        "/investigations/",
+        "/investigations/blood-routes/",
+        "/investigations/blood-routes/evidence/",
+        "/search/",
+        "/trust/ai-use/",
+        "/trust/corrections/",
+        "/trust/methodology/"
+      ],
+      "external_links": [],
+      "fetches": [],
+      "pagefind": true,
+      "zero_state_markers": [],
+      "broken_local_refs": [],
+      "type": "investigation",
+      "uri": "/investigations/blood-routes-story/",
+      "expected_canonical": "https://www.insightgaps.com/investigations/blood-routes-story/",
+      "canonical_mismatch": false,
+      "og_image_absolute": true,
+      "noindex": true
+    },
+    {
+      "path": "investigations/blood-routes-v2/index.html",
+      "title": "Blood Routes v2 — Draft — Insight Gaps Bureau",
+      "canonical": "https://www.insightgaps.com/investigations/blood-routes-v2/",
+      "h1": [
+        "Blood Routes, Told Again"
+      ],
+      "meta": {
+        "viewport": "width=device-width, initial-scale=1.0",
+        "description": "DRAFT ONLY, NOT PUBLISHED — Blood Routes v2 (BD-INV-001): story-first rebuild, 10 scroll steps, claims R-01 to R-07, decision points with reveals. Method, evidence, right of reply and corrections live in the linked evidence appendix.",
+        "theme-color": "#16130f",
+        "robots": "noindex, nofollow",
+        "twitter:card": "summary_large_image",
+        "twitter:image": "https://www.insightgaps.com/assets/img/og-image.png",
+        "twitter:image:alt": "Insight Gaps Bureau wordmark: Evidence before narrative. Wordmark only, not a photograph.",
+        "twitter:title": "Blood Routes v2 — Draft",
+        "twitter:description": "DRAFT ONLY, NOT PUBLISHED — Blood Routes v2 (BD-INV-001): story-first rebuild, 10 scroll steps, claims R-01 to R-07, decision points with reveals. Method, evidence, right of reply and corrections live in the linked evidence appendix."
+      },
+      "og": {
+        "og:type": "website",
+        "og:site_name": "Insight Gaps Bureau",
+        "og:title": "Blood Routes v2 — Draft",
+        "og:description": "DRAFT ONLY, NOT PUBLISHED — Blood Routes v2 (BD-INV-001): story-first rebuild, 10 scroll steps, claims R-01 to R-07, decision points with reveals. Method, evidence, right of reply and corrections live in the linked evidence appendix.",
+        "og:url": "https://www.insightgaps.com/investigations/blood-routes-v2/",
+        "og:image": "https://www.insightgaps.com/assets/img/og-image.png",
+        "og:image:width": "1200",
+        "og:image:height": "630",
+        "og:image:alt": "Insight Gaps Bureau wordmark: Evidence before narrative. Independent forensic data journalism from Dhaka. Wordmark only, not a photograph and not chart data."
+      },
+      "css": [
+        "/assets/css/style.css"
+      ],
+      "js": [],
+      "inline_js": true,
+      "forms": [],
+      "meta_refresh": null,
+      "local_refs": [
+        "/",
+        "/about/",
+        "/archive/",
+        "/assets/css/style.css",
+        "/assets/img/charts/blood-dedup.svg",
+        "/assets/img/charts/blood-gap.svg",
+        "/assets/img/charts/blood-hotspots.svg",
+        "/assets/img/charts/blood-joma.svg",
+        "/assets/img/charts/blood-night.svg",
+        "/assets/img/charts/blood-phoenix.svg",
+        "/assets/img/charts/new/blood-counting-definitions.svg",
+        "/assets/img/charts/new/blood-eid-fitr-daily.svg",
+        "/assets/img/charts/new/blood-four-voids-schematic.svg",
+        "/assets/img/charts/new/blood-v2-arithmetic-check.svg",
+        "/claims/BD-INV-001.json",
+        "/contact/",
+        "/data/BD-INV-001.csv",
+        "/evidence/",
+        "/feed.xml",
+        "/investigations/",
+        "/investigations/blood-routes/",
+        "/investigations/blood-routes/evidence/",
+        "/search/",
+        "/trust/ai-use/",
+        "/trust/corrections/",
+        "/trust/methodology/"
+      ],
+      "external_links": [],
+      "fetches": [],
+      "pagefind": true,
+      "zero_state_markers": [],
+      "broken_local_refs": [],
+      "type": "investigation",
+      "uri": "/investigations/blood-routes-v2/",
+      "expected_canonical": "https://www.insightgaps.com/investigations/blood-routes-v2/",
+      "canonical_mismatch": false,
+      "og_image_absolute": true,
+      "noindex": true
+    },
+    {
+      "path": "investigations/blood-routes/evidence/index.html",
+      "title": "Blood Routes — Evidence Appendix — Insight Gaps Bureau",
+      "canonical": "https://www.insightgaps.com/investigations/blood-routes/evidence/",
+      "h1": [
+        "Blood Routes — Evidence Appendix"
+      ],
+      "meta": {
+        "viewport": "width=device-width, initial-scale=1.0",
+        "description": "Evidence appendix, dataset documentation, and published official record for Blood Routes (BD-INV-001).",
+        "theme-color": "#16130f",
+        "twitter:card": "summary_large_image",
+        "twitter:image": "https://www.insightgaps.com/assets/img/og-image.png",
+        "twitter:title": "Blood Routes — Evidence Appendix",
+        "twitter:description": "Evidence appendix, dataset documentation, and published official record for Blood Routes."
+      },
+      "og": {
+        "og:type": "website",
+        "og:site_name": "Insight Gaps Bureau",
+        "og:title": "Blood Routes — Evidence Appendix",
+        "og:description": "Evidence appendix, dataset documentation, and published official record for Blood Routes (BD-INV-001).",
+        "og:url": "https://www.insightgaps.com/investigations/blood-routes/evidence/",
+        "og:image": "https://www.insightgaps.com/assets/img/og-image.png",
+        "og:image:width": "1200",
+        "og:image:height": "630",
+        "og:image:alt": "Insight Gaps Bureau wordmark: Evidence before narrative."
+      },
+      "css": [
+        "/assets/css/style.css"
+      ],
+      "js": [],
+      "inline_js": true,
+      "forms": [],
+      "meta_refresh": null,
+      "local_refs": [
+        "/",
+        "/about/",
+        "/about/#funding",
+        "/archive/",
+        "/assets/css/style.css",
+        "/corrections/",
+        "/evidence/",
+        "/feed.xml",
+        "/investigations/",
+        "/investigations/blood-routes/",
+        "/methodology/",
+        "/methodology/#ethics",
+        "/methodology/#verification",
+        "/search/"
+      ],
+      "external_links": [],
+      "fetches": [],
+      "pagefind": false,
+      "zero_state_markers": [],
+      "broken_local_refs": [],
+      "type": "investigation-subpage",
+      "uri": "/investigations/blood-routes/evidence/",
+      "expected_canonical": "https://www.insightgaps.com/investigations/blood-routes/evidence/",
+      "canonical_mismatch": false,
+      "og_image_absolute": true,
+      "noindex": false
+    },
+    {
+      "path": "investigations/blood-routes/index.html",
+      "title": "Blood Routes — Insight Gaps Bureau",
+      "canonical": "https://www.insightgaps.com/investigations/blood-routes/",
+      "h1": [
+        "Blood Routes"
+      ],
+      "meta": {
+        "viewport": "width=device-width, initial-scale=1.0",
+        "description": "Blood Routes: Bangladesh road deaths kill at six times the official count. Pinned full-bleed visual essay.",
+        "theme-color": "#16130f",
+        "twitter:card": "summary_large_image",
+        "twitter:image": "https://www.insightgaps.com/assets/img/hero-blood-routes-gemini.jpg",
+        "twitter:title": "Blood Routes — Insight Gaps Bureau",
+        "twitter:description": "Bangladesh road deaths kill at six times the official count."
+      },
+      "og": {
+        "og:type": "article",
+        "og:site_name": "Insight Gaps Bureau",
+        "og:title": "Blood Routes — Forensic Road Transit Investigation",
+        "og:description": "Bangladesh road deaths kill at six times the official count. Full-bleed visual essay.",
+        "og:url": "https://www.insightgaps.com/investigations/blood-routes/",
+        "og:image": "https://www.insightgaps.com/assets/img/hero-blood-routes-gemini.jpg",
+        "og:image:width": "1200",
+        "og:image:height": "630"
+      },
+      "css": [
+        "/assets/css/style.css"
+      ],
+      "js": [
+        "/assets/js/scrollytelling.js"
+      ],
+      "inline_js": true,
+      "forms": [],
+      "meta_refresh": null,
+      "local_refs": [
+        "/",
+        "/about/",
+        "/about/#funding",
+        "/archive/",
+        "/assets/css/style.css",
+        "/assets/js/scrollytelling.js",
+        "/corrections/",
+        "/evidence/",
+        "/feed.xml",
+        "/investigations/",
+        "/methodology/",
+        "/methodology/#ethics",
+        "/methodology/#verification",
+        "/search/"
+      ],
+      "external_links": [],
+      "fetches": [],
+      "pagefind": true,
+      "zero_state_markers": [],
+      "broken_local_refs": [],
+      "type": "investigation",
+      "uri": "/investigations/blood-routes/",
+      "expected_canonical": "https://www.insightgaps.com/investigations/blood-routes/",
+      "canonical_mismatch": false,
+      "og_image_absolute": true,
+      "noindex": false
+    },
+    {
+      "path": "investigations/index.html",
+      "title": "Investigations — Insight Gaps Bureau",
+      "canonical": "https://www.insightgaps.com/investigations/",
+      "h1": [
+        "Investigations"
+      ],
+      "meta": {
+        "viewport": "width=device-width, initial-scale=1.0",
+        "description": "Published forensic data journalism investigations from the Insight Gaps Bureau.",
+        "theme-color": "#16130f",
+        "twitter:card": "summary_large_image",
+        "twitter:image": "https://www.insightgaps.com/assets/img/og-image.png",
+        "twitter:title": "Investigations — Insight Gaps Bureau",
+        "twitter:description": "Published forensic data journalism investigations from the Insight Gaps Bureau."
+      },
+      "og": {
+        "og:type": "website",
+        "og:site_name": "Insight Gaps Bureau",
+        "og:title": "Investigations — Insight Gaps Bureau",
+        "og:description": "Published forensic data journalism investigations from the Insight Gaps Bureau.",
+        "og:url": "https://www.insightgaps.com/investigations/",
+        "og:image": "https://www.insightgaps.com/assets/img/og-image.png",
+        "og:image:width": "1200",
+        "og:image:height": "630",
+        "og:image:alt": "Insight Gaps Bureau wordmark: Evidence before narrative."
+      },
+      "css": [
+        "/assets/css/style.css"
+      ],
+      "js": [],
+      "inline_js": true,
+      "forms": [],
+      "meta_refresh": null,
+      "local_refs": [
+        "/",
+        "/about/",
+        "/about/#funding",
+        "/archive/",
+        "/assets/css/style.css",
+        "/assets/img/charts/blood-gap.svg",
+        "/assets/img/charts/impunity-rates.svg",
+        "/assets/img/charts/lead-exceedance.svg",
+        "/corrections/",
+        "/evidence/",
+        "/feed.xml",
+        "/in-progress/",
+        "/investigations/",
+        "/investigations/blood-routes/",
+        "/investigations/blood-routes/evidence/",
+        "/investigations/the-impunity-machine/",
+        "/investigations/the-impunity-machine/evidence/",
+        "/investigations/the-lead-belt/",
+        "/investigations/the-lead-belt/evidence/",
+        "/investigations/the-missing-variable/",
+        "/methodology/",
+        "/methodology/#ethics",
+        "/methodology/#verification",
+        "/search/"
+      ],
+      "external_links": [],
+      "fetches": [],
+      "pagefind": false,
+      "zero_state_markers": [],
+      "broken_local_refs": [],
+      "type": "investigations-index",
+      "uri": "/investigations/",
+      "expected_canonical": "https://www.insightgaps.com/investigations/",
+      "canonical_mismatch": false,
+      "og_image_absolute": true,
+      "noindex": false
+    },
+    {
+      "path": "investigations/the-impunity-machine-best/index.html",
+      "title": "The Impunity Machine — Insight Gaps Bureau",
+      "canonical": "https://www.insightgaps.com/investigations/the-impunity-machine-best/",
+      "h1": [
+        "The Impunity Machine, A Story"
+      ],
+      "meta": {
+        "viewport": "width=device-width, initial-scale=1.0",
+        "description": "The Impunity Machine, best combined version: Bangladesh rape justice, conviction rates 0.12% to 3.66% on different denominators, DNA backlog, and a growing queue. Claims 8/8, aggregate only, gaps flagged.",
+        "theme-color": "#16130f",
+        "twitter:card": "summary_large_image",
+        "twitter:image": "https://www.insightgaps.com/assets/img/og-image.png",
+        "twitter:image:alt": "Insight Gaps Bureau wordmark: Evidence before narrative. Wordmark only, not a photograph.",
+        "twitter:title": "The Impunity Machine",
+        "twitter:description": "The Impunity Machine, best combined version: Bangladesh rape justice, conviction rates 0.12% to 3.66% on different denominators, DNA backlog, and a growing queue. Claims 8/8, aggregate only, gaps flagged."
+      },
+      "og": {
+        "og:type": "website",
+        "og:site_name": "Insight Gaps Bureau",
+        "og:title": "The Impunity Machine",
+        "og:description": "The Impunity Machine, best combined version: Bangladesh rape justice, conviction rates 0.12% to 3.66% on different denominators, DNA backlog, and a growing queue. Claims 8/8, aggregate only, gaps flagged.",
+        "og:url": "https://www.insightgaps.com/investigations/the-impunity-machine-best/",
+        "og:image": "https://www.insightgaps.com/assets/img/og-image.png",
+        "og:image:width": "1200",
+        "og:image:height": "630",
+        "og:image:alt": "Insight Gaps Bureau wordmark: Evidence before narrative. Independent forensic data journalism from Dhaka. Wordmark only, not a photograph and not chart data."
+      },
+      "css": [
+        "/assets/css/style.css"
+      ],
+      "js": [],
+      "inline_js": true,
+      "forms": [],
+      "meta_refresh": null,
+      "local_refs": [
+        "/",
+        "/about/",
+        "/archive/",
+        "/assets/css/style.css",
+        "/assets/img/charts/impunity-backlog.svg",
+        "/assets/img/charts/impunity-centres.svg",
+        "/assets/img/charts/impunity-dna.svg",
+        "/assets/img/charts/impunity-funnel.svg",
+        "/assets/img/charts/impunity-model.svg",
+        "/assets/img/charts/impunity-rates.svg",
+        "/assets/img/charts/new/impunity-90day-vs-wait.svg",
+        "/assets/img/charts/new/impunity-absent-datasets.svg",
+        "/assets/img/charts/new/impunity-disposal-vs-conviction.svg",
+        "/assets/img/charts/new/impunity-survivor-path-aggregates.svg",
+        "/assets/img/charts/new/impunity-v2-severity.svg",
+        "/assets/img/charts/new/impunity-v2-window.svg",
+        "/assets/img/hero-impunity-machine-gemini.jpg",
+        "/claims/BD-INV-002.json",
+        "/contact/",
+        "/data/BD-INV-002.csv",
+        "/evidence/",
+        "/feed.xml",
+        "/investigations/",
+        "/investigations/the-impunity-machine/",
+        "/investigations/the-impunity-machine/evidence/",
+        "/search/",
+        "/trust/ai-use/",
+        "/trust/corrections/",
+        "/trust/methodology/"
+      ],
+      "external_links": [],
+      "fetches": [],
+      "pagefind": true,
+      "zero_state_markers": [],
+      "broken_local_refs": [],
+      "type": "investigation",
+      "uri": "/investigations/the-impunity-machine-best/",
+      "expected_canonical": "https://www.insightgaps.com/investigations/the-impunity-machine-best/",
+      "canonical_mismatch": false,
+      "og_image_absolute": true,
+      "noindex": false
+    },
+    {
+      "path": "investigations/the-impunity-machine-v2/index.html",
+      "title": "The Impunity Machine, A Story — Insight Gaps Bureau",
+      "canonical": "https://www.insightgaps.com/investigations/the-impunity-machine-v2/",
+      "h1": [
+        "The Impunity Machine, A Story"
+      ],
+      "meta": {
+        "viewport": "width=device-width, initial-scale=1.0",
+        "description": "DRAFT — The Impunity Machine told as a story, not a report: a journey from disclosure to a verdict that almost never comes, told from the verified core only, aggregate only. Every claim is graded and sourced; judgment is left to the reader.",
+        "theme-color": "#16130f",
+        "robots": "noindex, nofollow",
+        "twitter:card": "summary_large_image",
+        "twitter:image": "https://www.insightgaps.com/assets/img/og-image.png",
+        "twitter:image:alt": "Insight Gaps Bureau wordmark: Evidence before narrative. Wordmark only, not a photograph.",
+        "twitter:title": "The Impunity Machine, A Story",
+        "twitter:description": "DRAFT — The Impunity Machine told as a story, not a report: a journey from disclosure to a verdict that almost never comes, told from the verified core only, aggregate only. Every claim is graded and sourced; judgment is left to the reader."
+      },
+      "og": {
+        "og:type": "website",
+        "og:site_name": "Insight Gaps Bureau",
+        "og:title": "The Impunity Machine, A Story",
+        "og:description": "DRAFT — The Impunity Machine told as a story, not a report: a journey from disclosure to a verdict that almost never comes, told from the verified core only, aggregate only. Every claim is graded and sourced; judgment is left to the reader.",
+        "og:url": "https://www.insightgaps.com/investigations/the-impunity-machine-v2/",
+        "og:image": "https://www.insightgaps.com/assets/img/og-image.png",
+        "og:image:width": "1200",
+        "og:image:height": "630",
+        "og:image:alt": "Insight Gaps Bureau wordmark: Evidence before narrative. Independent forensic data journalism from Dhaka. Wordmark only, not a photograph and not chart data."
+      },
+      "css": [
+        "/assets/css/style.css"
+      ],
+      "js": [],
+      "inline_js": true,
+      "forms": [],
+      "meta_refresh": null,
+      "local_refs": [
+        "/",
+        "/about/",
+        "/archive/",
+        "/assets/css/style.css",
+        "/assets/img/charts/impunity-backlog.svg",
+        "/assets/img/charts/impunity-centres.svg",
+        "/assets/img/charts/impunity-dna.svg",
+        "/assets/img/charts/impunity-funnel.svg",
+        "/assets/img/charts/impunity-model.svg",
+        "/assets/img/charts/impunity-rates.svg",
+        "/assets/img/charts/new/impunity-90day-vs-wait.svg",
+        "/assets/img/charts/new/impunity-absent-datasets.svg",
+        "/assets/img/charts/new/impunity-disposal-vs-conviction.svg",
+        "/assets/img/charts/new/impunity-survivor-path-aggregates.svg",
+        "/assets/img/charts/new/impunity-v2-severity.svg",
+        "/assets/img/charts/new/impunity-v2-window.svg",
+        "/claims/BD-INV-002.json",
+        "/contact/",
+        "/data/BD-INV-002.csv",
+        "/evidence/",
+        "/feed.xml",
+        "/investigations/",
+        "/investigations/the-impunity-machine/",
+        "/investigations/the-impunity-machine/evidence/",
+        "/search/",
+        "/trust/ai-use/",
+        "/trust/corrections/",
+        "/trust/methodology/"
+      ],
+      "external_links": [],
+      "fetches": [],
+      "pagefind": true,
+      "zero_state_markers": [],
+      "broken_local_refs": [],
+      "type": "investigation",
+      "uri": "/investigations/the-impunity-machine-v2/",
+      "expected_canonical": "https://www.insightgaps.com/investigations/the-impunity-machine-v2/",
+      "canonical_mismatch": false,
+      "og_image_absolute": true,
+      "noindex": true
+    },
+    {
+      "path": "investigations/the-impunity-machine/detailed/index.html",
+      "title": "The Impunity Machine — Detailed report — Insight Gaps Bureau",
+      "canonical": "https://www.insightgaps.com/investigations/the-impunity-machine/detailed/",
+      "h1": [
+        "The Impunity Machine — Detailed report"
+      ],
+      "meta": {
+        "viewport": "width=device-width, initial-scale=1.0",
+        "description": "Independent forensic data journalism from Dhaka, Bangladesh.",
+        "theme-color": "#16130f",
+        "twitter:card": "summary_large_image",
+        "twitter:image": "https://www.insightgaps.com/assets/img/og-image.png",
+        "twitter:image:alt": "Insight Gaps Bureau wordmark: Evidence before narrative. Wordmark only, not a photograph.",
+        "twitter:title": "The Impunity Machine — Detailed report",
+        "twitter:description": "Independent forensic data journalism from Dhaka, Bangladesh."
+      },
+      "og": {
+        "og:type": "website",
+        "og:site_name": "Insight Gaps Bureau",
+        "og:title": "The Impunity Machine — Detailed report",
+        "og:description": "Independent forensic data journalism from Dhaka, Bangladesh.",
+        "og:url": "https://www.insightgaps.com/investigations/the-impunity-machine/detailed/",
+        "og:image": "https://www.insightgaps.com/assets/img/og-image.png",
+        "og:image:width": "1200",
+        "og:image:height": "630",
+        "og:image:alt": "Insight Gaps Bureau wordmark: Evidence before narrative. Independent forensic data journalism from Dhaka. Wordmark only, not a photograph and not chart data."
+      },
+      "css": [
+        "/assets/css/style.css"
+      ],
+      "js": [],
+      "inline_js": true,
+      "forms": [],
+      "meta_refresh": null,
+      "local_refs": [
+        "/",
+        "/about/",
+        "/archive/",
+        "/assets/css/style.css",
+        "/claims/BD-INV-002.json",
+        "/contact/",
+        "/data/BD-INV-002.csv",
+        "/evidence/",
+        "/feed.xml",
+        "/investigations/",
+        "/investigations/the-impunity-machine/",
+        "/investigations/the-impunity-machine/methodology/",
+        "/search/",
+        "/trust/ai-use/",
+        "/trust/corrections/",
+        "/trust/methodology/"
+      ],
+      "external_links": [],
+      "fetches": [],
+      "pagefind": false,
+      "zero_state_markers": [],
+      "broken_local_refs": [],
+      "type": "investigation-subpage",
+      "uri": "/investigations/the-impunity-machine/detailed/",
+      "expected_canonical": "https://www.insightgaps.com/investigations/the-impunity-machine/detailed/",
+      "canonical_mismatch": false,
+      "og_image_absolute": true,
+      "noindex": false
+    },
+    {
+      "path": "investigations/the-impunity-machine/evidence/index.html",
+      "title": "The Impunity Machine — Evidence Appendix — Insight Gaps Bureau",
+      "canonical": "https://www.insightgaps.com/investigations/the-impunity-machine/evidence/",
+      "h1": [
+        "The Impunity Machine — Evidence Appendix"
+      ],
+      "meta": {
+        "viewport": "width=device-width, initial-scale=1.0",
+        "description": "Evidence appendix, dataset documentation, and published official record for The Impunity Machine (BD-INV-002). Aggregate statistics only.",
+        "theme-color": "#16130f",
+        "twitter:card": "summary_large_image",
+        "twitter:image": "https://www.insightgaps.com/assets/img/og-image.png",
+        "twitter:title": "The Impunity Machine — Evidence Appendix",
+        "twitter:description": "Evidence appendix, dataset documentation, and published official record for The Impunity Machine."
+      },
+      "og": {
+        "og:type": "website",
+        "og:site_name": "Insight Gaps Bureau",
+        "og:title": "The Impunity Machine — Evidence Appendix",
+        "og:description": "Evidence appendix, dataset documentation, and published official record for The Impunity Machine (BD-INV-002). Aggregate statistics only.",
+        "og:url": "https://www.insightgaps.com/investigations/the-impunity-machine/evidence/",
+        "og:image": "https://www.insightgaps.com/assets/img/og-image.png",
+        "og:image:width": "1200",
+        "og:image:height": "630",
+        "og:image:alt": "Insight Gaps Bureau wordmark: Evidence before narrative."
+      },
+      "css": [
+        "/assets/css/style.css"
+      ],
+      "js": [],
+      "inline_js": true,
+      "forms": [],
+      "meta_refresh": null,
+      "local_refs": [
+        "/",
+        "/about/",
+        "/about/#funding",
+        "/archive/",
+        "/assets/css/style.css",
+        "/corrections/",
+        "/evidence/",
+        "/feed.xml",
+        "/investigations/",
+        "/investigations/the-impunity-machine/",
+        "/methodology/",
+        "/methodology/#ethics",
+        "/methodology/#verification",
+        "/search/"
+      ],
+      "external_links": [],
+      "fetches": [],
+      "pagefind": false,
+      "zero_state_markers": [],
+      "broken_local_refs": [],
+      "type": "investigation-subpage",
+      "uri": "/investigations/the-impunity-machine/evidence/",
+      "expected_canonical": "https://www.insightgaps.com/investigations/the-impunity-machine/evidence/",
+      "canonical_mismatch": false,
+      "og_image_absolute": true,
+      "noindex": false
+    },
+    {
+      "path": "investigations/the-impunity-machine/index.html",
+      "title": "The Impunity Machine — Insight Gaps Bureau",
+      "canonical": "https://www.insightgaps.com/investigations/the-impunity-machine/",
+      "h1": [
+        "The Impunity Machine"
+      ],
+      "meta": {
+        "viewport": "width=device-width, initial-scale=1.0",
+        "description": "The Impunity Machine: Forensic investigation into judicial attrition, the 2,349-day verdict delay, and the 92% DNA backlog. Scrubbed full-bleed visual essay.",
+        "theme-color": "#0c0b0a",
+        "twitter:card": "summary_large_image",
+        "twitter:image": "https://www.insightgaps.com/assets/img/hero-impunity-machine-gemini.jpg",
+        "twitter:title": "The Impunity Machine — Insight Gaps Bureau",
+        "twitter:description": "310 convictions from 66,711 One-Stop Crisis Centre arrivals. Scrubbed full-bleed visual essay."
+      },
+      "og": {
+        "og:type": "article",
+        "og:site_name": "Insight Gaps Bureau",
+        "og:title": "The Impunity Machine — Forensic Investigation into Judicial Attrition",
+        "og:description": "310 convictions from 66,711 One-Stop Crisis Centre arrivals. Scrubbed full-bleed visual essay.",
+        "og:url": "https://www.insightgaps.com/investigations/the-impunity-machine/",
+        "og:image": "https://www.insightgaps.com/assets/img/hero-impunity-machine-gemini.jpg",
+        "og:image:width": "1200",
+        "og:image:height": "630"
+      },
+      "css": [
+        "/assets/css/style.css"
+      ],
+      "js": [
+        "/assets/js/scrollytelling.js"
+      ],
+      "inline_js": true,
+      "forms": [],
+      "meta_refresh": null,
+      "local_refs": [
+        "/",
+        "/about/",
+        "/about/#funding",
+        "/archive/",
+        "/assets/css/style.css",
+        "/assets/js/scrollytelling.js",
+        "/corrections/",
+        "/evidence/",
+        "/feed.xml",
+        "/investigations/",
+        "/methodology/",
+        "/methodology/#ethics",
+        "/methodology/#verification",
+        "/search/"
+      ],
+      "external_links": [],
+      "fetches": [],
+      "pagefind": true,
+      "zero_state_markers": [],
+      "broken_local_refs": [],
+      "type": "investigation",
+      "uri": "/investigations/the-impunity-machine/",
+      "expected_canonical": "https://www.insightgaps.com/investigations/the-impunity-machine/",
+      "canonical_mismatch": false,
+      "og_image_absolute": true,
+      "noindex": false
+    },
+    {
+      "path": "investigations/the-impunity-machine/methodology/index.html",
+      "title": "Methodology: The Impunity Machine — Insight Gaps Bureau",
+      "canonical": "https://www.insightgaps.com/investigations/the-impunity-machine/methodology/",
+      "h1": [
+        "Methodology: The Impunity Machine"
+      ],
+      "meta": {
+        "viewport": "width=device-width, initial-scale=1.0",
+        "description": "Independent forensic data journalism from Dhaka, Bangladesh.",
+        "theme-color": "#16130f",
+        "twitter:card": "summary_large_image",
+        "twitter:image": "https://www.insightgaps.com/assets/img/og-image.png",
+        "twitter:image:alt": "Insight Gaps Bureau wordmark: Evidence before narrative. Wordmark only, not a photograph.",
+        "twitter:title": "Methodology: The Impunity Machine",
+        "twitter:description": "Independent forensic data journalism from Dhaka, Bangladesh."
+      },
+      "og": {
+        "og:type": "website",
+        "og:site_name": "Insight Gaps Bureau",
+        "og:title": "Methodology: The Impunity Machine",
+        "og:description": "Independent forensic data journalism from Dhaka, Bangladesh.",
+        "og:url": "https://www.insightgaps.com/investigations/the-impunity-machine/methodology/",
+        "og:image": "https://www.insightgaps.com/assets/img/og-image.png",
+        "og:image:width": "1200",
+        "og:image:height": "630",
+        "og:image:alt": "Insight Gaps Bureau wordmark: Evidence before narrative. Independent forensic data journalism from Dhaka. Wordmark only, not a photograph and not chart data."
+      },
+      "css": [
+        "/assets/css/style.css"
+      ],
+      "js": [],
+      "inline_js": true,
+      "forms": [],
+      "meta_refresh": null,
+      "local_refs": [
+        "/",
+        "/about/",
+        "/archive/",
+        "/assets/css/style.css",
+        "/claims/BD-INV-002.json",
+        "/contact/",
+        "/data/BD-INV-002.csv",
+        "/evidence/",
+        "/feed.xml",
+        "/investigations/",
+        "/search/",
+        "/trust/ai-use/",
+        "/trust/corrections/",
+        "/trust/methodology/"
+      ],
+      "external_links": [],
+      "fetches": [],
+      "pagefind": false,
+      "zero_state_markers": [],
+      "broken_local_refs": [],
+      "type": "investigation-subpage",
+      "uri": "/investigations/the-impunity-machine/methodology/",
+      "expected_canonical": "https://www.insightgaps.com/investigations/the-impunity-machine/methodology/",
+      "canonical_mismatch": false,
+      "og_image_absolute": true,
+      "noindex": false
+    },
+    {
+      "path": "investigations/the-impunity-machine/tracker/index.html",
+      "title": "The Impunity Machine — Tracker — Insight Gaps Bureau",
+      "canonical": "https://www.insightgaps.com/investigations/the-impunity-machine/tracker/",
+      "h1": [
+        "The Impunity Machine — Tracker"
+      ],
+      "meta": {
+        "viewport": "width=device-width, initial-scale=1.0",
+        "description": "Independent forensic data journalism from Dhaka, Bangladesh.",
+        "theme-color": "#16130f",
+        "twitter:card": "summary_large_image",
+        "twitter:image": "https://www.insightgaps.com/assets/img/og-image.png",
+        "twitter:image:alt": "Insight Gaps Bureau wordmark: Evidence before narrative. Wordmark only, not a photograph.",
+        "twitter:title": "The Impunity Machine — Tracker",
+        "twitter:description": "Independent forensic data journalism from Dhaka, Bangladesh."
+      },
+      "og": {
+        "og:type": "website",
+        "og:site_name": "Insight Gaps Bureau",
+        "og:title": "The Impunity Machine — Tracker",
+        "og:description": "Independent forensic data journalism from Dhaka, Bangladesh.",
+        "og:url": "https://www.insightgaps.com/investigations/the-impunity-machine/tracker/",
+        "og:image": "https://www.insightgaps.com/assets/img/og-image.png",
+        "og:image:width": "1200",
+        "og:image:height": "630",
+        "og:image:alt": "Insight Gaps Bureau wordmark: Evidence before narrative. Independent forensic data journalism from Dhaka. Wordmark only, not a photograph and not chart data."
+      },
+      "css": [
+        "/assets/css/style.css"
+      ],
+      "js": [],
+      "inline_js": true,
+      "forms": [],
+      "meta_refresh": null,
+      "local_refs": [
+        "/",
+        "/about/",
+        "/archive/",
+        "/assets/css/style.css",
+        "/claims/BD-INV-002.json",
+        "/contact/",
+        "/data/BD-INV-002.csv",
+        "/evidence/",
+        "/feed.xml",
+        "/investigations/",
+        "/search/",
+        "/trust/ai-use/",
+        "/trust/corrections/",
+        "/trust/methodology/"
+      ],
+      "external_links": [],
+      "fetches": [],
+      "pagefind": false,
+      "zero_state_markers": [],
+      "broken_local_refs": [],
+      "type": "investigation-subpage",
+      "uri": "/investigations/the-impunity-machine/tracker/",
+      "expected_canonical": "https://www.insightgaps.com/investigations/the-impunity-machine/tracker/",
+      "canonical_mismatch": false,
+      "og_image_absolute": true,
+      "noindex": false
+    },
+    {
+      "path": "investigations/the-lead-belt-best/index.html",
+      "title": "The Lead Belt — Insight Gaps Bureau",
+      "canonical": "https://www.insightgaps.com/investigations/the-lead-belt-best/",
+      "h1": [],
+      "meta": {
+        "viewport": "width=device-width, initial-scale=1.0",
+        "description": "The Lead Belt, best combined version: 294 lead-contaminated sites, schools within 500 metres, soil up to 1,702 times safe, and zero permanent remediation on the public record. Claims 8/8, gaps flagged.",
+        "theme-color": "#16130f",
+        "twitter:card": "summary_large_image",
+        "twitter:image": "https://www.insightgaps.com/assets/img/og-image.png",
+        "twitter:image:alt": "Insight Gaps Bureau wordmark: Evidence before narrative. Wordmark only, not a photograph.",
+        "twitter:title": "The Lead Belt",
+        "twitter:description": "The Lead Belt, best combined version: 294 lead-contaminated sites, schools within 500 metres, soil up to 1,702 times safe, and zero permanent remediation on the public record. Claims 8/8, gaps flagged."
+      },
+      "og": {
+        "og:type": "website",
+        "og:site_name": "Insight Gaps Bureau",
+        "og:title": "The Lead Belt",
+        "og:description": "The Lead Belt, best combined version: 294 lead-contaminated sites, schools within 500 metres, soil up to 1,702 times safe, and zero permanent remediation on the public record. Claims 8/8, gaps flagged.",
+        "og:url": "https://www.insightgaps.com/investigations/the-lead-belt-best/",
+        "og:image": "https://www.insightgaps.com/assets/img/og-image.png",
+        "og:image:width": "1200",
+        "og:image:height": "630",
+        "og:image:alt": "Insight Gaps Bureau wordmark: Evidence before narrative. Independent forensic data journalism from Dhaka. Wordmark only, not a photograph and not chart data."
+      },
+      "css": [
+        "/assets/css/style.css"
+      ],
+      "js": [],
+      "inline_js": true,
+      "forms": [],
+      "meta_refresh": null,
+      "local_refs": [
+        "/",
+        "/about/",
+        "/archive/",
+        "/assets/css/style.css",
+        "/assets/img/charts/lead-chain.svg",
+        "/assets/img/charts/lead-counts.svg",
+        "/assets/img/charts/lead-divisions.svg",
+        "/assets/img/charts/lead-exceedance.svg",
+        "/assets/img/charts/lead-schematic.svg",
+        "/assets/img/charts/new/lead-critical-zones.svg",
+        "/assets/img/charts/new/lead-exceedance-threshold-log.svg",
+        "/assets/img/charts/new/lead-exposure-projection.svg",
+        "/assets/img/charts/new/lead-timeline-2003-2026.svg",
+        "/assets/img/charts/new/lead-v2-closure-vs-remediation.svg",
+        "/assets/img/charts/new/lead-v2-counts-reconciled.svg",
+        "/assets/img/charts/new/lead-v2-gate-scale.svg",
+        "/assets/img/charts/new/lead-v2-satellite-limits.svg",
+        "/assets/img/hero-lead-belt-gemini.jpg",
+        "/claims/BD-INV-003.json",
+        "/contact/",
+        "/data/BD-INV-003.csv",
+        "/evidence/",
+        "/feed.xml",
+        "/investigations/",
+        "/investigations/the-lead-belt/",
+        "/investigations/the-lead-belt/evidence/",
+        "/search/",
+        "/trust/ai-use/",
+        "/trust/corrections/",
+        "/trust/methodology/"
+      ],
+      "external_links": [],
+      "fetches": [],
+      "pagefind": true,
+      "zero_state_markers": [],
+      "broken_local_refs": [],
+      "type": "investigation",
+      "uri": "/investigations/the-lead-belt-best/",
+      "expected_canonical": "https://www.insightgaps.com/investigations/the-lead-belt-best/",
+      "canonical_mismatch": false,
+      "og_image_absolute": true,
+      "noindex": false
+    },
+    {
+      "path": "investigations/the-lead-belt-v2/index.html",
+      "title": "The Lead Belt — A Story — Insight Gaps Bureau",
+      "canonical": "https://www.insightgaps.com/investigations/the-lead-belt-v2/",
+      "h1": [
+        "The Lead Belt — A Story"
+      ],
+      "meta": {
+        "viewport": "width=device-width, initial-scale=1.0",
+        "description": "DRAFT ONLY — The Lead Belt retold as a story (BD-INV-003): the 59-metre school gate, the counts that do not agree, the chain behind the furnaces, and zero permanent cleanups. Not published; not in navigation or sitemap.",
+        "theme-color": "#16130f",
+        "robots": "noindex, nofollow",
+        "twitter:card": "summary_large_image",
+        "twitter:image": "https://www.insightgaps.com/assets/img/og-image.png",
+        "twitter:image:alt": "Insight Gaps Bureau wordmark: Evidence before narrative. Wordmark only, not a photograph.",
+        "twitter:title": "The Lead Belt — A Story",
+        "twitter:description": "DRAFT ONLY — The Lead Belt retold as a story (BD-INV-003): the 59-metre school gate, the counts that do not agree, the chain behind the furnaces, and zero permanent cleanups. Not published; not in navigation or sitemap."
+      },
+      "og": {
+        "og:type": "website",
+        "og:site_name": "Insight Gaps Bureau",
+        "og:title": "The Lead Belt — A Story",
+        "og:description": "DRAFT ONLY — The Lead Belt retold as a story (BD-INV-003): the 59-metre school gate, the counts that do not agree, the chain behind the furnaces, and zero permanent cleanups. Not published; not in navigation or sitemap.",
+        "og:url": "https://www.insightgaps.com/investigations/the-lead-belt-v2/",
+        "og:image": "https://www.insightgaps.com/assets/img/og-image.png",
+        "og:image:width": "1200",
+        "og:image:height": "630",
+        "og:image:alt": "Insight Gaps Bureau wordmark: Evidence before narrative. Independent forensic data journalism from Dhaka. Wordmark only, not a photograph and not chart data."
+      },
+      "css": [
+        "/assets/css/style.css"
+      ],
+      "js": [],
+      "inline_js": true,
+      "forms": [],
+      "meta_refresh": null,
+      "local_refs": [
+        "/",
+        "/about/",
+        "/archive/",
+        "/assets/css/style.css",
+        "/assets/img/charts/lead-chain.svg",
+        "/assets/img/charts/lead-counts.svg",
+        "/assets/img/charts/lead-divisions.svg",
+        "/assets/img/charts/lead-exceedance.svg",
+        "/assets/img/charts/lead-schematic.svg",
+        "/assets/img/charts/new/lead-critical-zones.svg",
+        "/assets/img/charts/new/lead-exceedance-threshold-log.svg",
+        "/assets/img/charts/new/lead-exposure-projection.svg",
+        "/assets/img/charts/new/lead-timeline-2003-2026.svg",
+        "/assets/img/charts/new/lead-v2-closure-vs-remediation.svg",
+        "/assets/img/charts/new/lead-v2-counts-reconciled.svg",
+        "/assets/img/charts/new/lead-v2-gate-scale.svg",
+        "/assets/img/charts/new/lead-v2-satellite-limits.svg",
+        "/claims/BD-INV-003.json",
+        "/contact/",
+        "/data/BD-INV-003.csv",
+        "/evidence/",
+        "/feed.xml",
+        "/investigations/",
+        "/investigations/the-lead-belt/",
+        "/investigations/the-lead-belt/evidence/",
+        "/search/",
+        "/trust/ai-use/",
+        "/trust/corrections/",
+        "/trust/methodology/"
+      ],
+      "external_links": [],
+      "fetches": [],
+      "pagefind": true,
+      "zero_state_markers": [],
+      "broken_local_refs": [],
+      "type": "investigation",
+      "uri": "/investigations/the-lead-belt-v2/",
+      "expected_canonical": "https://www.insightgaps.com/investigations/the-lead-belt-v2/",
+      "canonical_mismatch": false,
+      "og_image_absolute": true,
+      "noindex": true
+    },
+    {
+      "path": "investigations/the-lead-belt/evidence/index.html",
+      "title": "The Lead Belt — Evidence Appendix — Insight Gaps Bureau",
+      "canonical": "https://www.insightgaps.com/investigations/the-lead-belt/evidence/",
+      "h1": [
+        "The Lead Belt — Evidence Appendix"
+      ],
+      "meta": {
+        "viewport": "width=device-width, initial-scale=1.0",
+        "description": "Evidence appendix, dataset documentation, and published official record for The Lead Belt (BD-INV-003).",
+        "theme-color": "#16130f",
+        "twitter:card": "summary_large_image",
+        "twitter:image": "https://www.insightgaps.com/assets/img/og-image.png",
+        "twitter:title": "The Lead Belt — Evidence Appendix",
+        "twitter:description": "Evidence appendix, dataset documentation, and published official record for The Lead Belt."
+      },
+      "og": {
+        "og:type": "website",
+        "og:site_name": "Insight Gaps Bureau",
+        "og:title": "The Lead Belt — Evidence Appendix",
+        "og:description": "Evidence appendix, dataset documentation, and published official record for The Lead Belt (BD-INV-003).",
+        "og:url": "https://www.insightgaps.com/investigations/the-lead-belt/evidence/",
+        "og:image": "https://www.insightgaps.com/assets/img/og-image.png",
+        "og:image:width": "1200",
+        "og:image:height": "630",
+        "og:image:alt": "Insight Gaps Bureau wordmark: Evidence before narrative."
+      },
+      "css": [
+        "/assets/css/style.css"
+      ],
+      "js": [],
+      "inline_js": true,
+      "forms": [],
+      "meta_refresh": null,
+      "local_refs": [
+        "/",
+        "/about/",
+        "/about/#funding",
+        "/archive/",
+        "/assets/css/style.css",
+        "/corrections/",
+        "/evidence/",
+        "/feed.xml",
+        "/investigations/",
+        "/investigations/the-lead-belt/",
+        "/methodology/",
+        "/methodology/#ethics",
+        "/methodology/#verification",
+        "/search/"
+      ],
+      "external_links": [],
+      "fetches": [],
+      "pagefind": false,
+      "zero_state_markers": [],
+      "broken_local_refs": [],
+      "type": "investigation-subpage",
+      "uri": "/investigations/the-lead-belt/evidence/",
+      "expected_canonical": "https://www.insightgaps.com/investigations/the-lead-belt/evidence/",
+      "canonical_mismatch": false,
+      "og_image_absolute": true,
+      "noindex": false
+    },
+    {
+      "path": "investigations/the-lead-belt/index.html",
+      "title": "The Lead Belt — Insight Gaps Bureau",
+      "canonical": "https://www.insightgaps.com/investigations/the-lead-belt/",
+      "h1": [
+        "The Lead Belt"
+      ],
+      "meta": {
+        "viewport": "width=device-width, initial-scale=1.0",
+        "description": "The Lead Belt: Forensic investigation into battery smelting factories beside schools, 1,702x soil lead exceedance, and 22 years of zero cleanups. Scrubbed full-bleed visual essay.",
+        "theme-color": "#0c0b0a",
+        "twitter:card": "summary_large_image",
+        "twitter:image": "https://www.insightgaps.com/assets/img/hero-lead-belt-gemini.jpg",
+        "twitter:title": "The Lead Belt — Insight Gaps Bureau",
+        "twitter:description": "59 metres from school gate to battery smelter. Peak soil lead at 1,702 times safe limits. 22 years, 0 cleanups."
+      },
+      "og": {
+        "og:type": "article",
+        "og:site_name": "Insight Gaps Bureau",
+        "og:title": "The Lead Belt — Forensic Investigation into Industrial Smelting Beside Schools",
+        "og:description": "59 metres from school gate to battery smelter. Peak soil lead at 1,702 times safe limits. 22 years, 0 cleanups. Scrubbed full-bleed visual essay.",
+        "og:url": "https://www.insightgaps.com/investigations/the-lead-belt/",
+        "og:image": "https://www.insightgaps.com/assets/img/hero-lead-belt-gemini.jpg",
+        "og:image:width": "1200",
+        "og:image:height": "630"
+      },
+      "css": [
+        "/assets/css/style.css"
+      ],
+      "js": [
+        "/assets/js/scrollytelling.js"
+      ],
+      "inline_js": true,
+      "forms": [],
+      "meta_refresh": null,
+      "local_refs": [
+        "/",
+        "/about/",
+        "/about/#funding",
+        "/archive/",
+        "/assets/css/style.css",
+        "/assets/js/scrollytelling.js",
+        "/corrections/",
+        "/evidence/",
+        "/feed.xml",
+        "/investigations/",
+        "/methodology/",
+        "/methodology/#ethics",
+        "/methodology/#verification",
+        "/search/"
+      ],
+      "external_links": [],
+      "fetches": [],
+      "pagefind": true,
+      "zero_state_markers": [],
+      "broken_local_refs": [],
+      "type": "investigation",
+      "uri": "/investigations/the-lead-belt/",
+      "expected_canonical": "https://www.insightgaps.com/investigations/the-lead-belt/",
+      "canonical_mismatch": false,
+      "og_image_absolute": true,
+      "noindex": false
+    },
+    {
+      "path": "investigations/the-lead-belt/methodology/index.html",
+      "title": "Methodology and Reproducibility: The Lead Belt — Insight Gaps Bureau",
+      "canonical": "https://www.insightgaps.com/investigations/the-lead-belt/methodology/",
+      "h1": [
+        "Methodology and Reproducibility: The Lead Belt"
+      ],
+      "meta": {
+        "viewport": "width=device-width, initial-scale=1.0",
+        "description": "Independent forensic data journalism from Dhaka, Bangladesh.",
+        "theme-color": "#16130f",
+        "twitter:card": "summary_large_image",
+        "twitter:image": "https://www.insightgaps.com/assets/img/og-image.png",
+        "twitter:image:alt": "Insight Gaps Bureau wordmark: Evidence before narrative. Wordmark only, not a photograph.",
+        "twitter:title": "Methodology and Reproducibility: The Lead Belt",
+        "twitter:description": "Independent forensic data journalism from Dhaka, Bangladesh."
+      },
+      "og": {
+        "og:type": "website",
+        "og:site_name": "Insight Gaps Bureau",
+        "og:title": "Methodology and Reproducibility: The Lead Belt",
+        "og:description": "Independent forensic data journalism from Dhaka, Bangladesh.",
+        "og:url": "https://www.insightgaps.com/investigations/the-lead-belt/methodology/",
+        "og:image": "https://www.insightgaps.com/assets/img/og-image.png",
+        "og:image:width": "1200",
+        "og:image:height": "630",
+        "og:image:alt": "Insight Gaps Bureau wordmark: Evidence before narrative. Independent forensic data journalism from Dhaka. Wordmark only, not a photograph and not chart data."
+      },
+      "css": [
+        "/assets/css/style.css"
+      ],
+      "js": [],
+      "inline_js": true,
+      "forms": [],
+      "meta_refresh": null,
+      "local_refs": [
+        "/",
+        "/about/",
+        "/archive/",
+        "/assets/css/style.css",
+        "/claims/BD-INV-003.json",
+        "/contact/",
+        "/data/BD-INV-003.csv",
+        "/evidence/",
+        "/feed.xml",
+        "/investigations/",
+        "/search/",
+        "/trust/ai-use/",
+        "/trust/corrections/",
+        "/trust/methodology/"
+      ],
+      "external_links": [],
+      "fetches": [],
+      "pagefind": false,
+      "zero_state_markers": [],
+      "broken_local_refs": [],
+      "type": "investigation-subpage",
+      "uri": "/investigations/the-lead-belt/methodology/",
+      "expected_canonical": "https://www.insightgaps.com/investigations/the-lead-belt/methodology/",
+      "canonical_mismatch": false,
+      "og_image_absolute": true,
+      "noindex": false
+    },
+    {
+      "path": "investigations/the-missing-variable/index.html",
+      "title": "The Missing Variable — One Story, Three Converging Systems — Insight Gaps Bureau",
+      "canonical": "https://www.insightgaps.com/investigations/the-missing-variable/",
+      "h1": [
+        "The Converged Threat"
+      ],
+      "meta": {
+        "viewport": "width=device-width, initial-scale=1.0",
+        "description": "Three independent investigations, three failing institutions, one projected risk. Tanvir, ORACLE, and MUKTI trace the systemic peril facing Nusrat ahead of the Eid-ul-Fitr rush. Full-bleed scrubbed visual essay.",
+        "theme-color": "#0c0b0a",
+        "twitter:card": "summary_large_image",
+        "twitter:image": "https://www.insightgaps.com/assets/img/og-image.png",
+        "twitter:title": "The Missing Variable — One Story, Three Converging Systems",
+        "twitter:description": "Three investigations, three failing institutions, one projected risk. Full-bleed scrubbed visual essay."
+      },
+      "og": {
+        "og:type": "article",
+        "og:site_name": "Insight Gaps Bureau",
+        "og:title": "The Missing Variable — One Story, Three Converging Systems",
+        "og:description": "Three investigations, three failing institutions, one projected risk. Tanvir, ORACLE, and MUKTI model the converged peril ahead of Eid-ul-Fitr. Full-bleed scrubbed visual essay.",
+        "og:url": "https://www.insightgaps.com/investigations/the-missing-variable/",
+        "og:image": "https://www.insightgaps.com/assets/img/og-image.png",
+        "og:image:width": "1200",
+        "og:image:height": "630"
+      },
+      "css": [
+        "/assets/css/style.css"
+      ],
+      "js": [
+        "/assets/js/scrollytelling.js"
+      ],
+      "inline_js": true,
+      "forms": [],
+      "meta_refresh": null,
+      "local_refs": [
+        "/",
+        "/about/",
+        "/archive/",
+        "/assets/css/style.css",
+        "/assets/js/scrollytelling.js",
+        "/corrections/",
+        "/evidence/",
+        "/feed.xml",
+        "/investigations/",
+        "/investigations/blood-routes/",
+        "/investigations/the-impunity-machine/",
+        "/investigations/the-lead-belt/",
+        "/methodology/",
+        "/search/"
+      ],
+      "external_links": [],
+      "fetches": [],
+      "pagefind": false,
+      "zero_state_markers": [],
+      "broken_local_refs": [],
+      "type": "investigation",
+      "uri": "/investigations/the-missing-variable/",
+      "expected_canonical": "https://www.insightgaps.com/investigations/the-missing-variable/",
+      "canonical_mismatch": false,
+      "og_image_absolute": true,
+      "noindex": false
+    },
+    {
+      "path": "methodology/index.html",
+      "title": "Methodology &amp; Standards — Insight Gaps Bureau",
+      "canonical": "https://www.insightgaps.com/methodology/",
+      "h1": [
+        "Methodology &amp; Standards"
+      ],
+      "meta": {
+        "viewport": "width=device-width, initial-scale=1.0",
+        "description": "Methodology, verification rules, and ethics framework of Insight Gaps Bureau. Evidence before narrative, public data only, and reproducible data audits.",
+        "theme-color": "#16130f",
+        "twitter:card": "summary_large_image",
+        "twitter:image": "https://www.insightgaps.com/assets/img/og-image.png",
+        "twitter:title": "Methodology &amp; Standards — Insight Gaps Bureau",
+        "twitter:description": "Methodology, verification rules, and ethics framework of Insight Gaps Bureau."
+      },
+      "og": {
+        "og:type": "website",
+        "og:site_name": "Insight Gaps Bureau",
+        "og:title": "Methodology &amp; Standards — Insight Gaps Bureau",
+        "og:description": "Methodology, verification rules, and ethics framework of Insight Gaps Bureau. Evidence before narrative, public data only, and reproducible data audits.",
+        "og:url": "https://www.insightgaps.com/methodology/",
+        "og:image": "https://www.insightgaps.com/assets/img/og-image.png",
+        "og:image:width": "1200",
+        "og:image:height": "630",
+        "og:image:alt": "Insight Gaps Bureau wordmark: Evidence before narrative. Independent forensic data journalism from Dhaka."
+      },
+      "css": [
+        "/assets/css/style.css"
+      ],
+      "js": [],
+      "inline_js": true,
+      "forms": [],
+      "meta_refresh": null,
+      "local_refs": [
+        "/",
+        "/about/",
+        "/about/#funding",
+        "/archive/",
+        "/assets/css/style.css",
+        "/corrections/",
+        "/evidence/",
+        "/feed.xml",
+        "/investigations/",
+        "/methodology/",
+        "/methodology/#ethics",
+        "/methodology/#verification",
+        "/search/"
+      ],
+      "external_links": [
+        "https://github.com/insightgaps/insightgaps.github.io/blob/main/docs/office/",
+        "https://github.com/insightgaps/insightgaps.github.io/blob/main/docs/rules-and-methods.md"
+      ],
+      "fetches": [],
+      "pagefind": false,
+      "zero_state_markers": [],
+      "broken_local_refs": [],
+      "type": "methodology",
+      "uri": "/methodology/",
+      "expected_canonical": "https://www.insightgaps.com/methodology/",
+      "canonical_mismatch": false,
+      "og_image_absolute": true,
+      "noindex": false
+    },
+    {
+      "path": "privacy/index.html",
+      "title": "Privacy Policy — EPCS Hermes — Insight Gaps Bureau",
+      "canonical": "https://www.insightgaps.com/privacy/",
+      "h1": [
+        "Privacy Policy — EPCS Hermes"
+      ],
+      "meta": {
+        "viewport": "width=device-width, initial-scale=1.0",
+        "description": "Privacy policy for the EPCS Hermes application: a private, single-operator tool with access to the operator",
+        "theme-color": "#16130f",
+        "twitter:card": "summary_large_image",
+        "twitter:image": "https://www.insightgaps.com/assets/img/og-image.png",
+        "twitter:image:alt": "Insight Gaps Bureau wordmark: Evidence before narrative. Wordmark only, not a photograph.",
+        "twitter:title": "Privacy Policy — EPCS Hermes",
+        "twitter:description": "Privacy policy for the EPCS Hermes application: a private, single-operator tool with access to the operator"
+      },
+      "og": {
+        "og:type": "website",
+        "og:site_name": "Insight Gaps Bureau",
+        "og:title": "Privacy Policy — EPCS Hermes",
+        "og:description": "Privacy policy for the EPCS Hermes application: a private, single-operator tool with access to the operator",
+        "og:url": "https://www.insightgaps.com/privacy/",
+        "og:image": "https://www.insightgaps.com/assets/img/og-image.png",
+        "og:image:width": "1200",
+        "og:image:height": "630",
+        "og:image:alt": "Insight Gaps Bureau wordmark: Evidence before narrative. Independent forensic data journalism from Dhaka. Wordmark only, not a photograph and not chart data."
+      },
+      "css": [
+        "/assets/css/style.css"
+      ],
+      "js": [],
+      "inline_js": true,
+      "forms": [],
+      "meta_refresh": null,
+      "local_refs": [
+        "/",
+        "/about/",
+        "/about/#funding",
+        "/archive/",
+        "/assets/css/style.css",
+        "/corrections/",
+        "/evidence/",
+        "/feed.xml",
+        "/investigations/",
+        "/methodology/",
+        "/methodology/#ethics",
+        "/methodology/#verification",
+        "/search/"
+      ],
+      "external_links": [],
+      "fetches": [],
+      "pagefind": false,
+      "zero_state_markers": [],
+      "broken_local_refs": [],
+      "type": "privacy",
+      "uri": "/privacy/",
+      "expected_canonical": "https://www.insightgaps.com/privacy/",
+      "canonical_mismatch": false,
+      "og_image_absolute": true,
+      "noindex": false
+    },
+    {
+      "path": "search/index.html",
+      "title": "Search — Insight Gaps Bureau",
+      "canonical": "https://www.insightgaps.com/search/",
+      "h1": [
+        "Search"
+      ],
+      "meta": {
+        "viewport": "width=device-width, initial-scale=1.0",
+        "description": "Search published investigations, evidence, and methodology.",
+        "theme-color": "#16130f",
+        "twitter:card": "summary_large_image",
+        "twitter:image": "https://www.insightgaps.com/assets/img/og-image.png",
+        "twitter:image:alt": "Insight Gaps Bureau wordmark: Evidence before narrative. Wordmark only, not a photograph.",
+        "twitter:title": "Search",
+        "twitter:description": "Search published investigations, evidence, and methodology."
+      },
+      "og": {
+        "og:type": "website",
+        "og:site_name": "Insight Gaps Bureau",
+        "og:title": "Search",
+        "og:description": "Search published investigations, evidence, and methodology.",
+        "og:url": "https://www.insightgaps.com/search/",
+        "og:image": "https://www.insightgaps.com/assets/img/og-image.png",
+        "og:image:width": "1200",
+        "og:image:height": "630",
+        "og:image:alt": "Insight Gaps Bureau wordmark: Evidence before narrative. Independent forensic data journalism from Dhaka. Wordmark only, not a photograph and not chart data."
+      },
+      "css": [
+        "/_pagefind/pagefind-ui.css",
+        "/assets/css/style.css"
+      ],
+      "js": [
+        "/_pagefind/pagefind-ui.js"
+      ],
+      "inline_js": true,
+      "forms": [],
+      "meta_refresh": null,
+      "local_refs": [
+        "/",
+        "/_pagefind/pagefind-ui.css",
+        "/_pagefind/pagefind-ui.js",
+        "/about/",
+        "/about/#funding",
+        "/archive/",
+        "/assets/css/style.css",
+        "/corrections/",
+        "/evidence/",
+        "/feed.xml",
+        "/investigations/",
+        "/methodology/",
+        "/methodology/#ethics",
+        "/methodology/#verification",
+        "/search/"
+      ],
+      "external_links": [],
+      "fetches": [],
+      "pagefind": true,
+      "zero_state_markers": [],
+      "broken_local_refs": [
+        "/_pagefind/pagefind-ui.css",
+        "/_pagefind/pagefind-ui.js"
+      ],
+      "type": "search",
+      "uri": "/search/",
+      "expected_canonical": "https://www.insightgaps.com/search/",
+      "canonical_mismatch": false,
+      "og_image_absolute": true,
+      "noindex": false
+    },
+    {
+      "path": "trust/ai-use/index.html",
+      "title": "AI Use Disclosure — Insight Gaps Bureau",
+      "canonical": "https://www.insightgaps.com/trust/ai-use/",
+      "h1": [
+        "AI Use Disclosure"
+      ],
+      "meta": {
+        "viewport": "width=device-width, initial-scale=1.0",
+        "description": "How AI tools are and are not used by the Insight Gaps Bureau.",
+        "theme-color": "#16130f",
+        "twitter:card": "summary_large_image",
+        "twitter:image": "https://www.insightgaps.com/assets/img/og-image.png",
+        "twitter:image:alt": "Insight Gaps Bureau wordmark: Evidence before narrative. Wordmark only, not a photograph.",
+        "twitter:title": "AI Use Disclosure",
+        "twitter:description": "How AI tools are and are not used by the Insight Gaps Bureau."
+      },
+      "og": {
+        "og:type": "website",
+        "og:site_name": "Insight Gaps Bureau",
+        "og:title": "AI Use Disclosure",
+        "og:description": "How AI tools are and are not used by the Insight Gaps Bureau.",
+        "og:url": "https://www.insightgaps.com/trust/ai-use/",
+        "og:image": "https://www.insightgaps.com/assets/img/og-image.png",
+        "og:image:width": "1200",
+        "og:image:height": "630",
+        "og:image:alt": "Insight Gaps Bureau wordmark: Evidence before narrative. Independent forensic data journalism from Dhaka. Wordmark only, not a photograph and not chart data."
+      },
+      "css": [
+        "/assets/css/style.css"
+      ],
+      "js": [],
+      "inline_js": true,
+      "forms": [],
+      "meta_refresh": null,
+      "local_refs": [
+        "/",
+        "/about/",
+        "/about/#funding",
+        "/archive/",
+        "/assets/css/style.css",
+        "/corrections/",
+        "/evidence/",
+        "/feed.xml",
+        "/investigations/",
+        "/methodology/",
+        "/methodology/#ethics",
+        "/methodology/#verification",
+        "/search/"
+      ],
+      "external_links": [],
+      "fetches": [],
+      "pagefind": false,
+      "zero_state_markers": [],
+      "broken_local_refs": [],
+      "type": "trust",
+      "uri": "/trust/ai-use/",
+      "expected_canonical": "https://www.insightgaps.com/trust/ai-use/",
+      "canonical_mismatch": false,
+      "og_image_absolute": true,
+      "noindex": false
+    },
+    {
+      "path": "trust/corrections/index.html",
+      "title": "Corrections Policy &amp; Public Log — Insight Gaps Bureau",
+      "canonical": "https://www.insightgaps.com/corrections/",
+      "h1": [
+        "Corrections Policy &amp; Log"
+      ],
+      "meta": {
+        "viewport": "width=device-width, initial-scale=1.0",
+        "description": "Permanent, append-only corrections log of Insight Gaps Bureau. Every revision is dated, documented on the story, and preserved here.",
+        "theme-color": "#16130f",
+        "twitter:card": "summary_large_image",
+        "twitter:image": "https://www.insightgaps.com/assets/img/og-image.png",
+        "twitter:title": "Corrections Policy &amp; Public Log — Insight Gaps Bureau",
+        "twitter:description": "Permanent, append-only corrections log of Insight Gaps Bureau."
+      },
+      "og": {
+        "og:type": "website",
+        "og:site_name": "Insight Gaps Bureau",
+        "og:title": "Corrections Policy &amp; Public Log — Insight Gaps Bureau",
+        "og:description": "Permanent, append-only corrections log of Insight Gaps Bureau. Every revision is dated, documented on the story, and preserved here.",
+        "og:url": "https://www.insightgaps.com/corrections/",
+        "og:image": "https://www.insightgaps.com/assets/img/og-image.png",
+        "og:image:width": "1200",
+        "og:image:height": "630",
+        "og:image:alt": "Insight Gaps Bureau wordmark: Evidence before narrative. Independent forensic data journalism from Dhaka."
+      },
+      "css": [
+        "/assets/css/style.css"
+      ],
+      "js": [],
+      "inline_js": true,
+      "forms": [],
+      "meta_refresh": null,
+      "local_refs": [
+        "/",
+        "/about/",
+        "/about/#funding",
+        "/archive/",
+        "/assets/css/style.css",
+        "/contact/",
+        "/corrections/",
+        "/evidence/",
+        "/feed.xml",
+        "/investigations/",
+        "/methodology/",
+        "/methodology/#ethics",
+        "/methodology/#verification",
+        "/search/"
+      ],
+      "external_links": [],
+      "fetches": [],
+      "pagefind": false,
+      "zero_state_markers": [],
+      "broken_local_refs": [],
+      "type": "trust",
+      "uri": "/trust/corrections/",
+      "expected_canonical": "https://www.insightgaps.com/trust/corrections/",
+      "canonical_mismatch": true,
+      "og_image_absolute": true,
+      "noindex": false
+    },
+    {
+      "path": "trust/methodology/index.html",
+      "title": "Methodology &amp; Standards — Insight Gaps Bureau",
+      "canonical": "https://www.insightgaps.com/methodology/",
+      "h1": [
+        "Methodology &amp; Standards"
+      ],
+      "meta": {
+        "viewport": "width=device-width, initial-scale=1.0",
+        "description": "Methodology, verification rules, and ethics framework of Insight Gaps Bureau. Evidence before narrative, public data only, and reproducible data audits.",
+        "theme-color": "#16130f",
+        "twitter:card": "summary_large_image",
+        "twitter:image": "https://www.insightgaps.com/assets/img/og-image.png",
+        "twitter:title": "Methodology &amp; Standards — Insight Gaps Bureau",
+        "twitter:description": "Methodology, verification rules, and ethics framework of Insight Gaps Bureau."
+      },
+      "og": {
+        "og:type": "website",
+        "og:site_name": "Insight Gaps Bureau",
+        "og:title": "Methodology &amp; Standards — Insight Gaps Bureau",
+        "og:description": "Methodology, verification rules, and ethics framework of Insight Gaps Bureau. Evidence before narrative, public data only, and reproducible data audits.",
+        "og:url": "https://www.insightgaps.com/methodology/",
+        "og:image": "https://www.insightgaps.com/assets/img/og-image.png",
+        "og:image:width": "1200",
+        "og:image:height": "630",
+        "og:image:alt": "Insight Gaps Bureau wordmark: Evidence before narrative. Independent forensic data journalism from Dhaka."
+      },
+      "css": [
+        "/assets/css/style.css"
+      ],
+      "js": [],
+      "inline_js": true,
+      "forms": [],
+      "meta_refresh": null,
+      "local_refs": [
+        "/",
+        "/about/",
+        "/about/#funding",
+        "/archive/",
+        "/assets/css/style.css",
+        "/corrections/",
+        "/evidence/",
+        "/feed.xml",
+        "/investigations/",
+        "/methodology/",
+        "/methodology/#ethics",
+        "/methodology/#verification",
+        "/search/"
+      ],
+      "external_links": [
+        "https://github.com/insightgaps/insightgaps.github.io/blob/main/docs/office/",
+        "https://github.com/insightgaps/insightgaps.github.io/blob/main/docs/rules-and-methods.md"
+      ],
+      "fetches": [],
+      "pagefind": false,
+      "zero_state_markers": [],
+      "broken_local_refs": [],
+      "type": "trust",
+      "uri": "/trust/methodology/",
+      "expected_canonical": "https://www.insightgaps.com/trust/methodology/",
+      "canonical_mismatch": true,
+      "og_image_absolute": true,
+      "noindex": false
+    }
+  ],
+  "protected_tree_metadata_only": [
+    {
+      "path": "analysis/property-preservation/class/01-the-house-is-born/index.html",
+      "size_bytes": 2689
+    },
+    {
+      "path": "analysis/property-preservation/class/02-the-chain/index.html",
+      "size_bytes": 2667
+    },
+    {
+      "path": "analysis/property-preservation/class/03-the-peaks-and-the-loop/index.html",
+      "size_bytes": 2556
+    },
+    {
+      "path": "analysis/property-preservation/class/04-the-flood/index.html",
+      "size_bytes": 2527
+    },
+    {
+      "path": "analysis/property-preservation/class/05-the-reckoning/index.html",
+      "size_bytes": 2590
+    },
+    {
+      "path": "analysis/property-preservation/class/06-the-rules-arrive/index.html",
+      "size_bytes": 2664
+    },
+    {
+      "path": "analysis/property-preservation/class/07-the-system-today/index.html",
+      "size_bytes": 2632
+    },
+    {
+      "path": "analysis/property-preservation/class/08-the-work-order/index.html",
+      "size_bytes": 2605
+    },
+    {
+      "path": "analysis/property-preservation/class/09-the-permission-gate/index.html",
+      "size_bytes": 2598
+    },
+    {
+      "path": "analysis/property-preservation/class/10-the-property/index.html",
+      "size_bytes": 2624
+    },
+    {
+      "path": "analysis/property-preservation/class/11-the-jobs/index.html",
+      "size_bytes": 2585
+    },
+    {
+      "path": "analysis/property-preservation/class/12-grass-secure/index.html",
+      "size_bytes": 2539
+    },
+    {
+      "path": "analysis/property-preservation/class/13-winterization/index.html",
+      "size_bytes": 2628
+    },
+    {
+      "path": "analysis/property-preservation/class/14-eviction/index.html",
+      "size_bytes": 2628
+    },
+    {
+      "path": "analysis/property-preservation/class/15-debris-inspection/index.html",
+      "size_bytes": 2522
+    },
+    {
+      "path": "analysis/property-preservation/class/16-damage/index.html",
+      "size_bytes": 2557
+    },
+    {
+      "path": "analysis/property-preservation/class/17-proof/index.html",
+      "size_bytes": 2409
+    },
+    {
+      "path": "analysis/property-preservation/class/18-the-office/index.html",
+      "size_bytes": 2602
+    },
+    {
+      "path": "analysis/property-preservation/class/19-the-queue-and-judgment/index.html",
+      "size_bytes": 2674
+    },
+    {
+      "path": "analysis/property-preservation/class/20-the-future/index.html",
+      "size_bytes": 2584
+    },
+    {
+      "path": "analysis/property-preservation/class/img/01.svg",
+      "size_bytes": 733
+    },
+    {
+      "path": "analysis/property-preservation/class/img/02.svg",
+      "size_bytes": 729
+    },
+    {
+      "path": "analysis/property-preservation/class/img/03.svg",
+      "size_bytes": 735
+    },
+    {
+      "path": "analysis/property-preservation/class/img/04.svg",
+      "size_bytes": 727
+    },
+    {
+      "path": "analysis/property-preservation/class/img/05.svg",
+      "size_bytes": 741
+    },
+    {
+      "path": "analysis/property-preservation/class/img/06.svg",
+      "size_bytes": 735
+    },
+    {
+      "path": "analysis/property-preservation/class/img/07.svg",
+      "size_bytes": 731
+    },
+    {
+      "path": "analysis/property-preservation/class/img/08.svg",
+      "size_bytes": 711
+    },
+    {
+      "path": "analysis/property-preservation/class/img/09.svg",
+      "size_bytes": 737
+    },
+    {
+      "path": "analysis/property-preservation/class/img/10.svg",
+      "size_bytes": 731
+    },
+    {
+      "path": "analysis/property-preservation/class/img/11.svg",
+      "size_bytes": 713
+    },
+    {
+      "path": "analysis/property-preservation/class/img/12.svg",
+      "size_bytes": 729
+    },
+    {
+      "path": "analysis/property-preservation/class/img/13.svg",
+      "size_bytes": 737
+    },
+    {
+      "path": "analysis/property-preservation/class/img/14.svg",
+      "size_bytes": 727
+    },
+    {
+      "path": "analysis/property-preservation/class/img/15.svg",
+      "size_bytes": 730
+    },
+    {
+      "path": "analysis/property-preservation/class/img/16.svg",
+      "size_bytes": 738
+    },
+    {
+      "path": "analysis/property-preservation/class/img/17.svg",
+      "size_bytes": 731
+    },
+    {
+      "path": "analysis/property-preservation/class/img/18.svg",
+      "size_bytes": 735
+    },
+    {
+      "path": "analysis/property-preservation/class/img/19.svg",
+      "size_bytes": 746
+    },
+    {
+      "path": "analysis/property-preservation/class/img/20.svg",
+      "size_bytes": 735
+    },
+    {
+      "path": "analysis/property-preservation/class/index.html",
+      "size_bytes": 3985
+    },
+    {
+      "path": "analysis/property-preservation/data/build-os.ps1",
+      "size_bytes": 123651
+    },
+    {
+      "path": "analysis/property-preservation/data/computed-2026-11-10.json",
+      "size_bytes": 40637
+    },
+    {
+      "path": "analysis/property-preservation/data/demo-os-2026-11-10/bids.json",
+      "size_bytes": 193457
+    },
+    {
+      "path": "analysis/property-preservation/data/demo-os-2026-11-10/clients.json",
+      "size_bytes": 1672
+    },
+    {
+      "path": "analysis/property-preservation/data/demo-os-2026-11-10/crew.json",
+      "size_bytes": 3664
+    },
+    {
+      "path": "analysis/property-preservation/data/demo-os-2026-11-10/crew_messages.json",
+      "size_bytes": 305448
+    },
+    {
+      "path": "analysis/property-preservation/data/demo-os-2026-11-10/invoices.json",
+      "size_bytes": 97520
+    },
+    {
+      "path": "analysis/property-preservation/data/demo-os-2026-11-10/manifest.json",
+      "size_bytes": 576
+    },
+    {
+      "path": "analysis/property-preservation/data/demo-os-2026-11-10/payments.json",
+      "size_bytes": 99922
+    },
+    {
+      "path": "analysis/property-preservation/data/demo-os-2026-11-10/problems.json",
+      "size_bytes": 4726
+    },
+    {
+      "path": "analysis/property-preservation/data/demo-os-2026-11-10/properties.json",
+      "size_bytes": 42763
+    },
+    {
+      "path": "analysis/property-preservation/data/demo-os-2026-11-10/work_orders.json",
+      "size_bytes": 423319
+    },
+    {
+      "path": "analysis/property-preservation/data/verify.ps1",
+      "size_bytes": 10633
+    },
+    {
+      "path": "analysis/property-preservation/demo/index.html",
+      "size_bytes": 738
+    },
+    {
+      "path": "analysis/property-preservation/index.html",
+      "size_bytes": 17216
+    },
+    {
+      "path": "analysis/property-preservation/os/assets/os.css",
+      "size_bytes": 4571
+    },
+    {
+      "path": "analysis/property-preservation/os/assets/os.js",
+      "size_bytes": 8224
+    },
+    {
+      "path": "analysis/property-preservation/os/assets/search-index.json",
+      "size_bytes": 1048219
+    },
+    {
+      "path": "analysis/property-preservation/os/bids/index.html",
+      "size_bytes": 219900
+    },
+    {
+      "path": "analysis/property-preservation/os/clients/index.html",
+      "size_bytes": 15157
+    },
+    {
+      "path": "analysis/property-preservation/os/command-board/index.html",
+      "size_bytes": 6722
+    },
+    {
+      "path": "analysis/property-preservation/os/crew/index.html",
+      "size_bytes": 13126
+    },
+    {
+      "path": "analysis/property-preservation/os/deadlines/index.html",
+      "size_bytes": 46285
+    },
+    {
+      "path": "analysis/property-preservation/os/growth/index.html",
+      "size_bytes": 5721
+    },
+    {
+      "path": "analysis/property-preservation/os/intake/index.html",
+      "size_bytes": 26285
+    },
+    {
+      "path": "analysis/property-preservation/os/invoices/index.html",
+      "size_bytes": 110683
+    },
+    {
+      "path": "analysis/property-preservation/os/live-ops/index.html",
+      "size_bytes": 14727
+    },
+    {
+      "path": "analysis/property-preservation/os/losses/index.html",
+      "size_bytes": 9879
+    },
+    {
+      "path": "analysis/property-preservation/os/meeting-brief/index.html",
+      "size_bytes": 10431
+    },
+    {
+      "path": "analysis/property-preservation/os/payments/index.html",
+      "size_bytes": 108548
+    },
+    {
+      "path": "analysis/property-preservation/os/photo-qc/index.html",
+      "size_bytes": 228493
+    },
+    {
+      "path": "analysis/property-preservation/os/problems/index.html",
+      "size_bytes": 11277
+    },
+    {
+      "path": "analysis/property-preservation/os/property-master/DEMO-P-001/index.html",
+      "size_bytes": 11390
+    },
+    {
+      "path": "analysis/property-preservation/os/property-master/DEMO-P-002/index.html",
+      "size_bytes": 14322
+    },
+    {
+      "path": "analysis/property-preservation/os/property-master/DEMO-P-003/index.html",
+      "size_bytes": 13604
+    },
+    {
+      "path": "analysis/property-preservation/os/property-master/DEMO-P-004/index.html",
+      "size_bytes": 12569
+    },
+    {
+      "path": "analysis/property-preservation/os/property-master/DEMO-P-005/index.html",
+      "size_bytes": 15255
+    },
+    {
+      "path": "analysis/property-preservation/os/property-master/DEMO-P-006/index.html",
+      "size_bytes": 15606
+    },
+    {
+      "path": "analysis/property-preservation/os/property-master/DEMO-P-007/index.html",
+      "size_bytes": 11071
+    },
+    {
+      "path": "analysis/property-preservation/os/property-master/DEMO-P-008/index.html",
+      "size_bytes": 15632
+    },
+    {
+      "path": "analysis/property-preservation/os/property-master/DEMO-P-009/index.html",
+      "size_bytes": 10902
+    },
+    {
+      "path": "analysis/property-preservation/os/property-master/DEMO-P-010/index.html",
+      "size_bytes": 17608
+    },
+    {
+      "path": "analysis/property-preservation/os/property-master/DEMO-P-011/index.html",
+      "size_bytes": 13006
+    },
+    {
+      "path": "analysis/property-preservation/os/property-master/DEMO-P-012/index.html",
+      "size_bytes": 12124
+    },
+    {
+      "path": "analysis/property-preservation/os/property-master/DEMO-P-013/index.html",
+      "size_bytes": 17124
+    },
+    {
+      "path": "analysis/property-preservation/os/property-master/DEMO-P-014/index.html",
+      "size_bytes": 12271
+    },
+    {
+      "path": "analysis/property-preservation/os/property-master/DEMO-P-015/index.html",
+      "size_bytes": 12761
+    },
+    {
+      "path": "analysis/property-preservation/os/property-master/DEMO-P-016/index.html",
+      "size_bytes": 14234
+    },
+    {
+      "path": "analysis/property-preservation/os/property-master/DEMO-P-017/index.html",
+      "size_bytes": 12116
+    },
+    {
+      "path": "analysis/property-preservation/os/property-master/DEMO-P-018/index.html",
+      "size_bytes": 15287
+    },
+    {
+      "path": "analysis/property-preservation/os/property-master/DEMO-P-019/index.html",
+      "size_bytes": 11961
+    },
+    {
+      "path": "analysis/property-preservation/os/property-master/DEMO-P-020/index.html",
+      "size_bytes": 11912
+    },
+    {
+      "path": "analysis/property-preservation/os/property-master/DEMO-P-021/index.html",
+      "size_bytes": 13294
+    },
+    {
+      "path": "analysis/property-preservation/os/property-master/DEMO-P-022/index.html",
+      "size_bytes": 14008
+    },
+    {
+      "path": "analysis/property-preservation/os/property-master/DEMO-P-023/index.html",
+      "size_bytes": 13500
+    },
+    {
+      "path": "analysis/property-preservation/os/property-master/DEMO-P-024/index.html",
+      "size_bytes": 12476
+    },
+    {
+      "path": "analysis/property-preservation/os/property-master/DEMO-P-025/index.html",
+      "size_bytes": 15155
+    },
+    {
+      "path": "analysis/property-preservation/os/property-master/DEMO-P-026/index.html",
+      "size_bytes": 15274
+    },
+    {
+      "path": "analysis/property-preservation/os/property-master/DEMO-P-027/index.html",
+      "size_bytes": 12872
+    },
+    {
+      "path": "analysis/property-preservation/os/property-master/DEMO-P-028/index.html",
+      "size_bytes": 16867
+    },
+    {
+      "path": "analysis/property-preservation/os/property-master/DEMO-P-029/index.html",
+      "size_bytes": 16996
+    },
+    {
+      "path": "analysis/property-preservation/os/property-master/DEMO-P-030/index.html",
+      "size_bytes": 18160
+    },
+    {
+      "path": "analysis/property-preservation/os/property-master/DEMO-P-031/index.html",
+      "size_bytes": 16671
+    },
+    {
+      "path": "analysis/property-preservation/os/property-master/DEMO-P-032/index.html",
+      "size_bytes": 16907
+    },
+    {
+      "path": "analysis/property-preservation/os/property-master/DEMO-P-033/index.html",
+      "size_bytes": 12400
+    },
+    {
+      "path": "analysis/property-preservation/os/property-master/DEMO-P-034/index.html",
+      "size_bytes": 18281
+    },
+    {
+      "path": "analysis/property-preservation/os/property-master/DEMO-P-035/index.html",
+      "size_bytes": 8413
+    },
+    {
+      "path": "analysis/property-preservation/os/property-master/DEMO-P-036/index.html",
+      "size_bytes": 17375
+    },
+    {
+      "path": "analysis/property-preservation/os/property-master/DEMO-P-037/index.html",
+      "size_bytes": 17826
+    },
+    {
+      "path": "analysis/property-preservation/os/property-master/DEMO-P-038/index.html",
+      "size_bytes": 10233
+    },
+    {
+      "path": "analysis/property-preservation/os/property-master/DEMO-P-039/index.html",
+      "size_bytes": 12602
+    },
+    {
+      "path": "analysis/property-preservation/os/property-master/DEMO-P-040/index.html",
+      "size_bytes": 12362
+    },
+    {
+      "path": "analysis/property-preservation/os/property-master/DEMO-P-041/index.html",
+      "size_bytes": 13952
+    },
+    {
+      "path": "analysis/property-preservation/os/property-master/DEMO-P-042/index.html",
+      "size_bytes": 17136
+    },
+    {
+      "path": "analysis/property-preservation/os/property-master/DEMO-P-043/index.html",
+      "size_bytes": 7990
+    },
+    {
+      "path": "analysis/property-preservation/os/property-master/DEMO-P-044/index.html",
+      "size_bytes": 13534
+    },
+    {
+      "path": "analysis/property-preservation/os/property-master/DEMO-P-045/index.html",
+      "size_bytes": 14234
+    },
+    {
+      "path": "analysis/property-preservation/os/property-master/DEMO-P-046/index.html",
+      "size_bytes": 12994
+    },
+    {
+      "path": "analysis/property-preservation/os/property-master/DEMO-P-047/index.html",
+      "size_bytes": 15862
+    },
+    {
+      "path": "analysis/property-preservation/os/property-master/DEMO-P-048/index.html",
+      "size_bytes": 9762
+    },
+    {
+      "path": "analysis/property-preservation/os/property-master/DEMO-P-049/index.html",
+      "size_bytes": 16157
+    },
+    {
+      "path": "analysis/property-preservation/os/property-master/DEMO-P-050/index.html",
+      "size_bytes": 13293
+    },
+    {
+      "path": "analysis/property-preservation/os/property-master/DEMO-P-051/index.html",
+      "size_bytes": 16893
+    },
+    {
+      "path": "analysis/property-preservation/os/property-master/DEMO-P-052/index.html",
+      "size_bytes": 18904
+    },
+    {
+      "path": "analysis/property-preservation/os/property-master/DEMO-P-053/index.html",
+      "size_bytes": 17554
+    },
+    {
+      "path": "analysis/property-preservation/os/property-master/DEMO-P-054/index.html",
+      "size_bytes": 17237
+    },
+    {
+      "path": "analysis/property-preservation/os/property-master/DEMO-P-055/index.html",
+      "size_bytes": 7528
+    },
+    {
+      "path": "analysis/property-preservation/os/property-master/DEMO-P-056/index.html",
+      "size_bytes": 15511
+    },
+    {
+      "path": "analysis/property-preservation/os/property-master/DEMO-P-057/index.html",
+      "size_bytes": 12456
+    },
+    {
+      "path": "analysis/property-preservation/os/property-master/DEMO-P-058/index.html",
+      "size_bytes": 14327
+    },
+    {
+      "path": "analysis/property-preservation/os/property-master/DEMO-P-059/index.html",
+      "size_bytes": 11290
+    },
+    {
+      "path": "analysis/property-preservation/os/property-master/DEMO-P-060/index.html",
+      "size_bytes": 16956
+    },
+    {
+      "path": "analysis/property-preservation/os/property-master/DEMO-P-061/index.html",
+      "size_bytes": 16991
+    },
+    {
+      "path": "analysis/property-preservation/os/property-master/DEMO-P-062/index.html",
+      "size_bytes": 14818
+    },
+    {
+      "path": "analysis/property-preservation/os/property-master/DEMO-P-063/index.html",
+      "size_bytes": 14667
+    },
+    {
+      "path": "analysis/property-preservation/os/property-master/DEMO-P-064/index.html",
+      "size_bytes": 9875
+    },
+    {
+      "path": "analysis/property-preservation/os/property-master/DEMO-P-065/index.html",
+      "size_bytes": 17008
+    },
+    {
+      "path": "analysis/property-preservation/os/property-master/DEMO-P-066/index.html",
+      "size_bytes": 8830
+    },
+    {
+      "path": "analysis/property-preservation/os/property-master/DEMO-P-067/index.html",
+      "size_bytes": 13824
+    },
+    {
+      "path": "analysis/property-preservation/os/property-master/DEMO-P-068/index.html",
+      "size_bytes": 18101
+    },
+    {
+      "path": "analysis/property-preservation/os/property-master/DEMO-P-069/index.html",
+      "size_bytes": 13628
+    },
+    {
+      "path": "analysis/property-preservation/os/property-master/DEMO-P-070/index.html",
+      "size_bytes": 18191
+    },
+    {
+      "path": "analysis/property-preservation/os/property-master/DEMO-P-071/index.html",
+      "size_bytes": 11978
+    },
+    {
+      "path": "analysis/property-preservation/os/property-master/DEMO-P-072/index.html",
+      "size_bytes": 13354
+    },
+    {
+      "path": "analysis/property-preservation/os/property-master/DEMO-P-073/index.html",
+      "size_bytes": 12187
+    },
+    {
+      "path": "analysis/property-preservation/os/property-master/DEMO-P-074/index.html",
+      "size_bytes": 10389
+    },
+    {
+      "path": "analysis/property-preservation/os/property-master/DEMO-P-075/index.html",
+      "size_bytes": 12488
+    },
+    {
+      "path": "analysis/property-preservation/os/property-master/DEMO-P-076/index.html",
+      "size_bytes": 13974
+    },
+    {
+      "path": "analysis/property-preservation/os/property-master/DEMO-P-077/index.html",
+      "size_bytes": 10723
+    },
+    {
+      "path": "analysis/property-preservation/os/property-master/DEMO-P-078/index.html",
+      "size_bytes": 16258
+    },
+    {
+      "path": "analysis/property-preservation/os/property-master/DEMO-P-079/index.html",
+      "size_bytes": 13860
+    },
+    {
+      "path": "analysis/property-preservation/os/property-master/DEMO-P-080/index.html",
+      "size_bytes": 15940
+    },
+    {
+      "path": "analysis/property-preservation/os/property-master/DEMO-P-081/index.html",
+      "size_bytes": 15128
+    },
+    {
+      "path": "analysis/property-preservation/os/property-master/DEMO-P-082/index.html",
+      "size_bytes": 13937
+    },
+    {
+      "path": "analysis/property-preservation/os/property-master/DEMO-P-083/index.html",
+      "size_bytes": 13081
+    },
+    {
+      "path": "analysis/property-preservation/os/property-master/DEMO-P-084/index.html",
+      "size_bytes": 13246
+    },
+    {
+      "path": "analysis/property-preservation/os/property-master/DEMO-P-085/index.html",
+      "size_bytes": 11820
+    },
+    {
+      "path": "analysis/property-preservation/os/property-master/DEMO-P-086/index.html",
+      "size_bytes": 14491
+    },
+    {
+      "path": "analysis/property-preservation/os/property-master/DEMO-P-087/index.html",
+      "size_bytes": 14851
+    },
+    {
+      "path": "analysis/property-preservation/os/property-master/DEMO-P-088/index.html",
+      "size_bytes": 14298
+    },
+    {
+      "path": "analysis/property-preservation/os/property-master/DEMO-P-089/index.html",
+      "size_bytes": 14490
+    },
+    {
+      "path": "analysis/property-preservation/os/property-master/DEMO-P-090/index.html",
+      "size_bytes": 10454
+    },
+    {
+      "path": "analysis/property-preservation/os/property-master/DEMO-P-091/index.html",
+      "size_bytes": 16407
+    },
+    {
+      "path": "analysis/property-preservation/os/property-master/DEMO-P-092/index.html",
+      "size_bytes": 17165
+    },
+    {
+      "path": "analysis/property-preservation/os/property-master/DEMO-P-093/index.html",
+      "size_bytes": 7874
+    },
+    {
+      "path": "analysis/property-preservation/os/property-master/DEMO-P-094/index.html",
+      "size_bytes": 14090
+    },
+    {
+      "path": "analysis/property-preservation/os/property-master/DEMO-P-095/index.html",
+      "size_bytes": 13030
+    },
+    {
+      "path": "analysis/property-preservation/os/property-master/DEMO-P-096/index.html",
+      "size_bytes": 13407
+    },
+    {
+      "path": "analysis/property-preservation/os/property-master/DEMO-P-097/index.html",
+      "size_bytes": 14838
+    },
+    {
+      "path": "analysis/property-preservation/os/property-master/DEMO-P-098/index.html",
+      "size_bytes": 10271
+    },
+    {
+      "path": "analysis/property-preservation/os/property-master/DEMO-P-099/index.html",
+      "size_bytes": 12541
+    },
+    {
+      "path": "analysis/property-preservation/os/property-master/DEMO-P-100/index.html",
+      "size_bytes": 13851
+    },
+    {
+      "path": "analysis/property-preservation/os/property-master/DEMO-P-101/index.html",
+      "size_bytes": 11123
+    },
+    {
+      "path": "analysis/property-preservation/os/property-master/DEMO-P-102/index.html",
+      "size_bytes": 10841
+    },
+    {
+      "path": "analysis/property-preservation/os/property-master/DEMO-P-103/index.html",
+      "size_bytes": 13096
+    },
+    {
+      "path": "analysis/property-preservation/os/property-master/DEMO-P-104/index.html",
+      "size_bytes": 7374
+    },
+    {
+      "path": "analysis/property-preservation/os/property-master/DEMO-P-105/index.html",
+      "size_bytes": 10427
+    },
+    {
+      "path": "analysis/property-preservation/os/property-master/DEMO-P-106/index.html",
+      "size_bytes": 6900
+    },
+    {
+      "path": "analysis/property-preservation/os/property-master/DEMO-P-107/index.html",
+      "size_bytes": 10779
+    },
+    {
+      "path": "analysis/property-preservation/os/property-master/DEMO-P-108/index.html",
+      "size_bytes": 6918
+    },
+    {
+      "path": "analysis/property-preservation/os/property-master/index.html",
+      "size_bytes": 42614
+    },
+    {
+      "path": "analysis/property-preservation/os/quo/index.html",
+      "size_bytes": 345269
+    },
+    {
+      "path": "analysis/property-preservation/os/search/index.html",
+      "size_bytes": 5326
+    },
+    {
+      "path": "analysis/property-preservation/os/submission-queue/index.html",
+      "size_bytes": 16699
+    },
+    {
+      "path": "analysis/property-preservation/os/team-access/index.html",
+      "size_bytes": 5533
+    },
+    {
+      "path": "analysis/property-preservation/os/visual-twin/index.html",
+      "size_bytes": 174191
+    },
+    {
+      "path": "analysis/property-preservation/os/war-room/index.html",
+      "size_bytes": 7221
+    },
+    {
+      "path": "analysis/property-preservation/os/work-orders/detail/index.html",
+      "size_bytes": 4227
+    },
+    {
+      "path": "analysis/property-preservation/os/work-orders/index.html",
+      "size_bytes": 214472
+    },
+    {
+      "path": "analysis/property-preservation/test/index.html",
+      "size_bytes": 20681
+    },
+    {
+      "path": "preservation/exam/index.html",
+      "size_bytes": 55783
+    },
+    {
+      "path": "preservation/index.html",
+      "size_bytes": 11380
+    }
+  ],
+  "legacy_alternate_routes": [
+    "investigations/blood-routes-best/index.html",
+    "investigations/blood-routes-story/index.html",
+    "investigations/blood-routes-v2/index.html",
+    "investigations/the-impunity-machine-best/index.html",
+    "investigations/the-impunity-machine-v2/index.html",
+    "investigations/the-impunity-machine/detailed/index.html",
+    "investigations/the-impunity-machine/tracker/index.html",
+    "investigations/the-lead-belt-best/index.html",
+    "investigations/the-lead-belt-v2/index.html"
+  ],
+  "duplicate_trust_routes": {
+    "root_corrections": true,
+    "root_methodology": true
+  },
+  "missing_build_sources": [
+    "content",
+    "config",
+    "corrections.log.jsonl",
+    "public"
+  ],
+  "manifest_checks": {
+    "sitemap_urls_without_file": [],
+    "routes_missing_from_sitemap": [
+      "/404.html",
+      "/analysis/property-preservation/class/",
+      "/analysis/property-preservation/class/01-the-house-is-born/",
+      "/analysis/property-preservation/class/02-the-chain/",
+      "/analysis/property-preservation/class/03-the-peaks-and-the-loop/",
+      "/analysis/property-preservation/class/04-the-flood/",
+      "/analysis/property-preservation/class/05-the-reckoning/",
+      "/analysis/property-preservation/class/06-the-rules-arrive/",
+      "/analysis/property-preservation/class/07-the-system-today/",
+      "/analysis/property-preservation/class/08-the-work-order/",
+      "/analysis/property-preservation/class/09-the-permission-gate/",
+      "/analysis/property-preservation/class/10-the-property/",
+      "/analysis/property-preservation/class/11-the-jobs/",
+      "/analysis/property-preservation/class/12-grass-secure/",
+      "/analysis/property-preservation/class/13-winterization/",
+      "/analysis/property-preservation/class/14-eviction/",
+      "/analysis/property-preservation/class/15-debris-inspection/",
+      "/analysis/property-preservation/class/16-damage/",
+      "/analysis/property-preservation/class/17-proof/",
+      "/analysis/property-preservation/class/18-the-office/",
+      "/analysis/property-preservation/class/19-the-queue-and-judgment/",
+      "/analysis/property-preservation/class/20-the-future/",
+      "/analysis/property-preservation/demo/",
+      "/analysis/property-preservation/os/property-master/DEMO-P-001/",
+      "/analysis/property-preservation/os/property-master/DEMO-P-002/",
+      "/analysis/property-preservation/os/property-master/DEMO-P-003/",
+      "/analysis/property-preservation/os/property-master/DEMO-P-004/",
+      "/analysis/property-preservation/os/property-master/DEMO-P-005/",
+      "/analysis/property-preservation/os/property-master/DEMO-P-006/",
+      "/analysis/property-preservation/os/property-master/DEMO-P-007/",
+      "/analysis/property-preservation/os/property-master/DEMO-P-008/",
+      "/analysis/property-preservation/os/property-master/DEMO-P-009/",
+      "/analysis/property-preservation/os/property-master/DEMO-P-010/",
+      "/analysis/property-preservation/os/property-master/DEMO-P-011/",
+      "/analysis/property-preservation/os/property-master/DEMO-P-012/",
+      "/analysis/property-preservation/os/property-master/DEMO-P-013/",
+      "/analysis/property-preservation/os/property-master/DEMO-P-014/",
+      "/analysis/property-preservation/os/property-master/DEMO-P-015/",
+      "/analysis/property-preservation/os/property-master/DEMO-P-016/",
+      "/analysis/property-preservation/os/property-master/DEMO-P-017/",
+      "/analysis/property-preservation/os/property-master/DEMO-P-018/",
+      "/analysis/property-preservation/os/property-master/DEMO-P-019/",
+      "/analysis/property-preservation/os/property-master/DEMO-P-020/",
+      "/analysis/property-preservation/os/property-master/DEMO-P-021/",
+      "/analysis/property-preservation/os/property-master/DEMO-P-022/",
+      "/analysis/property-preservation/os/property-master/DEMO-P-023/",
+      "/analysis/property-preservation/os/property-master/DEMO-P-024/",
+      "/analysis/property-preservation/os/property-master/DEMO-P-025/",
+      "/analysis/property-preservation/os/property-master/DEMO-P-026/",
+      "/analysis/property-preservation/os/property-master/DEMO-P-027/",
+      "/analysis/property-preservation/os/property-master/DEMO-P-028/",
+      "/analysis/property-preservation/os/property-master/DEMO-P-029/",
+      "/analysis/property-preservation/os/property-master/DEMO-P-030/",
+      "/analysis/property-preservation/os/property-master/DEMO-P-031/",
+      "/analysis/property-preservation/os/property-master/DEMO-P-032/",
+      "/analysis/property-preservation/os/property-master/DEMO-P-033/",
+      "/analysis/property-preservation/os/property-master/DEMO-P-034/",
+      "/analysis/property-preservation/os/property-master/DEMO-P-035/",
+      "/analysis/property-preservation/os/property-master/DEMO-P-036/",
+      "/analysis/property-preservation/os/property-master/DEMO-P-037/",
+      "/analysis/property-preservation/os/property-master/DEMO-P-038/",
+      "/analysis/property-preservation/os/property-master/DEMO-P-039/",
+      "/analysis/property-preservation/os/property-master/DEMO-P-040/",
+      "/analysis/property-preservation/os/property-master/DEMO-P-041/",
+      "/analysis/property-preservation/os/property-master/DEMO-P-042/",
+      "/analysis/property-preservation/os/property-master/DEMO-P-043/",
+      "/analysis/property-preservation/os/property-master/DEMO-P-044/",
+      "/analysis/property-preservation/os/property-master/DEMO-P-045/",
+      "/analysis/property-preservation/os/property-master/DEMO-P-046/",
+      "/analysis/property-preservation/os/property-master/DEMO-P-047/",
+      "/analysis/property-preservation/os/property-master/DEMO-P-048/",
+      "/analysis/property-preservation/os/property-master/DEMO-P-049/",
+      "/analysis/property-preservation/os/property-master/DEMO-P-050/",
+      "/analysis/property-preservation/os/property-master/DEMO-P-051/",
+      "/analysis/property-preservation/os/property-master/DEMO-P-052/",
+      "/analysis/property-preservation/os/property-master/DEMO-P-053/",
+      "/analysis/property-preservation/os/property-master/DEMO-P-054/",
+      "/analysis/property-preservation/os/property-master/DEMO-P-055/",
+      "/analysis/property-preservation/os/property-master/DEMO-P-056/",
+      "/analysis/property-preservation/os/property-master/DEMO-P-057/",
+      "/analysis/property-preservation/os/property-master/DEMO-P-058/",
+      "/analysis/property-preservation/os/property-master/DEMO-P-059/",
+      "/analysis/property-preservation/os/property-master/DEMO-P-060/",
+      "/analysis/property-preservation/os/property-master/DEMO-P-061/",
+      "/analysis/property-preservation/os/property-master/DEMO-P-062/",
+      "/analysis/property-preservation/os/property-master/DEMO-P-063/",
+      "/analysis/property-preservation/os/property-master/DEMO-P-064/",
+      "/analysis/property-preservation/os/property-master/DEMO-P-065/",
+      "/analysis/property-preservation/os/property-master/DEMO-P-066/",
+      "/analysis/property-preservation/os/property-master/DEMO-P-067/",
+      "/analysis/property-preservation/os/property-master/DEMO-P-068/",
+      "/analysis/property-preservation/os/property-master/DEMO-P-069/",
+      "/analysis/property-preservation/os/property-master/DEMO-P-070/",
+      "/analysis/property-preservation/os/property-master/DEMO-P-071/",
+      "/analysis/property-preservation/os/property-master/DEMO-P-072/",
+      "/analysis/property-preservation/os/property-master/DEMO-P-073/",
+      "/analysis/property-preservation/os/property-master/DEMO-P-074/",
+      "/analysis/property-preservation/os/property-master/DEMO-P-075/",
+      "/analysis/property-preservation/os/property-master/DEMO-P-076/",
+      "/analysis/property-preservation/os/property-master/DEMO-P-077/",
+      "/analysis/property-preservation/os/property-master/DEMO-P-078/",
+      "/analysis/property-preservation/os/property-master/DEMO-P-079/",
+      "/analysis/property-preservation/os/property-master/DEMO-P-080/",
+      "/analysis/property-preservation/os/property-master/DEMO-P-081/",
+      "/analysis/property-preservation/os/property-master/DEMO-P-082/",
+      "/analysis/property-preservation/os/property-master/DEMO-P-083/",
+      "/analysis/property-preservation/os/property-master/DEMO-P-084/",
+      "/analysis/property-preservation/os/property-master/DEMO-P-085/",
+      "/analysis/property-preservation/os/property-master/DEMO-P-086/",
+      "/analysis/property-preservation/os/property-master/DEMO-P-087/",
+      "/analysis/property-preservation/os/property-master/DEMO-P-088/",
+      "/analysis/property-preservation/os/property-master/DEMO-P-089/",
+      "/analysis/property-preservation/os/property-master/DEMO-P-090/",
+      "/analysis/property-preservation/os/property-master/DEMO-P-091/",
+      "/analysis/property-preservation/os/property-master/DEMO-P-092/",
+      "/analysis/property-preservation/os/property-master/DEMO-P-093/",
+      "/analysis/property-preservation/os/property-master/DEMO-P-094/",
+      "/analysis/property-preservation/os/property-master/DEMO-P-095/",
+      "/analysis/property-preservation/os/property-master/DEMO-P-096/",
+      "/analysis/property-preservation/os/property-master/DEMO-P-097/",
+      "/analysis/property-preservation/os/property-master/DEMO-P-098/",
+      "/analysis/property-preservation/os/property-master/DEMO-P-099/",
+      "/analysis/property-preservation/os/property-master/DEMO-P-100/",
+      "/analysis/property-preservation/os/property-master/DEMO-P-101/",
+      "/analysis/property-preservation/os/property-master/DEMO-P-102/",
+      "/analysis/property-preservation/os/property-master/DEMO-P-103/",
+      "/analysis/property-preservation/os/property-master/DEMO-P-104/",
+      "/analysis/property-preservation/os/property-master/DEMO-P-105/",
+      "/analysis/property-preservation/os/property-master/DEMO-P-106/",
+      "/analysis/property-preservation/os/property-master/DEMO-P-107/",
+      "/analysis/property-preservation/os/property-master/DEMO-P-108/",
+      "/analysis/property-preservation/os/work-orders/detail/",
+      "/analysis/property-preservation/test/",
+      "/in-progress/",
+      "/investigations/blood-routes-best/",
+      "/investigations/blood-routes-story/",
+      "/investigations/blood-routes-v2/",
+      "/investigations/the-impunity-machine-best/",
+      "/investigations/the-impunity-machine-v2/",
+      "/investigations/the-impunity-machine/detailed/",
+      "/investigations/the-impunity-machine/methodology/",
+      "/investigations/the-impunity-machine/tracker/",
+      "/investigations/the-lead-belt-best/",
+      "/investigations/the-lead-belt-v2/",
+      "/investigations/the-lead-belt/methodology/",
+      "/investigations/the-missing-variable/",
+      "/preservation/",
+      "/preservation/exam/",
+      "/privacy/",
+      "/trust/ai-use/",
+      "/trust/corrections/",
+      "/trust/methodology/"
+    ],
+    "investigation_items": 3,
+    "investigation_routes_missing": [],
+    "nav_links_broken": [
+      {
+        "group": "nav",
+        "href": "/analysis/"
+      },
+      {
+        "group": "footer_nav",
+        "href": "/analysis/"
+      }
+    ],
+    "feed_entries": 3,
+    "feed_links_broken": []
+  },
+  "dirty_files_sha256": {
+    "assets/css/style.css": "6efd32d1177168d8dd8a3cf939cd66dbd61e5bc8ccccfe9d2584c94741b40a41",
+    "assets/js/scrollytelling.js": "38045ed6ae049903a216c98388fd637c96d1b96beafa023d2fdb43217adbaaaa",
+    "investigations/the-lead-belt/index.html": "58b4c361b5f901db123af0a505d46a1022386e4375cb988400b26f7da96848ac",
+    "investigations/the-missing-variable/index.html": "b8af574c3bc814767e05cfeb9b98131cce4b84fb7d82b03ce8031bf06fae19fc"
+  },
+  "live_checks": {
+    "probed_utc": "2026-11-16T22:03:24.514484+00:00",
+    "method": "HTTP HEAD to https://www.insightgaps.com (GitHub Pages per deployment lock)",
+    "urls_probed": 58,
+    "failures": [
+      {
+        "url": "https://www.insightgaps.com/_pagefind/pagefind-ui.css",
+        "status": 404,
+        "ok": false
+      },
+      {
+        "url": "https://www.insightgaps.com/_pagefind/pagefind-ui.js",
+        "status": 404,
+        "ok": false
+      },
+      {
+        "url": "https://www.insightgaps.com/analysis/",
+        "status": 404,
+        "ok": false
+      }
+    ]
+  }
+}

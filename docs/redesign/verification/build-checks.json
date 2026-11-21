@@ -1,0 +1,77 @@
+{
+  "checked": "2026-11-18",
+  "owner": "scripts/build.py, scripts/validate.py, tests/test_build.py, tests/test_validate.py",
+  "scope": "Static packaging/validator completeness and gates; integrated after report, search, support and learning route renders; local only",
+  "unit_tests": {
+    "test_build": {
+      "command": "python tests/test_build.py",
+      "ran": 35,
+      "ok": 34,
+      "skipped": 1,
+      "skip_reason": "test_symlink_escape_refused: creating real symlinks needs platform privilege on this host; guard logic covered by test_symlink_guard_logic_without_real_symlinks",
+      "exit_code": 0
+    },
+    "test_validate": {
+      "command": "python tests/test_validate.py",
+      "ran": 44,
+      "ok": 44,
+      "failed": 0,
+      "exit_code": 0
+    }
+  },
+  "build_gates": [
+    "allowlist fail-closed: missing source (incl. search-index.json) raises BuildError naming the path, no partial public/",
+    "34 explicit routes + conditional learn/index.html (packaged when present, reported when absent)",
+    "ALLOWLIST_DIRS assets/claims/pagefind; per-file duplicates of tree entries are config errors",
+    "PUBLIC_DATA_FILES only for data/ (BD-INV-001..003.csv, blood_routes_accidents.json); data/ never copied recursively; cases/leads/monthly/osm_schools/geo_verification/workbooks excluded",
+    "PROTECTED_VERBATIM = analysis/property-preservation + preservation copied byte-for-byte",
+    "protected baseline: docs/redesign/baseline/protected.json hashes verified before copying (hash-only reads)",
+    "PUBLIC_SOURCE_FILES: single-file exception for methods/analyze.py (verbatim only, never edited)",
+    "output safety: refuses --public == root, ancestor of root, home dir or ancestor, filesystem root, or in-root path other than public/ (fails before copying)",
+    "staging in Hermes cache scratch dir (fallback $TMPDIR, system temp); never inside public/ or root",
+    "symlink guard: escapes of source root or excluded trees refused",
+    "ownership marker: format + files list + valid mode required; foreign public/ never touched",
+    "manifest per-file sha256/size read back from staged output bytes; replace swaps only owned output; incremental never deletes and reports stale",
+    "no DNS/hosting files ever written; root source byte-identical after builds"
+  ],
+  "validator_gates": [
+    "no blanket link baselines: /_pagefind/, /data/ and all broken internal href/src are errors",
+    "fragments validated against actual id/name targets; precise FRAGMENT_BASELINES only (currently empty)",
+    "metadata required: 1 title, 1 canonical, meta description, absolute og:image, 1 main, 1 h1",
+    "trust aliases explicit: noindex + exact canonical to /corrections/ or /methodology/ + target present; valid alias yields no warning",
+    "404.html requires self-canonical /404.html",
+    "CSS url() references checked in packaged CSS and inline styles",
+    "data integrity: coordinates in range, deaths/injuries non-negative ints, bus_name/bus_operator strictly null; CSV header/columns; short rows error, excess rows warn",
+    "search-index.json: non-empty records, urls resolve, no noindex targets",
+    "sitemap: unique locs, canonical host, locs resolve, noindex pages absent, indexable self-canonical managed routes must appear"
+  ],
+  "dry_run_against_current_root": {
+    "method": "fresh allowlisted staging build to Hermes scratch followed by validator",
+    "build": {"files": 338, "protected_baseline_hash_matched": 191, "exit_code": 0},
+    "validation": {"errors": 0, "warnings": 5, "exit_code": 0},
+    "errors": 0,
+    "errors_detail": [],
+    "warnings": [
+      "og:image missing on /analysis/, /archive/, /investigations/, /search/",
+      "data/BD-INV-001.csv row 10: 5 fields vs 4 (unquoted commas in notes; warn-only by design)"
+    ]
+  },
+  "integrated_tests": {
+    "command": "python -m unittest discover -s tests -v",
+    "ran": 137,
+    "failures": 0,
+    "skipped": 1,
+    "exit_code": 0
+  },
+  "remaining_dependencies": {
+    "search-index.json": "generated from 21 approved page routes; 19 indexable records after two noindex pages skipped; exact unavailable master filenames excluded",
+    "learn/index.html": "created as a separate learning index linking the existing fictional course; searchable and included in sitemap",
+    "sitemap.xml": "contains 44 URLs; the four noindex routes are absent",
+    "the-lead-belt-best h1": "legacy shell supplies one descriptive h1 without rewriting its preserved body"
+  },
+  "not_done_here": [
+    "No push, commit, DNS/deployment change, or production publication",
+    "Editorial owner review of report drafts remains outstanding",
+    "Four missing og:image warnings and one malformed CSV notes row remain non-blocking"
+  ]
+}

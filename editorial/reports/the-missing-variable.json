@@ -1,0 +1,176 @@
+{
+  "slug": "the-missing-variable",
+  "id": "SYNTHESIS-001",
+  "title": "The Missing Variable",
+  "label": "Interpretive synthesis",
+  "status": "Interpretive synthesis · editorial review",
+  "published": "",
+  "revised": "",
+  "noindex": true,
+  "dek": "Three published investigations, three institutions, one shared pattern: official records that under-measure harm, leaving accountability without an anchor. This synthesis compares the gaps. It is not a new investigation and makes no claim about any individual.",
+  "intro": [
+    "This page is an interpretive synthesis of three published Insight Gaps investigations: Blood Routes, The Impunity Machine and The Lead Belt. It adds no new evidence, no new sources and no new factual claim. Its only material is the published reports, their claim registers and the permanent corrections log.",
+    "Each investigation documents a different institution and the gap between its official record and the harm the reporting measured. The synthesis places those measurement and accountability gaps side by side. It does not show that the same people experience all three risks: no dataset links them, and no combined probability is computed here."
+  ],
+  "image": "",
+  "image_alt": "",
+  "theme": "blue",
+  "chapters": [
+    {
+      "id": "shared-gap",
+      "title": "One thread across three reports",
+      "kicker": "Synthesis",
+      "paragraphs": [
+        "Blood Routes, The Impunity Machine and The Lead Belt were published as separate investigations, each auditing a different institution. This page is an editorial reading of the three reports, their claim registers and the permanent corrections log placed side by side. It is not a fourth investigation.",
+        "The shared thread is measurement. Each report finds an official record that fails to capture harm: police logs recording a fraction of road deaths, a justice rate that changes with its denominator, and contaminated ground with no public record of remediation. Where measurement fails, accountability has no anchor. This synthesis compares those gaps; it does not show that the same people experience all three risks."
+      ],
+      "chart": "",
+      "chart_alt": "",
+      "caption": "",
+      "table": {
+        "caption": "Headline measurement gaps across the three reports, with claim-register IDs. Each row uses its own report's definitions and periods; the rows are not comparable as rates.",
+        "headers": ["Report", "System measured", "Headline gap", "Confirmed absence"],
+        "rows": [
+          ["Blood Routes (BD-INV-001)", "Road deaths", "5.8× gap: about 31,578 modelled vs 5,480 logged (R-02)", "Four held datasets unpublished (R-05)"],
+          ["The Impunity Machine (BD-INV-002)", "Sexual-violence justice", "0.46% on OCC arrivals: 310 of 66,711 (R-01)", "Section 32 and 90-day-limit compliance untracked (R-07, R-05)"],
+          ["The Lead Belt (BD-INV-003)", "Contaminated land", "1,702× threshold at Kathgora: 680,872 ppm (R-03)", "No public record of remediation at analysed coordinates (R-04)"]
+        ]
+      },
+      "sources": [
+        {"label": "BD-INV-001 claim register", "url": "/claims/BD-INV-001.json"},
+        {"label": "BD-INV-002 claim register", "url": "/claims/BD-INV-002.json"},
+        {"label": "BD-INV-003 claim register", "url": "/claims/BD-INV-003.json"},
+        {"label": "Corrections policy and log", "url": "/corrections/"}
+      ],
+      "source_note": "The gap figures in the table are the registers' headline claims: BD-INV-001 R-02 and R-05, BD-INV-002 R-01, R-05 and R-07, BD-INV-003 R-03 and R-04."
+    },
+    {
+      "id": "undercount",
+      "title": "Blood Routes: deaths the logs do not record",
+      "kicker": "Roads",
+      "paragraphs": [
+        "Blood Routes reports that the World Health Organization's modelled estimate of about 31,578 road deaths per year is 5.8 times the BRTA official count of 5,480; definitions differ, since BRTA counts police-FIR deaths while WHO models a 30-day definition (R-02). During the 15-day Eid-ul-Fitr 2026 travel period, 351 people were killed, about 23 per day (R-01). That holiday period sits outside the cleaned 2022–2024 accident dataset used for the report's map, so the two cannot be merged into one series.",
+        "The report also documents four datasets the government holds but does not publish: a crash registry by chassis, hospital trauma records linked to crash cause, police FIRs linked to operator name, and a route-permit beneficial-owner registry (R-05). Two corrections bound the counting: the night-time share of fatal Dhaka crashes was corrected from 97.13% to 41.56% after the original figure was traced to a dataset later found to be about 95% padding (C-001, R-07), and the Eid-ul-Adha 2025 rise was corrected from 29% to 19.08% (C-002)."
+      ],
+      "chart": "/assets/img/charts/blood-gap.svg",
+      "chart_alt": "Two horizontal bars comparing road deaths per year: WHO modelled estimate 31,578 (30-day definition) against BRTA official count 5,480 (police FIR-only), annotated 5.76×, rounded to 5.8× in the report.",
+      "caption": "WHO modelled estimate versus BRTA official count, per BD-INV-001 claim R-02. The ratio is 5.76, reported as 5.8×; the two series use different definitions and must not be read as the same measure.",
+      "sources": [
+        {"label": "Blood Routes report", "url": "/investigations/blood-routes/"},
+        {"label": "BD-INV-001 claim register", "url": "/claims/BD-INV-001.json"},
+        {"label": "Corrections log (C-001, C-002)", "url": "/corrections/"}
+      ],
+      "source_note": "R-01, R-02, R-05, R-07 in claims/BD-INV-001.json; corrections C-001 (2026-06-08) and C-002 (2026-09-03) in corrections/index.html. The report's methodology section is embedded at /investigations/blood-routes/#methodology."
+    },
+    {
+      "id": "denominator",
+      "title": "The Impunity Machine: a rate without a denominator",
+      "kicker": "Justice",
+      "paragraphs": [
+        "The Impunity Machine records 310 convictions from 66,711 women who came through One-Stop Crisis Centres over 23 years — 0.46% on that denominator of arrivals, not on filed or disposed cases (R-01). Twelve independent measurements range from 0.12% to 3.66% depending on the denominator, and correction C-003 adds that international comparators are not like-for-like.",
+        "The machinery behind the rate is measured too: 78% of survivors in a BRAC 2022 survey arrived after the 72-hour forensic window, while section 32 of the WCRPA mandates hospital examination and no institution tracks refusal compliance (R-07); the average verdict wait is 2,349 days against a statutory 90-day limit whose compliance rate is unpublished (R-05). In 2024, new WCRPA filings (17,544) outpaced disposals (5,648) about 3.1 times (R-08). The report's 1-in-4,650 compound punishment probability is a model assuming independent stages, not a direct count (R-06); this synthesis does not extend it."
+      ],
+      "chart": "/assets/img/charts/impunity-funnel.svg",
+      "chart_alt": "An attrition funnel from One-Stop Crisis Centre arrivals through reporting, FIR, charge sheet and tribunal trial stages to conviction; the conviction stage is labelled with the 0.12% to 3.66% range across independent measurements.",
+      "caption": "Survivor attrition across judicial stages per the published report. The chart's conviction label uses the 0.12%–3.66% range across independent measurements; the 0.46% headline rate applies only to the OCC-arrivals denominator (BD-INV-002 R-01).",
+      "sources": [
+        {"label": "The Impunity Machine report", "url": "/investigations/the-impunity-machine/"},
+        {"label": "The Impunity Machine methodology", "url": "/investigations/the-impunity-machine/methodology/"},
+        {"label": "BD-INV-002 claim register", "url": "/claims/BD-INV-002.json"},
+        {"label": "Corrections log (C-003, C-004)", "url": "/corrections/"}
+      ],
+      "source_note": "R-01, R-05, R-06, R-07, R-08 in claims/BD-INV-002.json; corrections C-003 and C-004 (2026-09-03) in corrections/index.html. The funnel stage figures are the report's own; the register records the endpoints."
+    },
+    {
+      "id": "proximity",
+      "title": "The Lead Belt: proximity without remediation",
+      "kicker": "Environment",
+      "paragraphs": [
+        "The Lead Belt maps 294 contaminated sites across 93 upazilas (R-01); the earlier 507 figure was corrected in C-005. For the 44 formally assessed headline sites, 145 school–site intersections fall within 500 metres, involving 121 unique schools, with a unique-student estimate of about 33,275 (R-02). The report projects about 39,875 exposure instances (145 intersections × 275 average enrolment), with an audited range of 24,650 to 50,750 — a projection, not a count of tested children (R-05).",
+        "The highest soil reading is 680,872 ppm at Kathgora, Savar — about 1,702 times the 400 ppm residential threshold (R-03). UNICEF and BBS MICS 2025 finds 38.3% of children nationally and 65.2% in Dhaka Division above the 3.5 µg/dL blood-lead threshold; those are population survey rates, not clinical cohorts (R-06). On the public record at analysed coordinates, zero sites have been permanently remediated; closures and demolitions are not remediation (R-04)."
+      ],
+      "chart": "/assets/img/charts/lead-counts.svg",
+      "chart_alt": "A flow from 294 mapped sites to 44 formally assessed headline sites, 145 school–site intersections within 500 metres, and 121 unique schools, with a note that the intersection count overlaps because it counts pairs, not unique schools.",
+      "caption": "Site-to-school derivation per BD-INV-003 R-02: intersections (145) count school–site pairs and exceed the unique-school count (121); the chart carries the report's 24-overlap note.",
+      "sources": [
+        {"label": "The Lead Belt report", "url": "/investigations/the-lead-belt/"},
+        {"label": "The Lead Belt methodology", "url": "/investigations/the-lead-belt/methodology/"},
+        {"label": "BD-INV-003 claim register", "url": "/claims/BD-INV-003.json"},
+        {"label": "Corrections log (C-005)", "url": "/corrections/"}
+      ],
+      "source_note": "R-01 through R-06 in claims/BD-INV-003.json; correction C-005 (2026-09-03) in corrections/index.html reconciles the spatial counts and scopes the 59 m closest-school claim to the featured site."
+    },
+    {
+      "id": "limits",
+      "title": "What the comparison cannot say",
+      "kicker": "Limits",
+      "paragraphs": [
+        "The three reports measure different populations with different units and periods: deaths per year and per holiday fortnight, convictions per crisis-centre arrival, parts per million and survey percentages. Nothing in the datasets links the same individuals across roads, courts and soil, so this synthesis claims no shared exposure, no compounding risk in any measured person, and no combined probability.",
+        "What the comparison does offer is a shared diagnostic: in each system, the failure to measure — unpublished registries, untracked compliance, unremediated coordinates — is itself a documented finding. Each report carries its own methods, data, corrections and caveats, and readers should treat the reports, their claim registers and the corrections log as authoritative over any secondary summary, including this one."
+      ],
+      "chart": "",
+      "chart_alt": "",
+      "caption": "",
+      "sources": [
+        {"label": "Corrections policy and log", "url": "/corrections/"},
+        {"label": "Bureau methodology", "url": "/methodology/"}
+      ],
+      "source_note": "The limits stated here follow the register caveats: BD-INV-001 R-01 and R-02 note the period and definition differences; BD-INV-002 R-01 and R-06 note denominators and model assumptions; BD-INV-003 R-02, R-04 and R-05 note projection scope and public-record scope."
+    }
+  ],
+  "limitations": [
+    "The three reports measure separate populations with different units, periods and definitions (police-FIR deaths vs WHO 30-day model; OCC-arrival denominator vs filed or disposed cases; projected exposure instances vs tested children). Figures cannot be combined into one rate or one population.",
+    "No dataset links the same individuals across roads, justice and lead exposure, so the synthesis cannot say the same people experience these risks, and no combined or multiplied probability is computed or implied.",
+    "The Impunity Machine's 1-in-4,650 compound model (R-06) and the Lead Belt's 39,875 exposure-instance projection (R-05) are models with stated assumptions (funnel-stage independence; 275 average enrolment), not direct counts; both carry sensitivity ranges.",
+    "Absence findings — four unpublished datasets, untracked section-32 and 90-day compliance, zero remediations at analysed coordinates — are scoped to published records and the coordinates analysed, not proof of universal absence.",
+    "Blood Routes' Eid-ul-Fitr 2026 headline period (351 deaths, 15 days) lies outside the cleaned 2022–2024 accident dataset used for mapping; the two cannot be merged into one series."
+  ],
+  "methodology": [
+    "This synthesis assembles only existing published material: the three investigation pages, their claim registers (claims/BD-INV-001.json, BD-INV-002.json, BD-INV-003.json), data/investigations.json and the append-only corrections log (corrections/index.html).",
+    "Figures were checked against the claim registers; where older page copy conflicts with a register or the corrections log, the register and the log take precedence and the conflict is listed in editorial_review.",
+    "No new data collection, re-analysis, interview or source was added; no arithmetic was combined across reports; the report's own calculations (5.76→5.8, 680,872/400≈1,702, 351/15≈23.4, 145×275=39,875) are quoted from the registers with their caveats.",
+    "This is interpretive synthesis, not a new original investigation: the page compares what three published investigations found about measurement and accountability gaps, and states explicitly what the comparison cannot show."
+  ],
+  "corrections": [
+    {"date": "2026-06-08", "text": "C-001 (Blood Routes): night-time share of fatal Dhaka crashes corrected from 97.13% to 41.56% (10pm–6am window, audited RSF Dhaka Annual Report 2025 basis), after the pipeline retracted the original figure on 2026-06-03; the original figure came from an academic dataset later found to contain about 95% synthetic padding."},
+    {"date": "2026-09-03", "text": "C-002 (Blood Routes): Eid-ul-Adha 2025 year-on-year change corrected from 29% to 19.08% (312 deaths in 2025 vs 262 in 2024)."},
+    {"date": "2026-09-03", "text": "C-003 (Impunity Machine): denominator disclosure added — the Bangladesh 0.46% rate and UK, India and South Africa comparators use different denominators and must not be read as like-for-like; the 53.52% CEDAW figure is a case disposal rate, never a conviction rate."},
+    {"date": "2026-09-03", "text": "C-004 (Impunity Machine): published source count corrected from 91 to the 65-entry archived source registry (54 Confirmed, 11 Supported); S-26 re-mapped and two dead citation IDs removed."},
+    {"date": "2026-09-03", "text": "C-005 (Lead Belt): spatial and count reconciliation — upazila count corrected 507→93; 68 critical sites distinguished from the 65 exceeding 100,000 ppm; choropleth regenerated at ×275 enrolment summing to 39,875; headline reframed as projected exposure instances (unique-school estimate about 33,275; audited range 24,650–50,750); 59 m closest-school claim scoped to the featured site."}
+  ],
+  "resources": [
+    {"label": "Blood Routes", "url": "/investigations/blood-routes/", "note": "Full report with embedded methodology and its corrections."},
+    {"label": "The Impunity Machine", "url": "/investigations/the-impunity-machine/", "note": "Full report; methodology, detailed and tracker subpages linked from the report."},
+    {"label": "The Lead Belt", "url": "/investigations/the-lead-belt/", "note": "Full report with separate methodology page."},
+    {"label": "BD-INV-001 claim register", "url": "/claims/BD-INV-001.json", "note": "Seven graded claims for Blood Routes."},
+    {"label": "BD-INV-002 claim register", "url": "/claims/BD-INV-002.json", "note": "Eight graded claims for The Impunity Machine."},
+    {"label": "BD-INV-003 claim register", "url": "/claims/BD-INV-003.json", "note": "Eight graded claims for The Lead Belt."},
+    {"label": "Corrections policy and log", "url": "/corrections/", "note": "Append-only public log, C-001 through C-005."},
+    {"label": "Evidence hub", "url": "/evidence/", "note": "Public evidence index across investigations."}
+  ],
+  "related": ["blood-routes", "the-impunity-machine", "the-lead-belt"],
+  "provenance": [
+    "claims/BD-INV-001.json",
+    "claims/BD-INV-002.json",
+    "claims/BD-INV-003.json",
+    "corrections/index.html",
+    "data/investigations.json",
+    "investigations/blood-routes/index.html",
+    "investigations/the-impunity-machine/index.html",
+    "investigations/the-lead-belt/index.html"
+  ],
+  "open_questions": [
+    "The Impunity Machine claim-register note says there are twelve independent measurements; its methodology and evidence appendix display seven documented conviction rates. This synthesis repeats the seven displayed rates and leaves the difference unresolved.",
+    "The Lead Belt public count is 145 school–site intersections across 44 headline sites (121 unique schools); archived-snapshot reruns differ and have not been merged.",
+    "Blood Routes presents the WHO modelled and BRTA official counts as published, but their source-year alignment has not been independently checked in this repository."
+  ],
+  "editorial_review": [
+    "Prior draft conflict: the working-tree copy of investigations/the-missing-variable/index.html presents the piece as a fictional-character prediction ('Nusrat', 'Tanvir', 'ORACLE', 'MUKTI') with 'compound risk' convergence language; this JSON follows the schema instead — noindex interpretive synthesis, no person-level convergence claims. The prior draft is preserved untouched in the 2026-11-17 working-tree backup and in the working tree itself.",
+    "Prior draft's 'Corrections Applied Across Series' list mislabels the official log: it describes C-001 as an undercount clarification and C-002 as a night-share update, whereas the official log records C-001 as the 97.13%→41.56% night-share retraction and C-002 as the Eid-ul-Adha 29%→19.08% correction; C-003/C-004/C-005 are also described differently there. This JSON uses the official corrections log only.",
+    "Prior draft attributes '26,098 unrecorded deaths' and an '82%' concealment figure; the claim register (R-02) records only the 5.76→5.8 ratio and the two counts. The synthesis uses the register figures; 26,098 (31,578−5,480) is simple subtraction appearing in the live report and was not repeated here.",
+    "Prior draft says '65.2% of Dhaka children poisoned'; the register (R-06) records 65.2% above the 3.5 µg/dL threshold as a population survey rate, not a clinical finding. The synthesis keeps the survey wording.",
+    "The lead-exceedance chart rounds Kathgora to 681,000 ppm while register R-03 records 680,872 ppm; the synthesis quotes the register value and does not use that chart.",
+    "The Impunity Machine report's 1-in-4,650 model (R-06) is a within-report model with an independence assumption and a wide sensitivity range; it must never be multiplied with figures from the other two reports.",
+    "The 59 m school-to-smelter distance survives only as the report's featured-site claim after C-005; the synthesis does not repeat it without that scoping."
+  ]
+}

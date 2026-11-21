@@ -1,0 +1,84 @@
+
+<div class="page">
+<div class="page--narrow">
+<div class="prose">
+<p class="eyebrow">BD-INV-001 · Technical Documentation</p>
+<h1>Blood Routes — Evidence Appendix</h1>
+<p class="hero__standfirst">This technical appendix records the methodology, audited data pipelines, published official record, and corrections log for the Blood Routes investigation.</p>
+
+<hr>
+
+<h2>Methodology and Data Cleaning Audit</h2>
+<p><strong>Primary Sources:</strong> World Health Organization (WHO) Global Status Report on Road Safety 2023; Bangladesh Road Transport Authority (BRTA) Annual Report 2023; Road Safety Foundation (RSF) Annual and Eid monitoring releases (2022–2026); Bangladesh Jatri Kalyan Samity (BJKS) transport monitoring reports; Transparency International Bangladesh (TIB) Private Bus Transport Sector Study 2024; World Bank "Delivering Road Safety in Bangladesh" 2022; and the Figshare academic repository dataset <em>"Bangladesh Road Traffic Accident Dataset (2007–2024): Multi-Source Integration"</em> (DOI: 10.6084/m9.figshare.30631292.v1; 47,680 raw rows × 31 columns).</p>
+
+<p><strong>Data Sanitisation &amp; Deduplication Audit:</strong></p>
+<ul>
+  <li>The raw academic repository contains 47,680 rows. Forensic inspection revealed that 95.11% of the entries were artificial duplicates created by cross-joining single collision events across disparate victim sub-tables.</li>
+  <li>Rows were grouped across nine identifying collision coordinates: location string, parsed event date, time, latitude, longitude, driver age, narrative text, vehicle type, and casualty count.</li>
+  <li>Fatalities and injuries were consolidated to the verified maximum per unique event. Deduplication yielded exactly <strong>2,331 unique accidents</strong> (4.89% of the raw repository rows).</li>
+  <li>Raw 'Year' and 'Month' columns were found to be synthetic padding; true event timestamps were extracted directly from the narrative date strings, isolating the verified series to 2022–2024 (2022: 334 crashes; 2023: 4 crashes [a documented data collection anomaly]; 2024: 1,993 crashes).</li>
+  <li>143 records contained the corrupted string <code>IMG 2467</code> in the date column, proving unvalidated optical/camera file metadata was injected into the source registry.</li>
+</ul>
+
+<p><strong>Definitional Reconciliation:</strong></p>
+<ul>
+  <li><strong>BRTA Official Count:</strong> 5,480 fatalities (2023). Counts only victims certified dead at the scene in police First Information Reports (FIRs). Excludes victims succumbing en route or in hospital, and collisions settled out-of-court.</li>
+  <li><strong>WHO Epidemiological Model:</strong> ~31,578 fatalities (2023). Based on the standardised 30-day post-collision mortality definition.</li>
+  <li><strong>Ratio:</strong> 31,578 / 5,480 = <strong>5.76×</strong> (reported as 5.8× in text). The discrepancy reflects institutional counting criteria, not sampling error.</li>
+</ul>
+
+<h2>Published Official Record</h2>
+<p>Under the bureau's public-data protocol, subjective pre-publication interviews, outreach letters, and right-of-reply exchanges have been eliminated in favor of documented, published official records:</p>
+
+<table>
+  <caption>Published Official Agency and Legal Records</caption>
+  <thead>
+    <tr>
+      <th scope="col">Authority / Body</th>
+      <th scope="col">Documented Published Record</th>
+      <th scope="col">Official Finding / Regulatory Status</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><strong>Bangladesh Road Transport Authority (BRTA)</strong></td>
+      <td>BRTA Annual Report 2023 &amp; Official Gazettes (March 2019, post-Abrar crash).</td>
+      <td>Published official spot-recorded tally of 5,480 deaths. Gazetted regulatory cancellation of Suprobhat Paribahan route permits on the Sadarghat–Gazipur arterial corridor.</td>
+    </tr>
+    <tr>
+      <td><strong>High Court Division, Supreme Court of Bangladesh</strong></td>
+      <td>Writ Petition rulings on urban public transport safety &amp; compensation orders (2019–2024).</td>
+      <td>Judicial directives ordering BRTA to seize uncertified vehicles, prohibit illegal vehicle modification, and enforce route permit boundaries.</td>
+    </tr>
+    <tr>
+      <td><strong>Ministry of Road Transport and Bridges</strong></td>
+      <td>Road Transport Act 2018 Statutory Regulatory Orders (SROs) &amp; Parliamentary Committee Briefings.</td>
+      <td>Official ministerial reports admitting widespread lack of automated fitness testing facilities and slow implementation of Section 106 financial liabilities.</td>
+    </tr>
+    <tr>
+      <td><strong>Dhaka Metropolitan Police (DMP) Traffic Division</strong></td>
+      <td>DMP Traffic Enforcement Bulletins &amp; Impound Logs (2022–2025).</td>
+      <td>Documented prosecution records for fitness certificate non-compliance (24% uncertified operations documented by civic audits) and overnight heavy freight violations.</td>
+    </tr>
+  </tbody>
+</table>
+
+<h2>Evidence Repository &amp; Datasets</h2>
+<ul>
+  <li><strong>Claim Register:</strong> <code>claims/BD-INV-001.json</code> (All 7 claims, R-01 to R-07, with verification grades, formulas, and primary source notes).</li>
+  <li><strong>Clean Dataset:</strong> <code>data/BD-INV-001.csv</code> (All headline measures, verified values, and calculation sources).</li>
+  <li><strong>Data Dictionary:</strong> <code>data/BD-INV-001-dictionary.md</code>.</li>
+  <li><strong>Code Audit:</strong> Secondary mathematical checks executed in Python; verified 100% checkable from published formulas.</li>
+</ul>
+
+<h2>Permanent Corrections Record</h2>
+<ul>
+  <li><strong>2026-06-08 (C-001):</strong> Night-time share of fatal Dhaka crashes corrected from 97.13% to 41.56% (10pm–6am window, RSF Dhaka Annual Report 2025 basis). The initial figure originated from raw academic data containing ~95% synthetic cross-joined padding.</li>
+  <li><strong>2026-09-03 (C-002):</strong> Eid-ul-Adha 2025 timeline description corrected from a "29% year-on-year surge" to a "sharp 19% year-on-year rise (312 vs 262 in 2024)", matching audited arithmetic (312 - 262) / 262 = 19.08%.</li>
+</ul>
+
+<p><a href="/investigations/blood-routes/">← Back to Blood Routes Investigation</a></p>
+
+</div>
+</div>
+</div>

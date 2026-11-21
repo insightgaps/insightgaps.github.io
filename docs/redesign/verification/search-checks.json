@@ -1,0 +1,67 @@
+{
+  "kind": "search-implementation-checks",
+  "generated_local_time": "2026-11-18",
+  "scope_note": "Local static search: build_search.py, search.js, search.html template, search/index.html. No publication, deployment or conformance claims.",
+  "index": {
+    "file": "search-index.json",
+    "bytes": 212917,
+    "records": 19,
+    "route_files_scanned": 21,
+    "noindex_skipped": [
+      "/investigations/the-impunity-machine/tracker/",
+      "/investigations/the-impunity-machine/detailed/"
+    ],
+    "record_schema": ["url", "title", "text", "paragraphs"],
+    "body_truncation": "none (whole-page semantic text; paragraphs indexed separately for snippets)",
+    "eof": "single real newline (json.dumps + '\\n', newline='\\n' write)",
+    "exclusions": ["script/style/noscript/template/head", "nav/footer/summary tags",
+      ".review-issues", ".source-note", ".site-menu", ".reader-controls", ".skip-link",
+      "site-header/editorial-header chrome", "noindex robots meta",
+      "four exact unavailable master-workbook filenames (text replaced with [unavailable master dataset])"],
+    "kept_prose": ["osm_schools.geojson methodology command (public caveat)", "master-dataset-absent caveat prose"]
+  },
+  "search_page": {
+    "file": "search/index.html",
+    "bytes": 6933,
+    "renderer": "docs/redesign/tools/render_search.py (Jinja, templates/editorial/search.html)",
+    "pagefind_references": 0,
+    "shared_chrome": ["editorial-header", "wordmark", "site-menu", "wide-nav", "editorial-footer"],
+    "css": ["/assets/css/style.css", "/assets/css/editorial.css", "/assets/css/editorial-extra.css", "page-scoped <style> for search components only"],
+    "a11y": ["label for=q", "type=search", "min-height 44px controls", "role=status live region", "single h1", "skip-link"],
+    "no_js_browse": "noscript browse section + method=get form + static browse section",
+    "states": ["prompt", "loading", "no results", "index unavailable", "index empty"]
+  },
+  "search_js": {
+    "file": "assets/js/search.js",
+    "bytes": 8588,
+    "rendering": "textContent only; zero innerHTML uses",
+    "query_params": "?q= supported incl. Unicode and angle brackets (URLSearchParams; literal substring matching, no RegExp from query)",
+    "ranking": "title hits first, then hit count, then title A-Z",
+    "max_results": 40
+  },
+  "tests": {
+    "suite": "tests/test_search.py",
+    "total": 19,
+    "passed": 19,
+    "failed": 0,
+    "runner": "python -m unittest tests.test_search",
+    "js_tests": "executed under node v26.12.1 against assets/js/search.js"
+  },
+  "end_to_end_queries_on_generated_index": {
+    "Blood Routes": ["/investigations/blood-routes/"],
+    "osm_schools.geojson": ["/investigations/the-lead-belt/methodology/"],
+    "learning (top result)": ["/learn/"],
+    "unavailable master filenames": "all four exact names absent from search-index.json; explanatory caveat retained",
+    "browser smoke test": "19-record index served locally; Blood Routes produced 11 results, nonsense query produced 0, no JS errors",
+    "320/390/768/1440 widths": "no document-level horizontal overflow on home, report, search, learn",
+    "<script>alert(1)</script>": { "results": 0, "threw": false },
+    "zzzqqqnotpresent": 0
+  },
+  "final_suite": {
+    "command": "python -m unittest discover -s tests -v",
+    "tests": 137,
+    "failures": 0,
+    "skipped": 1,
+    "skip_reason": "real symlink creation requires host privilege; guard logic separately exercised"
+  }
+}

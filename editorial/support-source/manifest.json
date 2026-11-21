@@ -1,0 +1,314 @@
+{
+  "generator": "scripts/render_support.py snapshot",
+  "extraction": {
+    "method": "stdlib HTMLParser locates <main id=\"main-content\">; str.find captures everything up to the single </main> terminator",
+    "guard": "refuses pages that already contain editorial-header (double-wrap guard)",
+    "note": "fragments are the one-time snapshot of the ORIGINAL main content; the renderer never re-extracts from rendered pages"
+  },
+  "allowed_outputs": [
+    "404.html",
+    "about/index.html",
+    "contact/index.html",
+    "corrections/index.html",
+    "evidence/index.html",
+    "in-progress/index.html",
+    "investigations/blood-routes-best/index.html",
+    "investigations/blood-routes-story/index.html",
+    "investigations/blood-routes-v2/index.html",
+    "investigations/blood-routes/evidence/index.html",
+    "investigations/the-impunity-machine-best/index.html",
+    "investigations/the-impunity-machine-v2/index.html",
+    "investigations/the-impunity-machine/detailed/index.html",
+    "investigations/the-impunity-machine/evidence/index.html",
+    "investigations/the-impunity-machine/methodology/index.html",
+    "investigations/the-impunity-machine/tracker/index.html",
+    "investigations/the-lead-belt-best/index.html",
+    "investigations/the-lead-belt-v2/index.html",
+    "investigations/the-lead-belt/evidence/index.html",
+    "investigations/the-lead-belt/methodology/index.html",
+    "methodology/index.html",
+    "privacy/index.html",
+    "trust/ai-use/index.html",
+    "trust/corrections/index.html",
+    "trust/methodology/index.html"
+  ],
+  "routes": {
+    "404.html": {
+      "fragment": "fragments/404.html",
+      "title": "Page Not Found — Insight Gaps Bureau",
+      "description": "Independent forensic data journalism from Dhaka, Bangladesh.",
+      "canonical": "",
+      "robots": "",
+      "h1_count": 1,
+      "head_extra": "",
+      "kind": "notfound"
+    },
+    "about/index.html": {
+      "fragment": "fragments/about__index.html",
+      "title": "About the Bureau — Insight Gaps Bureau",
+      "description": "About the Insight Gaps Bureau: independent forensic data journalism from Dhaka, Bangladesh. Accountability investigations built entirely from public official records.",
+      "canonical": "https://www.insightgaps.com/about/",
+      "robots": "",
+      "h1_count": 1,
+      "head_extra": "",
+      "kind": "support"
+    },
+    "contact/index.html": {
+      "fragment": "fragments/contact__index.html",
+      "title": "Contact — Insight Gaps Bureau",
+      "description": "Contact the Insight Gaps Bureau, submit a tip, or report a correction.",
+      "canonical": "https://www.insightgaps.com/contact/",
+      "robots": "",
+      "h1_count": 1,
+      "head_extra": "",
+      "kind": "support",
+      "edits": [
+        "internal-draft-instructions-replaced-with-honest-channel-limitation",
+        "bureau-address-is-now-a-real-mailto-link"
+      ]
+    },
+    "corrections/index.html": {
+      "fragment": "fragments/corrections__index.html",
+      "title": "Corrections Policy & Public Log — Insight Gaps Bureau",
+      "description": "Permanent, append-only corrections log of Insight Gaps Bureau. Every revision is dated, documented on the story, and preserved here.",
+      "canonical": "https://www.insightgaps.com/corrections/",
+      "robots": "",
+      "h1_count": 1,
+      "head_extra": "",
+      "kind": "support"
+    },
+    "evidence/index.html": {
+      "fragment": "fragments/evidence__index.html",
+      "title": "Evidence and data — Insight Gaps Bureau",
+      "description": "Public evidence packages, datasets, and source documentation for published investigations.",
+      "canonical": "https://www.insightgaps.com/evidence/",
+      "robots": "",
+      "h1_count": 1,
+      "head_extra": "",
+      "kind": "support"
+    },
+    "in-progress/index.html": {
+      "fragment": "fragments/in-progress__index.html",
+      "title": "In progress — Insight Gaps Bureau",
+      "description": "Reporting in progress — no findings yet.",
+      "canonical": "https://www.insightgaps.com/in-progress/",
+      "robots": "noindex, nofollow",
+      "h1_count": 1,
+      "head_extra": "",
+      "kind": "support"
+    },
+    "investigations/blood-routes-best/index.html": {
+      "fragment": "fragments/investigations__blood-routes-best__index.html",
+      "title": "Blood Routes — Insight Gaps Bureau",
+      "description": "Blood Routes, best combined version: Bangladesh road deaths at six times the official count, the joma contract, the Phoenix pattern, and four unpublished datasets. Claims 7/7, gaps flagged.",
+      "canonical": "https://www.insightgaps.com/investigations/blood-routes-best/",
+      "robots": "noindex,follow",
+      "h1_count": 1,
+      "head_extra": "",
+      "kind": "legacy",
+      "current_report": "/investigations/blood-routes/",
+      "legacy_title": "Blood Routes"
+    },
+    "investigations/blood-routes-story/index.html": {
+      "fragment": "fragments/investigations__blood-routes-story__index.html",
+      "title": "Blood Routes, A Story — Insight Gaps Bureau",
+      "description": "DRAFT PILOT — Blood Routes told as a story, not a report: an Eid rush, two counts, a contract that rewards racing, a banned fleet that returns under new names, and four datasets the public cannot see. Every claim is graded and sourced; judgment is left to the reader.",
+      "canonical": "https://www.insightgaps.com/investigations/blood-routes-story/",
+      "robots": "noindex, nofollow",
+      "h1_count": 1,
+      "head_extra": "",
+      "kind": "legacy",
+      "current_report": "/investigations/blood-routes/",
+      "legacy_title": "Blood Routes"
+    },
+    "investigations/blood-routes-v2/index.html": {
+      "fragment": "fragments/investigations__blood-routes-v2__index.html",
+      "title": "Blood Routes v2 — Draft — Insight Gaps Bureau",
+      "description": "DRAFT ONLY, NOT PUBLISHED — Blood Routes v2 (BD-INV-001): story-first rebuild, 10 scroll steps, claims R-01 to R-07, decision points with reveals. Method, evidence, right of reply and corrections live in the linked evidence appendix.",
+      "canonical": "https://www.insightgaps.com/investigations/blood-routes-v2/",
+      "robots": "noindex, nofollow",
+      "h1_count": 1,
+      "head_extra": "",
+      "kind": "legacy",
+      "current_report": "/investigations/blood-routes/",
+      "legacy_title": "Blood Routes"
+    },
+    "investigations/blood-routes/evidence/index.html": {
+      "fragment": "fragments/investigations__blood-routes__evidence__index.html",
+      "title": "Blood Routes — Evidence Appendix — Insight Gaps Bureau",
+      "description": "Evidence appendix, dataset documentation, and published official record for Blood Routes (BD-INV-001).",
+      "canonical": "https://www.insightgaps.com/investigations/blood-routes/evidence/",
+      "robots": "",
+      "h1_count": 1,
+      "head_extra": "",
+      "kind": "support"
+    },
+    "investigations/the-impunity-machine-best/index.html": {
+      "fragment": "fragments/investigations__the-impunity-machine-best__index.html",
+      "title": "The Impunity Machine — Insight Gaps Bureau",
+      "description": "The Impunity Machine, best combined version: Bangladesh rape justice, conviction rates 0.12% to 3.66% on different denominators, DNA backlog, and a growing queue. Claims 8/8, aggregate only, gaps flagged.",
+      "canonical": "https://www.insightgaps.com/investigations/the-impunity-machine-best/",
+      "robots": "noindex,follow",
+      "h1_count": 1,
+      "head_extra": "<style>\n@media (min-width: 48rem) {\n  .v2-step { display: grid; grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr); column-gap: 2.5rem; align-items: start; }\n  .v2-step .chart-sticky { position: sticky; top: 1.25rem; }\n  .v2-step .v2-table { grid-column: 1 / -1; }\n}\n.v2-step .v2-visual figcaption { font-size: 0.85rem; color: var(--muted); margin-top: 0.6rem; }\n.v2-step .v2-table { font-size: 0.88rem; }\n</style>",
+      "kind": "legacy",
+      "current_report": "/investigations/the-impunity-machine/",
+      "legacy_title": "The Impunity Machine"
+    },
+    "investigations/the-impunity-machine-v2/index.html": {
+      "fragment": "fragments/investigations__the-impunity-machine-v2__index.html",
+      "title": "The Impunity Machine, A Story — Insight Gaps Bureau",
+      "description": "DRAFT — The Impunity Machine told as a story, not a report: a journey from disclosure to a verdict that almost never comes, told from the verified core only, aggregate only. Every claim is graded and sourced; judgment is left to the reader.",
+      "canonical": "https://www.insightgaps.com/investigations/the-impunity-machine-v2/",
+      "robots": "noindex, nofollow",
+      "h1_count": 1,
+      "head_extra": "<style>\n@media (min-width: 48rem) {\n  .v2-step { display: grid; grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr); column-gap: 2.5rem; align-items: start; }\n  .v2-step .chart-sticky { position: sticky; top: 1.25rem; }\n  .v2-step .v2-table { grid-column: 1 / -1; }\n}\n.v2-step .v2-visual figcaption { font-size: 0.85rem; color: var(--muted); margin-top: 0.6rem; }\n.v2-step .v2-table { font-size: 0.88rem; }\n</style>",
+      "kind": "legacy",
+      "current_report": "/investigations/the-impunity-machine/",
+      "legacy_title": "The Impunity Machine"
+    },
+    "investigations/the-impunity-machine/detailed/index.html": {
+      "fragment": "fragments/investigations__the-impunity-machine__detailed__index.html",
+      "title": "The Impunity Machine — Detailed report — Insight Gaps Bureau",
+      "description": "Independent forensic data journalism from Dhaka, Bangladesh.",
+      "canonical": "https://www.insightgaps.com/investigations/the-impunity-machine/detailed/",
+      "robots": "",
+      "h1_count": 1,
+      "head_extra": "",
+      "kind": "legacy",
+      "current_report": "/investigations/the-impunity-machine/",
+      "legacy_title": "The Impunity Machine"
+    },
+    "investigations/the-impunity-machine/evidence/index.html": {
+      "fragment": "fragments/investigations__the-impunity-machine__evidence__index.html",
+      "title": "The Impunity Machine — Evidence Appendix — Insight Gaps Bureau",
+      "description": "Evidence appendix, dataset documentation, and published official record for The Impunity Machine (BD-INV-002). Aggregate statistics only.",
+      "canonical": "https://www.insightgaps.com/investigations/the-impunity-machine/evidence/",
+      "robots": "",
+      "h1_count": 1,
+      "head_extra": "",
+      "kind": "support"
+    },
+    "investigations/the-impunity-machine/methodology/index.html": {
+      "fragment": "fragments/investigations__the-impunity-machine__methodology__index.html",
+      "title": "Methodology: The Impunity Machine — Insight Gaps Bureau",
+      "description": "Independent forensic data journalism from Dhaka, Bangladesh.",
+      "canonical": "https://www.insightgaps.com/investigations/the-impunity-machine/methodology/",
+      "robots": "",
+      "h1_count": 1,
+      "head_extra": "",
+      "kind": "support"
+    },
+    "investigations/the-impunity-machine/tracker/index.html": {
+      "fragment": "fragments/investigations__the-impunity-machine__tracker__index.html",
+      "title": "The Impunity Machine — Tracker — Insight Gaps Bureau",
+      "description": "Independent forensic data journalism from Dhaka, Bangladesh.",
+      "canonical": "https://www.insightgaps.com/investigations/the-impunity-machine/tracker/",
+      "robots": "",
+      "h1_count": 1,
+      "head_extra": "",
+      "kind": "legacy",
+      "current_report": "/investigations/the-impunity-machine/",
+      "legacy_title": "The Impunity Machine"
+    },
+    "investigations/the-lead-belt-best/index.html": {
+      "fragment": "fragments/investigations__the-lead-belt-best__index.html",
+      "title": "The Lead Belt — Insight Gaps Bureau",
+      "description": "The Lead Belt, best combined version: 294 lead-contaminated sites, schools within 500 metres, soil up to 1,702 times safe, and zero permanent remediation on the public record. Claims 8/8, gaps flagged.",
+      "canonical": "https://www.insightgaps.com/investigations/the-lead-belt-best/",
+      "robots": "noindex,follow",
+      "h1_count": 0,
+      "head_extra": "",
+      "kind": "legacy",
+      "current_report": "/investigations/the-lead-belt/",
+      "legacy_title": "The Lead Belt"
+    },
+    "investigations/the-lead-belt-v2/index.html": {
+      "fragment": "fragments/investigations__the-lead-belt-v2__index.html",
+      "title": "The Lead Belt — A Story — Insight Gaps Bureau",
+      "description": "DRAFT ONLY — The Lead Belt retold as a story (BD-INV-003): the 59-metre school gate, the counts that do not agree, the chain behind the furnaces, and zero permanent cleanups. Not published; not in navigation or sitemap.",
+      "canonical": "https://www.insightgaps.com/investigations/the-lead-belt-v2/",
+      "robots": "noindex, nofollow",
+      "h1_count": 1,
+      "head_extra": "",
+      "kind": "legacy",
+      "current_report": "/investigations/the-lead-belt/",
+      "legacy_title": "The Lead Belt"
+    },
+    "investigations/the-lead-belt/evidence/index.html": {
+      "fragment": "fragments/investigations__the-lead-belt__evidence__index.html",
+      "title": "The Lead Belt — Evidence Appendix — Insight Gaps Bureau",
+      "description": "Evidence appendix, dataset documentation, and published official record for The Lead Belt (BD-INV-003).",
+      "canonical": "https://www.insightgaps.com/investigations/the-lead-belt/evidence/",
+      "robots": "",
+      "h1_count": 1,
+      "head_extra": "",
+      "kind": "support"
+    },
+    "investigations/the-lead-belt/methodology/index.html": {
+      "fragment": "fragments/investigations__the-lead-belt__methodology__index.html",
+      "title": "Methodology and Reproducibility: The Lead Belt — Insight Gaps Bureau",
+      "description": "Independent forensic data journalism from Dhaka, Bangladesh.",
+      "canonical": "https://www.insightgaps.com/investigations/the-lead-belt/methodology/",
+      "robots": "",
+      "h1_count": 1,
+      "head_extra": "",
+      "kind": "support"
+    },
+    "methodology/index.html": {
+      "fragment": "fragments/methodology__index.html",
+      "title": "Methodology & Standards — Insight Gaps Bureau",
+      "description": "Methodology, verification rules, and ethics framework of Insight Gaps Bureau. Evidence before narrative, public data only, and reproducible data audits.",
+      "canonical": "https://www.insightgaps.com/methodology/",
+      "robots": "",
+      "h1_count": 1,
+      "head_extra": "",
+      "kind": "support",
+      "review_note": true
+    },
+    "privacy/index.html": {
+      "fragment": "fragments/privacy__index.html",
+      "title": "Privacy Policy — EPCS Hermes — Insight Gaps Bureau",
+      "description": "Privacy policy for the EPCS Hermes application: a private, single-operator tool with access to the operator's own Google Sheets and Drive files.",
+      "canonical": "https://www.insightgaps.com/privacy/",
+      "robots": "",
+      "h1_count": 1,
+      "head_extra": "",
+      "kind": "support"
+    },
+    "trust/ai-use/index.html": {
+      "fragment": "fragments/trust__ai-use__index.html",
+      "title": "AI Use Disclosure — Insight Gaps Bureau",
+      "description": "How AI tools are and are not used by the Insight Gaps Bureau.",
+      "canonical": "https://www.insightgaps.com/trust/ai-use/",
+      "robots": "",
+      "h1_count": 1,
+      "head_extra": "",
+      "kind": "support",
+      "edits": [
+        "local-preview-disclosure-added",
+        "original-policy-preserved-and-labelled-historical"
+      ]
+    },
+    "trust/corrections/index.html": {
+      "fragment": "fragments/trust__corrections__index.html",
+      "title": "Corrections Policy & Public Log — Insight Gaps Bureau",
+      "description": "Permanent, append-only corrections log of Insight Gaps Bureau. Every revision is dated, documented on the story, and preserved here.",
+      "canonical": "https://www.insightgaps.com/corrections/",
+      "robots": "",
+      "h1_count": 1,
+      "head_extra": "",
+      "kind": "alias"
+    },
+    "trust/methodology/index.html": {
+      "fragment": "fragments/trust__methodology__index.html",
+      "title": "Methodology & Standards — Insight Gaps Bureau",
+      "description": "Methodology, verification rules, and ethics framework of Insight Gaps Bureau. Evidence before narrative, public data only, and reproducible data audits.",
+      "canonical": "https://www.insightgaps.com/methodology/",
+      "robots": "",
+      "h1_count": 1,
+      "head_extra": "",
+      "kind": "alias"
+    }
+  }
+}

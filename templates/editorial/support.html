@@ -1,0 +1,5 @@
+{% include 'header.html' %}
+{% if legacy_notice %}{{ legacy_notice|safe }}
+{% endif %}{{ body|safe }}
+{% if show_review_note %}{{ review_note|safe }}
+{% endif %}{% include 'footer.html' %}

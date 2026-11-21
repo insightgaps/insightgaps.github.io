@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{ report.title }} | Insight Gaps Bureau</title>
+<meta name="description" content="{{ report.dek }}">
+<meta name="theme-color" content="#fafcfb">
+{% if report.noindex %}<meta name="robots" content="noindex, nofollow">{{ report._noindex_canonical|safe }}{% else %}
+<link rel="canonical" href="{{ canonical_base }}{{ report_route }}">
+<meta property="og:type" content="article">
+<meta property="og:title" content="{{ report.title }}">
+<meta property="og:description" content="{{ report.dek }}">
+<meta property="og:url" content="{{ canonical_base }}{{ report_route }}">
+<meta property="og:image" content="{{ canonical_base }}{{ report.image }}">
+{% endif %}
+<link rel="alternate" type="application/atom+xml" title="Insight Gaps Bureau" href="/feed.xml">
+<link rel="stylesheet" href="/assets/css/style.css">
+<link rel="stylesheet" href="/assets/css/editorial.css">
+<link rel="stylesheet" href="/assets/css/editorial-extra.css">
+<meta property="og:type" content="article">
+<meta property="og:title" content="{{ report.title }}">
+<meta property="og:description" content="{{ report.dek }}">
+<meta property="og:url" content="{{ canonical_base }}{{ report_route }}">
+<meta property="og:image" content="{{ canonical_base }}{{ report.image or '/assets/img/og-image.png' }}">
+<script type="application/ld+json">{{ {
+  '@context':'https://schema.org','@type':'NewsArticle','headline':report.title,
+  'description':report.dek,'datePublished':report.published or none,
+  'dateModified':report.revised or report.published or none,
+  'author':{'@type':'Organization','name':'Insight Gaps Bureau','url':canonical_base},
+  'publisher':{'@type':'Organization','name':'Insight Gaps Bureau','url':canonical_base},
+  'mainEntityOfPage':canonical_base ~ report_route,
+  'image':canonical_base ~ (report.image or '/assets/img/og-image.png')
+}|tojson }}</script>
+</head>
+<body class="editorial report-page">
+<a class="skip-link" href="#main-content">Skip to report</a>
+<header class="editorial-header">
+  <a class="wordmark" href="/" aria-label="Insight Gaps Bureau home">Insight Gaps <span>Bureau · Dhaka</span></a>
+  <details class="site-menu"><summary aria-label="Open navigation">Menu</summary>
+    <nav aria-label="Primary navigation">
+      <a href="/investigations/">Investigations</a><a href="/evidence/">Evidence</a>
+      <a href="/analysis/">Analysis</a><a href="/archive/">Archive</a>
+      <a href="/about/">About</a><a href="/learn/">Learn</a><a href="/methodology/">Methodology</a>
+      <a href="/corrections/">Corrections</a><a href="/search/">Search</a>
+    </nav>
+  </details>
+  <nav class="wide-nav" aria-label="Primary navigation">
+    <a href="/investigations/">Investigations</a><a href="/evidence/">Evidence</a>
+    <a href="/analysis/">Analysis</a><a href="/archive/">Archive</a>
+    <a href="/about/">About</a><a href="/learn/">Learn</a><a href="/methodology/">Methodology</a>
+    <a href="/corrections/">Corrections</a><a href="/search/">Search</a>
+  </nav>
+</header>
+{% if report.noindex %}<div class="draft-notice" role="note"><strong>Editorial review · Interpretive synthesis.</strong> This is a comparative reading of the published investigations, not a separately verified finding. It is not indexed.</div>{% endif %}
+<main id="main-content">
+<article class="report" data-report-slug="{{ report.slug }}">
+  <header class="report-intro">
+    {% if report.image %}<figure class="report-cover"><img src="{{ report.image }}" alt="{{ report.image_alt }}" fetchpriority="high" width="1600" height="900"><figcaption>{{ report.image_alt }}</figcaption></figure>{% endif %}
+    <div class="intro-copy">
+      <p class="eyebrow">{{ report.label }} <span>·</span> {{ report.id }}</p>
+      <p class="report-status">{{ report.status }}{% if report.published %} · <time datetime="{{ report.published }}">{{ report.published }}</time>{% endif %}{% if report.revised %} · Revised <time datetime="{{ report.revised }}">{{ report.revised }}</time>{% endif %}</p>
+      <h1>{{ report.title }}</h1>
+      <p class="dek">{{ report.dek }}</p>
+      <div class="intro-prose">{% for paragraph in report.intro %}<p>{{ paragraph }}</p>{% endfor %}</div>
+      <div class="reader-controls" role="group" aria-label="Reading options">
+        <button type="button" data-reading-mode aria-pressed="false">Reading mode</button>
+        <button type="button" data-motion-toggle aria-pressed="false">Pause motion</button>
+        <button type="button" data-print>Print report</button>
+      </div>
+    </div>
+  </header>
+  {% if report.corrections %}<section class="correction-summary" id="corrections" aria-labelledby="corrections-title"><div><p class="eyebrow">Public record</p><h2 id="corrections-title">Corrections and updates</h2></div><ol>{% for item in report.corrections %}<li><time datetime="{{ item.date }}">{{ item.date }}</time><p>{{ item.text }}</p></li>{% endfor %}</ol><a href="/corrections/">Full corrections log</a></section>{% endif %}
+  <section class="report-overview" aria-label="Report method and navigation">
+    <div class="overview-main"><p class="eyebrow">How to read this investigation</p><p>Each section states the evidence behind its central point. Charts include captions and accessible tables; follow the claim register and limitations before treating a comparison as causal.</p></div>
+    <nav class="chapter-navigation" aria-label="In this report"><p class="eyebrow">Chapters</p><ol>{% for chapter in report.chapters %}<li><a href="#chapter-{{ chapter.id }}">{{ chapter.title }}</a></li>{% endfor %}<li><a href="#methodology">Methodology and limitations</a></li><li><a href="#resources">Evidence and sources</a></li></ol></nav>
+  </section>
+  <div class="chapters">
+  {% for chapter in report.chapters %}
+    <section class="chapter" id="chapter-{{ chapter.id }}" aria-labelledby="heading-{{ chapter.id }}">
+      <div class="chapter-copy"><p class="eyebrow">Chapter {{ '%02d'|format(loop.index) }} <span>·</span> {{ chapter.kicker }}</p><h2 id="heading-{{ chapter.id }}">{{ chapter.title }}</h2>{% for paragraph in chapter.paragraphs %}<p>{{ paragraph }}</p>{% endfor %}
+      {% if chapter.table %}<details class="data-table-details" open><summary>{{ chapter.table.caption }}</summary><div class="table-scroll" role="region" tabindex="0" aria-label="{{ chapter.table.caption }}"><table><caption>{{ chapter.table.caption }}</caption><thead><tr>{% for header in chapter.table.headers %}<th scope="col">{{ header }}</th>{% endfor %}</tr></thead><tbody>{% for row in chapter.table.rows %}<tr>{% for cell in row %}<td>{{ cell }}</td>{% endfor %}</tr>{% endfor %}</tbody></table></div></details>{% endif %}
+      <p class="source-note"><strong>Evidence note:</strong> {{ chapter.source_note }}</p>
+      <ul class="chapter-sources" aria-label="Sources for this chapter">{% for source in chapter.sources %}<li><a href="{{ source.url }}">{{ source.label }}</a></li>{% endfor %}</ul>
+      </div>
+      {% if chapter.chart %}<figure class="chapter-figure"><img src="{{ chapter.chart }}" alt="{{ chapter.chart_alt }}" loading="lazy" width="1200" height="700"><figcaption><strong>{{ chapter.title }}.</strong> {{ chapter.caption }}</figcaption></figure>{% endif %}
+    </section>
+  {% endfor %}
+  </div>
+  <section class="methods-panel" id="methodology" aria-labelledby="method-title"><div><p class="eyebrow">Methods · limits</p><h2 id="method-title">Methodology and limitations</h2></div><div><h3>How this report was assembled</h3><ul>{% for item in report.methodology %}<li>{{ item }}</li>{% endfor %}</ul><h3>What this report cannot establish</h3><ul>{% for item in report.limitations %}<li>{{ item }}</li>{% endfor %}</ul><a href="/methodology/">Bureau-wide methodology</a></div></section>
+  <section class="resource-panel" id="resources" aria-labelledby="resource-title"><div><p class="eyebrow">Trace the record</p><h2 id="resource-title">Evidence and related work</h2></div><div><ul>{% for item in report.resources %}<li><a href="{{ item.url }}">{{ item.label }}</a>{% if item.note %}<p>{{ item.note }}</p>{% endif %}</li>{% endfor %}</ul><nav aria-label="Related investigations">{% for slug in report.related %}<a href="/investigations/{{ slug }}/">{{ slug|replace('-', ' ')|title }}</a>{% endfor %}</nav></div></section>
+  {% if report.open_questions %}<section class="review-issues" aria-labelledby="questions-title"><h2 id="questions-title">Open questions</h2><p>These points remain unresolved in the published material and are kept visible rather than settled by presentation.</p><ul>{% for item in report.open_questions %}<li>{{ item }}</li>{% endfor %}</ul></section>{% endif %}
+</article>
+</main>
+<footer class="editorial-footer"><a href="/">Insight Gaps Bureau</a><p>Independent forensic data journalism from Dhaka, Bangladesh. Evidence before narrative.</p><nav aria-label="Trust and contact"><a href="/methodology/">Methodology</a><a href="/corrections/">Corrections</a><a href="/trust/ai-use/">AI use</a><a href="/contact/">Contact</a><a href="/feed.xml">Feed</a></nav><small>Original reporting licensed CC BY 4.0 unless otherwise stated.</small></footer>
+<script src="/assets/js/editorial.js" defer></script>
+</body>
+</html>

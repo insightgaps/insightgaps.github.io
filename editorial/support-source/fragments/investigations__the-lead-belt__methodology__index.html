@@ -1,0 +1,66 @@
+
+<div class="page">
+<div class="page--narrow">
+<div class="prose">
+<h1>Methodology and Reproducibility: The Lead Belt</h1>
+<p class="meta">On this page: <a href="#short">In short</a> · <a href="#logic">Spatial analysis logic</a> · <a href="#unknown">What we do not know</a> · <a href="#snapshot">OpenStreetMap snapshot</a> · <a href="#reconciliation">Reconciliation</a> · <a href="#method">Method and limitations</a> · <a href="#evidence">Evidence</a> · <a href="#reply">Right of reply</a> · <a href="#corrections">Corrections</a> · <a href="#watch">What to watch next</a></p>
+<h2 id="short">In short</h2>
+<ul>
+<li><strong>Method:</strong> Haversine distance from every contaminated site to every OpenStreetMap school node; proximity if distance ≤ 500 metres.</li>
+<li><strong>Published counts:</strong> 145 intersections, 121 unique schools (44 headline sites), 39,875 exposure instances (145 × 275).</li>
+<li><strong>Re-run counts:</strong> 51 sites, 166 intersections, 125 unique schools across all 294 sites — different snapshot and counting rule, not a silent correction.</li>
+<li><strong>Satellite rule:</strong> satellite corroboration, never satellite proof; satellite shows proximity and change only.</li>
+</ul>
+<h2 id="logic">Spatial analysis logic</h2>
+<p>The Lead Belt investigation maps the spatial proximity of educational institutions in Bangladesh to assessed lead-contaminated sites. The analysis uses a zero-dependency Python script, <code>analyze.py</code>, which calculates the distance between every contaminated site and every school node in the OpenStreetMap database.</p>
+<p>Core formula, Haversine great-circle distance:</p>
+<ul>
+<li>a = sin²(Δlat/2) + cos(lat1) × cos(lat2) × sin²(Δlon/2)</li>
+<li>c = 2 × atan2(√a, √(1−a))</li>
+<li>d = R × c, where R = 6,371,000 metres (mean radius of the Earth)</li>
+<li>Proximity is established if d ≤ 500 metres, the screening threshold for residential lead soil exposure.</li>
+</ul>
+<h2 id="unknown">What we do not know</h2>
+<ul>
+<li><strong>The master dataset v5 (Excel and CSV) referenced by the live investigation metadata is not in the website repository</strong>, with restoration pending an owner decision.</li>
+<li><strong>A full independent re-run from this draft alone is therefore not possible</strong>, and that gap is stated here rather than filled with a substitute dataset.</li>
+</ul>
+<h2 id="snapshot">OpenStreetMap school snapshot and query</h2>
+<ul>
+<li>Dataset file: <code>data/osm_schools.geojson</code> in the live repository (archived snapshot, 9,846 nodes, ODbL attribution).</li>
+<li>Snapshot date: March 2026 (reconstructed dataset).</li>
+<li>Extraction query (Overpass Turbo): area Bangladesh, admin level 2, then nodes, ways, and relations tagged <code>amenity=school</code>, with <code>out center</code> for centroid conversion.</li>
+<li>Deduplication: ways and relations converted to centroid points; nodes with duplicate coordinate pairs (rounded to 5 decimal places, about ±1.1 m) removed, to prevent duplicate mapping of the same physical school campus.</li>
+</ul>
+<h2 id="reconciliation">Reconciliation of school and student counts</h2>
+<p>Published numbers (proximity instances): 145 school–site intersections, 39,875 students (145 × 275).</p>
+<p>Reconstructed numbers (unique counts): 121 unique schools for the 44 headline sites, 33,275 unique students for those sites (121 × 275). Across all 294 sites in the archived snapshot re-run: 51 sites, 166 intersections, 125 unique schools (provenance note, 2026-09-03); the methodology page also reports 132 unique schools and 166 intersections when newly mapped schools are included.</p>
+<p>Discrepancy explanation, as published: (1) overlap counting versus unique counting — 24 overlap instances where a school falls within 500 m of more than one site, so the school and its students are counted once per site in the published instance total; (2) OpenStreetMap drift — re-running the live query in 2026 shows 7 new lead-contaminated sites with schools mapped within 500 m due to recent OpenStreetMap additions. The published report is locked to the historic March 2026 analysis, and the published figures are retained as the publication of record.</p>
+<h2 id="method">Method and limitations</h2>
+<p>Replication instructions, as published: run <code>python methods/analyze.py --sites data/BD-INV-003_LeadBelt_MasterDataset_v5.csv --schools data/osm_schools.geojson --output data/osm_intersections.csv</code>, with buffer default 500.0 metres and enrolment default 275 (Directorate of Primary Education census).</p>
+<p>Satellite method: Zoom-16 and Zoom-18 imagery sweeps analysed for visual indicators of active processing. Satellite shows proximity and change only; it does not measure soil lead, blood lead, or emissions. Every satellite claim needs sensor, date, resolution, cloud cover, baseline, and ground corroboration, and the wording is &quot;satellite corroboration&quot;, never &quot;satellite proof&quot;.</p>
+<details id="evidence">
+<summary>Evidence panel</summary>
+<p>Claim register: <code>claims/BD-INV-003.json</code>. Dataset: <code>data/BD-INV-003.csv</code> (aggregate only). Code: <code>methods/analyze.py</code> in the live repository, referenced, not republished here. Licence: live report CC BY-NC 4.0; OpenStreetMap data ODbL.</p>
+</details>
+<details id="reply">
+<summary>Right of reply</summary>
+<p>As in the main report: the Department of Environment and the Department of Inspection for Factories and Establishments were sent a right of reply in March 2026, 72-hour window, published with or without response. No response is invented here.</p>
+</details>
+<details id="corrections">
+<summary>Corrections on this page</summary>
+<ul>
+<li><strong>2026-09-03:</strong> Labels reconciled and provenance note added documenting the snapshot-replication discrepancy (166 / 51 / 125 versus 145 / 44 / 121); see correction C-005 in the main report for the full list.</li>
+</ul>
+</details>
+<h2 id="watch">What to watch next</h2>
+<ul>
+<li><strong>Whether the master dataset v5 is restored to the repository</strong>, so per-site values can be independently re-run.</li>
+<li><strong>Whether any permanent remediation record appears</strong> at the analysed coordinates.</li>
+</ul>
+<p><strong>Data downloads:</strong> <a href="/claims/BD-INV-003.json">Claim register (JSON)</a> · <a href="/data/BD-INV-003.csv">Dataset (CSV)</a> · Data dictionary: <code>data/BD-INV-003-dictionary.md</code>, published with the CSV in the source repository.</p>
+
+</div>
+</div>
+
+</div>

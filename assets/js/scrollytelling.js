@@ -124,8 +124,8 @@
 
     const storyKey = track.getAttribute('data-story') || 'blood-routes';
     const scenes = track.querySelectorAll('.boat-scene');
-    const chapterNumEl = document.getElementById('boat-chapter-num');
-    const titleEl = document.getElementById('boat-title');
+    const chapterNumEl = document.getElementById('boat-chapter-num') || document.getElementById('boat-ch-num');
+    const titleEl = document.getElementById('boat-title') || document.getElementById('boat-title-text');
     const heroStatEl = document.getElementById('boat-hero-stat');
     const narrationEl = document.getElementById('boat-narration-text');
     const nextLinkEl = document.getElementById('boat-next-link');
@@ -260,8 +260,53 @@
       }
     ];
 
+    const missingVariableScenes = [
+      {
+        num: '01 / 05',
+        title: 'The Converged Threat',
+        stat: '3 Systems, 1 Window',
+        narration: 'ORACLE projects three institutional failures converging on one citizen in the next three months.',
+        nextText: 'Cause 1: Blood Routes ↓',
+        nextHref: '#scene-2'
+      },
+      {
+        num: '02 / 05',
+        title: 'Cause 1: Blood Routes',
+        stat: '5.8× Undercount',
+        narration: 'Thirty-one thousand die on roads each year; police log only five thousand.',
+        nextText: 'Cause 2: Impunity Machine ↓',
+        nextHref: '#scene-3'
+      },
+      {
+        num: '03 / 05',
+        title: 'Cause 2: Impunity Machine',
+        stat: '0.46% Conviction',
+        narration: 'Sixty-six thousand survivors reach crisis centres; three hundred convictions ever emerge.',
+        nextText: 'Cause 3: Lead Belt ↓',
+        nextHref: '#scene-4'
+      },
+      {
+        num: '04 / 05',
+        title: 'Cause 3: Lead Belt',
+        stat: '0 Cleanups in 22 Yrs',
+        narration: 'Twenty-two years of documented surveys; zero contaminated sites have ever been cleaned.',
+        nextText: 'The Merged Verdict ↓',
+        nextHref: '#scene-5'
+      },
+      {
+        num: '05 / 05',
+        title: 'The Merged Verdict',
+        stat: 'One Systemic Void',
+        narration: 'When roads race, courts fail, and toxic kilns burn unchecked, institutional failure is the system.',
+        nextText: 'Explore Verified Evidence ↓',
+        nextHref: '#evidence'
+      }
+    ];
+
     let sceneData = bloodRoutesScenes;
-    if (storyKey === 'lead-belt' || storyKey === 'the-lead-belt') {
+    if (storyKey === 'missing-variable' || storyKey === 'the-missing-variable') {
+      sceneData = missingVariableScenes;
+    } else if (storyKey === 'lead-belt' || storyKey === 'the-lead-belt') {
       sceneData = leadBeltScenes;
     } else if (storyKey === 'impunity-machine' || storyKey === 'the-impunity-machine') {
       sceneData = impunityMachineScenes;
@@ -323,7 +368,44 @@
       }
 
       // Continuous SVG attribute scrubbing for active scene
-      if (storyKey === 'lead-belt' || storyKey === 'the-lead-belt') {
+      if (storyKey === 'missing-variable' || storyKey === 'the-missing-variable') {
+        if (currentSceneIdx === 0) {
+          const c1 = document.getElementById('scrub-hub-c1');
+          const c2 = document.getElementById('scrub-hub-c2');
+          const c3 = document.getElementById('scrub-hub-c3');
+          if (c1) c1.style.opacity = '1';
+          if (c2) c2.style.opacity = '1';
+          if (c3) c3.style.opacity = '1';
+        } else if (currentSceneIdx === 1) {
+          const wb = document.getElementById('scrub-hub-who-bar');
+          const pb = document.getElementById('scrub-hub-brta-bar');
+          if (wb) wb.setAttribute('width', '1450');
+          if (pb) pb.setAttribute('width', '252');
+        } else if (currentSceneIdx === 2) {
+          const s1 = document.getElementById('scrub-hub-imp-s1');
+          const s2 = document.getElementById('scrub-hub-imp-s2');
+          const s3 = document.getElementById('scrub-hub-imp-s3');
+          const s4 = document.getElementById('scrub-hub-imp-s4');
+          const s5 = document.getElementById('scrub-hub-imp-s5');
+          if (s1) s1.style.opacity = '1';
+          if (s2) s2.style.opacity = '1';
+          if (s3) s3.style.opacity = '1';
+          if (s4) s4.style.opacity = '1';
+          if (s5) s5.style.opacity = '1';
+        } else if (currentSceneIdx === 3) {
+          const lp = document.getElementById('scrub-hub-lead-peak');
+          const lk = document.getElementById('scrub-hub-lead-kam');
+          if (lp) lp.setAttribute('width', '1450');
+          if (lk) lk.setAttribute('width', '703');
+        } else if (currentSceneIdx === 4) {
+          const p1 = document.getElementById('scrub-hub-port1');
+          const p2 = document.getElementById('scrub-hub-port2');
+          const p3 = document.getElementById('scrub-hub-port3');
+          if (p1) p1.style.opacity = '1';
+          if (p2) p2.style.opacity = '1';
+          if (p3) p3.style.opacity = '1';
+        }
+      } else if (storyKey === 'lead-belt' || storyKey === 'the-lead-belt') {
         if (currentSceneIdx === 0) {
           const proxBar = document.getElementById('scrub-proximity-bar');
           if (proxBar) proxBar.setAttribute('width', '212');

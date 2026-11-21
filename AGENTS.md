@@ -2,6 +2,13 @@
 
 This file is the single source of truth for all coding agents operating in this repository.
 
+## Active redesign and single-writer rule
+
+The owner's current full-redesign authorization and retained safety boundaries are recorded in `MASTER_PLAN.md` and `docs/redesign/ORDER.md`. Read `docs/redesign/PROGRESS.md` before resuming. Keep the production deployment lock unchanged.
+
+A 30-minute recovery supervisor may be working in this checkout. Before interactive code edits, run `python docs/redesign/tools/resume_watchdog.py hold --minutes 45`; if it reports an active worker, do not edit concurrently. Refresh that hold during long interactive work. Run `python docs/redesign/tools/resume_watchdog.py release` only when handing work back. The scheduled worker already holds the OS lock and must not reacquire it. Never start a second detached builder or bypass an approval. Scope is this Desktop checkout only; protected file hashes remain authoritative.
+
+
 ## 1) Governance Documents
 Insight Gaps is governed by the following documents located in `docs/governance/`.
 

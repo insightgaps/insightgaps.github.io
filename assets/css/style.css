@@ -1249,6 +1249,21 @@ body.visual-story {
   color: #ffb4a2;
 }
 
+/* Hub-specific SVG Interactive Portal Cards */
+.boat-portal-group {
+  cursor: pointer;
+}
+.boat-portal-group rect {
+  transition: stroke 0.2s ease, fill 0.2s ease, filter 0.2s ease;
+}
+.boat-portal-group:hover rect.portal-bg {
+  stroke: #ff7b63;
+  filter: drop-shadow(0 0 16px rgba(224, 93, 68, 0.45));
+}
+.boat-portal-group:hover text.portal-cta {
+  fill: #ffffff;
+}
+
 /* Visual-story compact dark site header */
 .visual-story .site-header {
   position: absolute;

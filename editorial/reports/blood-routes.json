@@ -1,0 +1,312 @@
+{
+  "slug": "blood-routes",
+  "id": "BD-INV-001",
+  "title": "Blood Routes",
+  "label": "Road safety",
+  "status": "Published investigation",
+  "published": "2026-05-26",
+  "revised": "2026-09-03",
+  "dek": "Bangladesh's official ledger counts 5,480 road deaths a year; a modelled estimate puts deaths near 31,578. Blood Routes traces the gap between those ledgers — counting rules, a padded dataset, the joma lease, and four registries the state does not publish.",
+  "intro": [
+    "On the first morning of every Eid, the road out of Dhaka stops being a road. It becomes a queue, a market and a race, and afterwards the counting starts — from registers that were never designed to add up. Blood Routes opens with what those registers produce: 351 dead in fifteen days.",
+    "This investigation runs on two counting systems that disagree by a factor of nearly six, a repository file that was mostly padding, a lease that prices caution as a loss, a banned fleet that returned under new names, and four datasets the government holds and does not publish. Every figure comes from the published report, its claim register, its clean dataset and its corrections log."
+  ],
+  "image": "/assets/img/hero-blood-routes-gemini.jpg",
+  "image_alt": "Stylised editorial illustration, not a documentary photograph: a large gear containing vehicle silhouettes, tally-mark data sheets with a jagged red trend spike, a damaged bus with peeling panels, and four padlocked filing cabinets, in a sepia palette with red accents.",
+  "theme": "red",
+  "chapters": [
+    {
+      "id": "the-rush",
+      "title": "The rush, and how it was counted",
+      "kicker": "The rush",
+      "paragraphs": [
+        "During the 15-day Eid-ul-Fitr 2026 travel period, 351 people were killed — 23.4 per day, rounded to 23 in the published report. The totals come from Road Safety Foundation and Bangladesh Jatri Kalyan Samity Eid monitoring, as published in the live report.",
+        "The status of that number matters more than its size. It is reported, not re-computed: the underlying RSF and BJKS reports are not yet archived, and the period falls outside the cleaned 2022–2024 dataset behind the rest of this investigation. The bureau can show the arithmetic — 351 divided by 15 is 23.4 — but not its own recount of those fifteen days.",
+        "Eid-ul-Adha supplies a checkable companion: deaths rose from 262 in 2024 to 312 in 2025, a rise of 19.08 percent, once published as a 29 percent surge and corrected to 19 percent on 2026-09-03 (C-002). One denominator caveat travels with that correction: the 2024 period ran 14 days and the 2025 period 13, so the comparison spans two unequal windows, not like-for-like daily rates."
+      ],
+      "chart": "/assets/img/charts/blood-eid-fitr-daily.svg",
+      "chart_alt": "Bar chart: Eid-ul-Fitr 2026, 351 deaths across 15 travel days, 23.4 deaths per day; labelled as reported by RSF and BJKS, not bureau-recounted.",
+      "caption": "Eid-ul-Fitr 2026 travel period, 15 days, nationwide, as reported by RSF and BJKS and published in the live report. The chart shows the Fitr series only; the Eid-ul-Adha correction (C-002) sits in the table below, and its two periods differ in length (14 vs 13 days).",
+      "table": {
+        "caption": "Eid travel tolls, as published and corrected",
+        "headers": ["Period", "Deaths", "Days monitored", "Status"],
+        "rows": [
+          ["Eid-ul-Fitr 2026", "351", "15", "Reported by RSF and BJKS; not re-computed by the bureau"],
+          ["Eid-ul-Fitr 2026, deaths per day", "23.4 (rounded to 23)", "—", "Calculated: 351 ÷ 15"],
+          ["Eid-ul-Adha 2024", "262", "14", "Report timeline data, as corrected 2026-09-03"],
+          ["Eid-ul-Adha 2025", "312", "13", "Report timeline data, as corrected 2026-09-03"],
+          ["Year-on-year change", "+19.08%", "—", "Calculated: (312 − 262) ÷ 262; periods differ in length"]
+        ]
+      },
+      "sources": [
+        {"label": "R-01 · claim register", "url": "/claims/BD-INV-001.json"},
+        {"label": "Clean dataset · BD-INV-001.csv", "url": "/data/BD-INV-001.csv"},
+        {"label": "Corrections log · C-002", "url": "/corrections/"}
+      ],
+      "source_note": "R-01 (grade Supported) and the CSV rows for Eid-ul-Fitr 2026 (351, 23.4/day) and Eid-ul-Adha 2024/2025 (262, 312); C-002 entry, 2026-09-03. The 13 vs 14 day period lengths appear in the report's own table and the Eid-ul-Adha chart."
+    },
+    {
+      "id": "the-gap",
+      "title": "Two ledgers, one road",
+      "kicker": "Counting",
+      "paragraphs": [
+        "The Bangladesh Road Transport Authority counted 5,480 road deaths in 2023. That figure covers only victims certified dead at the scene in police First Information Reports: someone who dies on the way to hospital, or whose family settles out of court, is not in it.",
+        "The World Health Organization models about 31,578 deaths a year using the standardised 30-day definition: a death counts if it follows a crash within that window, whether or not a police file was opened. It is a model, not a count, and the bureau has not re-run it.",
+        "Dividing one figure by the other gives 5.76, reported as 5.8 — nearly six times. These are separate quantities: an official police count beside a modelled estimate, never two measurements of one thing. Both are carried as published in the live report (WHO Global Status Report 2023 versus BRTA 2023 Annual Report); the bureau has not archived the primary documents to confirm the calendar year each reflects, so the ratio stands as published, year alignment unverified."
+      ],
+      "chart": "/assets/img/charts/blood-gap.svg",
+      "chart_alt": "Horizontal bar comparison: WHO modelled estimate 31,578 against BRTA official count 5,480, with a 5.76× (5.8×) undercount callout; two different counting definitions, not two measurements of one quantity.",
+      "caption": "Road deaths per year, Bangladesh. The two bars are different definitions — a police-FIR count and a modelled 30-day estimate — not two measurements of the same quantity; year alignment between the two published sources is unverified.",
+      "table": {
+        "caption": "Official count versus modelled estimate",
+        "headers": ["Measure", "Value", "Definition", "What it leaves out"],
+        "rows": [
+          ["BRTA official count (2023)", "5,480", "Police FIR deaths, certified at scene", "Deaths in transit or after admission; out-of-court settlements"],
+          ["WHO modelled estimate (2023, as published)", "31,578", "Modelled, 30-day post-crash mortality", "Nothing by definition; model assumptions not re-run by the bureau"],
+          ["Ratio", "5.76× (reported 5.8×)", "Calculated: 31,578 ÷ 5,480", "Not a like-for-like measurement"]
+        ]
+      },
+      "sources": [
+        {"label": "R-02 · claim register", "url": "/claims/BD-INV-001.json"},
+        {"label": "Clean dataset · BD-INV-001.csv", "url": "/data/BD-INV-001.csv"},
+        {"label": "Evidence appendix · definitional reconciliation", "url": "/investigations/blood-routes/evidence/"}
+      ],
+      "source_note": "R-02 (grade Supported) carries both figures 'as published in the live report' and states the definitional difference; CSV rows for 31,578 (WHO, modelled 30-day) and 5,480 (BRTA, FIR-only); the evidence appendix's definitional reconciliation section."
+    },
+    {
+      "id": "the-file",
+      "title": "The file that lied",
+      "kicker": "Data audit",
+      "paragraphs": [
+        "The investigation's spatial base is a public repository dataset of 47,680 rows and 31 columns (DOI 10.6084/m9.figshare.30631292.v1). Forensic inspection found 95.11 percent of the rows — 45,349 of them — were artificial padding: single collisions cross-joined across permuted metadata values. Grouping by nine identifying coordinates left 2,331 unique accidents, 4.89 percent of the raw file.",
+        "The deduplicated series covers 2022–2024: 334 crashes in 2022, only 4 in 2023 — a documented data-collection anomaly — and 1,993 in 2024; the three years sum exactly to 2,331. Cleaning also surfaced 143 records carrying the corrupted string IMG 2467 in the date column, unvalidated camera metadata in the source registry.",
+        "One loose thread stays loose: the live report's scene heading says 2,332, while this report uses the audited 2,331, a one-record difference flagged as unresolved in the claim register and on the chart."
+      ],
+      "chart": "/assets/img/charts/blood-dedup.svg",
+      "chart_alt": "Two-bar chart: 47,680 raw Figshare rows reduced to 2,331 unique accidents; 95.11 percent labelled as discarded padding; the 2,331 vs 2,332 one-record gap flagged as unresolved.",
+      "caption": "Figshare repository dataset (DOI 10.6084/m9.figshare.30631292.v1): raw rows versus audited unique accidents, 2022–2024. The chart itself carries the 2,331 vs 2,332 one-record flag.",
+      "table": {
+        "caption": "Deduplication audit stages",
+        "headers": ["Stage", "Rows", "Description"],
+        "rows": [
+          ["Raw repository rows", "47,680", "Figshare DOI 10.6084/m9.figshare.30631292.v1, 31 columns"],
+          ["Artificial padding removed", "45,349", "95.11% of raw rows; cross-join metadata permutations"],
+          ["Unique accidents kept", "2,331", "4.89% of raw rows; audited 2022–2024 series"]
+        ]
+      },
+      "sources": [
+        {"label": "R-06 · claim register", "url": "/claims/BD-INV-001.json"},
+        {"label": "Clean dataset · BD-INV-001.csv", "url": "/data/BD-INV-001.csv"},
+        {"label": "Evidence appendix · data sanitisation audit", "url": "/investigations/blood-routes/evidence/"}
+      ],
+      "source_note": "R-06 (grade Confirmed) states 47,680 rows, 95.11% padding and 2,331 unique accidents, and flags the 2,332 heading difference; CSV rows for 47,680, 2,331 and 95.11; the evidence appendix lists the nine grouping coordinates, the 2022/2023/2024 sub-year counts and the IMG 2467 corruption."
+    },
+    {
+      "id": "where-it-happens",
+      "title": "Where the cleaned data points",
+      "kicker": "Hotspots",
+      "paragraphs": [
+        "Only after cleaning can the dataset honestly say where crashes cluster. In the deduplicated 2022–2024 records they concentrate at highway entry and exit corridors and roundabouts: Tejgaon Industrial Area (8), Airport Roundabout (6), Jatrabari Intersection (6), Mayor Mohammad Hanif Flyover (5) and Shonir Akhra on the Dhaka–Chittagong Highway (4) — 29 unique crashes across five named clusters.",
+        "The finding is clustering by infrastructure type, not a ranking of small counts. The hotspot counts are published outputs of the bureau's deduplication audit; the public download's locations are processed, and operator names are not assigned because the crash log carries no reliable operator field — operator attribution rests on regional routing, not a registry fact."
+      ],
+      "chart": "/assets/img/charts/blood-hotspots.svg",
+      "chart_alt": "Bar chart of five Dhaka crash hotspots in the deduplicated 2022–2024 dataset: Tejgaon Industrial Area 8, Airport Roundabout 6, Jatrabari Intersection 6, Mayor Mohammad Hanif Flyover 5, Shonir Akhra 4; 29 total.",
+      "caption": "Deduplicated 2022–2024 Dhaka crashes; five named clusters totalling 29 unique crashes. Counts are published audit outputs; the finding is clustering by infrastructure type (highway entryways and grade splits), not a ranking of small counts.",
+      "table": {
+        "caption": "Dhaka crash hotspots, deduplicated 2022–2024 dataset",
+        "headers": ["Hotspot", "Unique crashes"],
+        "rows": [
+          ["Tejgaon Industrial Area", "8"],
+          ["Airport Roundabout", "6"],
+          ["Jatrabari Intersection", "6"],
+          ["Mayor Mohammad Hanif Flyover", "5"],
+          ["Shonir Akhra, Dhaka–Chittagong Highway", "4"],
+          ["Total, five named clusters", "29"]
+        ]
+      },
+      "sources": [
+        {"label": "R-06 · claim register", "url": "/claims/BD-INV-001.json"},
+        {"label": "Clean dataset · hotspot rows", "url": "/data/BD-INV-001.csv"}
+      ],
+      "source_note": "R-06 (grade Confirmed) states heavy clustering at highway entry and exit corridors and roundabouts; CSV hotspot rows (8, 6, 6, 5, 4) sourced to the bureau deduplicated dataset 2022–2024; the operator-field caveat comes from the story pilot's provenance note on the public download."
+    },
+    {
+      "id": "the-night",
+      "title": "The night, after correction",
+      "kicker": "Correction C-001",
+      "paragraphs": [
+        "41.56 percent of fatal Dhaka crashes fall inside the 10pm–6am window — eight night hours holding more than two-fifths of the city's fatal collisions, against 58.44 percent across the remaining sixteen hours. Pedestrians make up 47 percent of Dhaka road victims, on Road Safety Foundation figures as published.",
+        "That 41.56 percent is itself a correction. The night share was first published as 97.13 percent, from the same padded dataset the audit later dissected; the pipeline retracted it on 2026-06-03 and correction C-001 (2026-06-08) fixed it to 41.56 percent on the Road Safety Foundation Dhaka Annual Report 2025 basis. Cleaning is not a formality: every share computed on the raw file, including this one, had to be re-earned."
+      ],
+      "chart": "/assets/img/charts/blood-night.svg",
+      "chart_alt": "Bar comparison: 41.56% of fatal Dhaka crashes in the 10pm–6am window against 58.44% in the remaining 16 hours; corrected 2026-06-08 (C-001).",
+      "caption": "Fatal Dhaka crashes by 8-hour night window (10pm–6am) versus the remaining 16 hours, plus pedestrian share, on Road Safety Foundation figures as corrected 2026-06-08 (C-001). The earlier 97.13% figure was retracted.",
+      "table": {
+        "caption": "Night window and pedestrian share, Dhaka",
+        "headers": ["Measure", "Share", "Basis"],
+        "rows": [
+          ["Fatal crashes, 10pm–6am (8 hours)", "41.56%", "Road Safety Foundation, as corrected 2026-06-08 (C-001)"],
+          ["Fatal crashes, rest of day (16 hours)", "58.44%", "Calculated: 100 − 41.56"],
+          ["Pedestrians, share of Dhaka road victims", "47%", "Road Safety Foundation, as published"]
+        ]
+      },
+      "sources": [
+        {"label": "R-07 · claim register", "url": "/claims/BD-INV-001.json"},
+        {"label": "Corrections log · C-001", "url": "/corrections/"},
+        {"label": "Clean dataset · night and pedestrian rows", "url": "/data/BD-INV-001.csv"}
+      ],
+      "source_note": "R-07 (grade Confirmed) carries 41.56% and 47% on the RSF basis as corrected 2026-06-08; C-001 entry records the retraction from 97.13% on 2026-06-03 and the correction; CSV rows for 41.56 and 47."
+    },
+    {
+      "id": "the-contract",
+      "title": "The contract that rewards the race",
+      "kicker": "The joma lease",
+      "paragraphs": [
+        "Under the joma daily lease, a bus owner hands the vehicle to a driver-helper crew for a fixed fee paid before the first fare: BDT 4,000–6,000 a day, rising to Tk 8,000 or more during Eid, with fuel and gate fees borne by the crew on top. Only what remains — BDT 300–500 a day, on the Transparency International Bangladesh 2024 survey figures cited in the live report — is the driver's own.",
+        "No salary underlies that structure, only the next fare. A driver who must pay first and earn later treats every passenger taken before the rival bus as income and every cautious minute as a cost; the contract rewards racing, not because drivers are reckless but because the lease prices caution as a loss. The figures are TIB estimates, not independently replicated, and the claim register says so alongside the numbers."
+      ],
+      "chart": "/assets/img/charts/blood-joma.svg",
+      "chart_alt": "Four-step schematic of the joma lease: fixed daily fee BDT 4,000–6,000 (Tk 8,000+ at Eid), crew-borne fuel and gate fees, net driver income BDT 300–500; attributed to TIB 2024.",
+      "caption": "Daily lease economics of the joma contract as cited from the Transparency International Bangladesh 2024 transport survey; figures attributed to TIB, not independently replicated by the bureau.",
+      "table": {
+        "caption": "Joma contract figures, as cited",
+        "headers": ["Contract item", "Value", "Attribution"],
+        "rows": [
+          ["Fixed daily lease fee", "BDT 4,000–6,000", "TIB 2024 transport survey, as cited"],
+          ["Fee during Eid", "Tk 8,000 or more", "TIB 2024 transport survey, as cited"],
+          ["Driver net income", "BDT 300–500 per day", "TIB 2024 transport survey, as cited"],
+          ["Base salary", "None reported", "Income is residual after lease and running costs"]
+        ]
+      },
+      "sources": [
+        {"label": "R-03 · claim register", "url": "/claims/BD-INV-001.json"},
+        {"label": "Clean dataset · BD-INV-001.csv", "url": "/data/BD-INV-001.csv"}
+      ],
+      "source_note": "R-03 (grade Confirmed) states the fixed fee (BDT 4,000–6,000, Tk 8,000+ at Eid) and net income (BDT 300–500), attributed to TIB and not independently replicated; CSV carries the same values."
+    },
+    {
+      "id": "the-phoenix",
+      "title": "The banned fleet that returned",
+      "kicker": "The Phoenix pattern",
+      "paragraphs": [
+        "After a fatal student crash in 2019, the High Court and BRTA revoked the route permits of Suprobhat Paribahan on the Sadarghat–Gazipur corridor. The live report documents the same corridor continuing to operate under names including Victor Classic and Akash — identical hardware, stops and schedules on the primary arterial.",
+        "The claim register grades this Contested, and the two halves travel together: route continuity is probable, based on route-permit matching, while ownership continuity is alleged and unconfirmed by any corporate registry. No beneficial ownership is asserted, and no operator is guilty unless a conviction is cited. The Phoenix label names a pattern; the grade names what remains unproven."
+      ],
+      "chart": "/assets/img/charts/blood-phoenix.svg",
+      "chart_alt": "Three-step schematic: Suprobhat Paribahan permits revoked 2019, Sadarghat–Gazipur corridor continuity probable, new identities Victor Classic and Akash; ownership marked alleged, unverified.",
+      "caption": "Permit-revocation and reappearance chain on the Sadarghat–Gazipur corridor, 2019 onward; route continuity probable, ownership continuity alleged and unverified by any corporate registry.",
+      "table": {
+        "caption": "The Phoenix chain, step by step",
+        "headers": ["Chain step", "Status", "Basis"],
+        "rows": [
+          ["Suprobhat Paribahan permits revoked (2019)", "Registration revoked", "High Court and BRTA orders, live report"],
+          ["Same corridor continues operating", "Route continuity: probable", "Route-permit matching, live report"],
+          ["Same hardware under new names", "Ownership: alleged, unverified", "Victim and family testimony; no corporate registry confirmation"]
+        ]
+      },
+      "sources": [
+        {"label": "R-04 · claim register", "url": "/claims/BD-INV-001.json"},
+        {"label": "Published report · Phoenix scene", "url": "/investigations/blood-routes/"}
+      ],
+      "source_note": "R-04 (grade Contested) states route continuity probable, ownership continuity alleged, no guilt without judicial conviction; the live report's Phoenix scene names the 2019 Suprobhat ban on the Sadarghat–Gazipur corridor."
+    },
+    {
+      "id": "the-voids",
+      "title": "Four shelves the state keeps shut",
+      "kicker": "The voids",
+      "paragraphs": [
+        "Four datasets the government holds are not published in the form needed to test this investigation: the BRTA bus crash registry by chassis, hospital trauma records linked to crash cause, police FIRs linked to operator name, and the route-permit beneficial-owner registry. The register grades this Confirmed: each absence is documented, and each is a reporting choice, not a technical limit.",
+        "Each shelf would answer a question the report leaves open: the chassis log would test the Phoenix chain; linked hospital records would ground the 5.76× gap between FIR-only logs and 30-day mortality; operator-linked FIRs would test corporate liability against driver blame; beneficial-owner records would show who holds route permits. Publishing would settle or refute the chain — not publishing leaves it probable, alleged, unfinished.",
+        "The reforms named in the live report are proposals, not findings: replacing joma with monthly salary contracts, publishing a chassis-linked registry, enforcing owner accountability under the Road Transport Act 2018, and creating an independent accident investigation body."
+      ],
+      "chart": "/assets/img/charts/blood-four-voids-schematic.svg",
+      "chart_alt": "Schematic (not a map) of four government-held unpublished datasets: chassis crash log, hospital trauma admissions, operator-linked FIRs, route-permit beneficial ownership, each with the question publishing it would answer.",
+      "caption": "Schematic, not a map: four government-held datasets that are not published, and the questions each would answer. Confirmed absence finding (R-05).",
+      "table": {
+        "caption": "The four unpublished registries",
+        "headers": ["Void", "Record held", "What publishing it would test"],
+        "rows": [
+          ["VOID-01", "BRTA crash log by vehicle chassis", "Phoenix fleet ownership continuity"],
+          ["VOID-02", "Hospital trauma admissions linked to crash cause", "The 5.76× gap between FIR-only logs and 30-day mortality"],
+          ["VOID-03", "Police FIRs linked to operator name", "Corporate liability versus isolated driver blame"],
+          ["VOID-04", "Route-permit beneficial ownership", "Who holds route permits, and regulatory capture"]
+        ]
+      },
+      "sources": [
+        {"label": "R-05 · claim register", "url": "/claims/BD-INV-001.json"},
+        {"label": "Evidence appendix · published official record", "url": "/investigations/blood-routes/evidence/"}
+      ],
+      "source_note": "R-05 (grade Confirmed) names all four datasets and marks the finding a confirmed absence; the evidence appendix's published official record table lists BRTA, High Court, Ministry of Road Transport and Bridges, and DMP records; the reform proposals appear in the live report's story pilot as proposals, not findings."
+    }
+  ],
+  "limitations": [
+    "The 351 Eid-ul-Fitr 2026 deaths are reported by RSF and BJKS as published in the live report, not re-computed; the underlying reports are not archived in the bureau's evidence repository and the period falls outside the cleaned 2022–2024 dataset.",
+    "5,480 is an official police-FIR count; 31,578 is a modelled 30-day estimate. The 5.76× ratio compares different definitions, and the calendar-year alignment of the two published sources has not been independently re-verified.",
+    "The Eid-ul-Adha comparison spans unequal windows (14 days in 2024, 13 in 2025), so +19.08% is arithmetic on the two totals, not a like-for-like daily-rate change.",
+    "Joma contract figures are attributed to the TIB 2024 transport survey as cited; the bureau has not independently replicated them.",
+    "Phoenix ownership continuity is alleged, not confirmed by a corporate registry; route continuity is probable. No operator is described as guilty without a cited conviction.",
+    "The cleaned dataset's 2023 sub-year holds only 4 crashes (a documented collection anomaly), and the public download carries no reliable operator field; hotspot counts are published audit outputs.",
+    "The 2,332 scene heading versus 2,331 audited count difference remains unresolved in the sources."
+  ],
+  "methodology": [
+    "Reconstruction, not a new audit: this report assembles the published Blood Routes investigation, its claim register (claims/BD-INV-001.json, R-01 to R-07), its clean dataset (data/BD-INV-001.csv) and the permanent corrections log (corrections/index.html). No figure here was newly verified against upstream primary documents.",
+    "The published pipeline: raw Figshare rows were grouped by nine identifying coordinates (location string, parsed event date, time, latitude, longitude, driver age, narrative text, vehicle type, casualty count); casualties were consolidated to the verified maximum per event; the verified series was isolated to 2022–2024.",
+    "Definitional reconciliation as published: BRTA counts scene-certified FIR deaths; WHO models 30-day post-crash mortality; ratio 31,578 ÷ 5,480 = 5.76, reported as 5.8×.",
+    "All arithmetic in this report was recomputed with tools against the clean dataset and matched the published values (23.4 per day; 5.76; +19.08%; 95.11% padding; 4.89% kept; 29 hotspot crashes; 58.44% rest-of-day; 334 + 4 + 1,993 = 2,331)."
+  ],
+  "corrections": [
+    {
+      "date": "2026-06-08",
+      "text": "C-001: Night-time share of fatal Dhaka crashes corrected from 97.13% to 41.56% (10pm–6am window, Road Safety Foundation Dhaka Annual Report 2025 basis). The earlier figure derived from raw academic data containing about 95% synthetic cross-joined padding; the pipeline retracted it on 2026-06-03."
+    },
+    {
+      "date": "2026-09-03",
+      "text": "C-002: Eid-ul-Adha 2025 timeline description corrected from a 29% year-on-year surge to a sharp 19% rise (312 deaths in 2025 vs 262 in 2024), matching audited arithmetic: (312 − 262) ÷ 262 = 19.08%."
+    }
+  ],
+  "resources": [
+    {"label": "Evidence appendix", "url": "/investigations/blood-routes/evidence/", "note": "Methodology, deduplication audit, published official record and permanent corrections record."},
+    {"label": "Claim register BD-INV-001", "url": "/claims/BD-INV-001.json", "note": "Claims R-01 to R-07 with grades, formulas and source notes."},
+    {"label": "Clean dataset", "url": "/data/BD-INV-001.csv", "note": "Published headline measures, verified values and calculation sources."},
+    {"label": "Deduplicated accident records", "url": "/data/blood_routes_accidents.json", "note": "2,331 unique accidents, 2022–2024; operator names absent by source design."},
+    {"label": "Corrections log", "url": "/corrections/", "note": "Permanent append-only log; C-001 and C-002 entries."},
+    {"label": "Figshare source dataset", "url": "https://doi.org/10.6084/m9.figshare.30631292.v1", "note": "Raw repository dataset audited for padding; DOI as published."},
+    {"label": "Published report", "url": "/investigations/blood-routes/", "note": "The live visual-first report this scrollytelling rebuild draws from."}
+  ],
+  "related": ["the-impunity-machine", "the-lead-belt"],
+  "provenance": [
+    "investigations/blood-routes/index.html",
+    "investigations/blood-routes/evidence/index.html",
+    "investigations/blood-routes-story/index.html",
+    "investigations/blood-routes-v2/index.html",
+    "investigations/blood-routes-best/index.html",
+    "claims/BD-INV-001.json",
+    "data/BD-INV-001.csv",
+    "data/blood_routes_accidents.json",
+    "corrections/index.html",
+    "assets/img/charts/blood-eid-fitr-daily.svg",
+    "assets/img/charts/blood-gap.svg",
+    "assets/img/charts/blood-dedup.svg",
+    "assets/img/charts/blood-hotspots.svg",
+    "assets/img/charts/blood-night.svg",
+    "assets/img/charts/blood-joma.svg",
+    "assets/img/charts/blood-phoenix.svg",
+    "assets/img/charts/blood-four-voids-schematic.svg",
+    "assets/img/charts/blood-eid-adha.svg",
+    "assets/img/charts/blood-counting-definitions.svg",
+    "assets/img/hero-blood-routes-gemini.jpg"
+  ],
+  "open_questions": [
+    "The live scene heading says 2,332 unique accidents while the claim register and deduplication audit use 2,331; the one-record discrepancy remains unresolved.",
+    "The calendar-year alignment of the WHO modelled 31,578 and BRTA 5,480 estimates is not independently verified by the bureau; both remain presented as published.",
+    "The Eid-ul-Adha 2024 and 2025 monitoring windows differ in length (14 versus 13 days); the +19.08% comparison is arithmetic on totals, not a like-for-like daily rate."
+  ],
+  "editorial_review": [
+    "The live report's scene heading says 2,332 unique accidents while the claim register and dedup chart use the audited 2,331; this report keeps 2,331 and leaves the one-record difference unresolved, as the sources do.",
+    "Main-page metadata says road deaths run at 'six times the official count'; the graded claim is 5.76×, reported 5.8×. The promotional rounding is stronger than the audited figure and should be reconciled.",
+    "Main-page JSON-LD dateModified (2026-11-10) disagrees with the evidence appendix (2026-09-03) and the latest correction date (2026-09-03); revision dates need reconciliation.",
+    "The WHO 31,578 vs BRTA 5,480 comparison's year alignment is not independently verified; WHO Global Status Report 2023 editions typically model an earlier data year, so the published ratio may mix calendar years. Kept 'as published' with the caveat stated, not resolved.",
+    "Eid-ul-Adha 2024 and 2025 monitoring periods differ in length (14 vs 13 days); the published year-on-year percentage does not adjust for that.",
+    "The live page's cinematic layer carries a 'Fictional prediction' pill and a fictional framing device (the Tanvir–Nusrat motif); this rebuild drops the fiction and presents the evidence-only record."
+  ]
+}

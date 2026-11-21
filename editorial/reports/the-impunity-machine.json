@@ -1,0 +1,291 @@
+{
+  "slug": "the-impunity-machine",
+  "id": "BD-INV-002",
+  "title": "The Impunity Machine",
+  "label": "Gender justice",
+  "status": "Published investigation · publication date under reconciliation",
+  "published": "",
+  "revised": "2026-09-03",
+  "dek": "310 convictions from 66,711 One-Stop Crisis Centre arrivals over 23 years: 0.46 percent, on the only denominator the records allow. Every other number in this investigation — the 53.52 percent disposal figure, the 2,349-day wait, the 92 percent DNA backlog — is measured against its own denominator here.",
+  "intro": [
+    "Between 2001 and July 2024, 66,711 women came through Bangladesh's One-Stop Crisis Centres. The Ministry of Women and Children Affairs programme records 310 convictions from those arrivals: 0.46 percent, over 23 years. The rate is convictions divided by arrivals — not by filed cases, not by cases that reached trial, and not by anything smaller.",
+    "The Impunity Machine follows the distance between those two numbers through the institutions that stand between them: the statute, the police file, the forensic laboratory, and the tribunal. It adds no new data, no new source and no new allegation; it restates the published investigation claim by claim, with every denominator in view."
+  ],
+  "image": "/assets/img/hero-impunity-machine-gemini.jpg",
+  "image_alt": "Illustration, not a documentary photograph: dark, red-accented, AI-generated (Gemini) hero art of a symbolic justice-machine motif for The Impunity Machine investigation. Labelled as an illustration; it depicts no real person or scene.",
+  "theme": "red",
+  "chapters": [
+    {
+      "id": "counting",
+      "title": "The number that carries the rest: 0.46 percent",
+      "kicker": "Counting",
+      "paragraphs": [
+        "The headline figure is not a conviction rate among prosecuted cases. It is convictions divided by arrivals: 310 divided by 66,711, which computes to 0.4647 and is published as 0.46 percent. Everyone who entered a crisis centre — whether she filed a case, sought medical care, or took no further step — sits in the denominator.",
+        "That denominator discipline matters because the same two numbers can be made to say very different things. The claim register grades R-01 Confirmed on the arrivals denominator, and its note records that independent measurements range from 0.12 percent to 3.66 percent on other bases: filed cases, disposed cases, accused-level defendants. Printing any single rate without its denominator misleads the reader."
+      ],
+      "chart": "/assets/img/charts/impunity-rates.svg",
+      "chart_alt": "Horizontal bar list of seven measured conviction rates from 0.12 to 3.66 percent, each labelled with its period and denominator, plus a note that the rates must never be averaged.",
+      "caption": "The chart shows seven independent measurements of the conviction rate, 2001–2024, each on a different denominator. The OCC rate of 0.46 percent equals 310 convictions divided by 66,711 arrivals; no measurement exceeds 3.7 percent.",
+      "table": {
+        "caption": "The seven documented measurements as published in the methodology page, plus the CEDAW figure that is not a conviction rate.",
+        "headers": ["Source", "Period", "Rate", "Denominator"],
+        "rows": [
+          ["Police Headquarters", "2012–2017", "0.12%", "Filed cases"],
+          ["Naripokkho", "2011–2018", "0.39%", "Filed cases, 6 districts"],
+          ["OCC Programme (MoWCA)", "2001–Jul 2024", "0.46%", "OCC arrivals (310 of 66,711)"],
+          ["BLAST / Islam and Shaon", "2003–2016", "0.77%", "Disposed cases"],
+          ["BRAC / UNDP", "2009–2014", "0.86%", "Disposed cases"],
+          ["UN Women", "2013–2019", "2.00%", "Filed cases"],
+          ["BRAC / Agile (ceiling)", "2021–2022", "3.66%", "Disposed, accused-level"],
+          ["CEDAW report 8", "—", "53.52%", "Disposal rate only — not a conviction rate (C-003)"]
+        ]
+      },
+      "sources": [
+        {"label": "R-01 · claim register", "url": "/claims/BD-INV-002.json"},
+        {"label": "Dataset: BD-INV-002.csv", "url": "/data/BD-INV-002.csv"}
+      ],
+      "source_note": "R-01 (Confirmed) supplies 310, 66,711 and the 0.46 percent rate. The methodology and evidence appendix display seven measurements; the claim-register note says twelve, and that discrepancy remains open for readers rather than being silently reconciled."
+    },
+    {
+      "id": "disposal",
+      "title": "The 53.52 percent that is not a conviction rate",
+      "kicker": "Disposal",
+      "paragraphs": [
+        "A single figure has caused more confusion than any other in this investigation: the 53.52 percent Bangladesh reported to the CEDAW Committee. It is a case disposal rate — the share of court files closed by any route: conviction, acquittal, compromise, withdrawal or dismissal. The CEDAW document itself speaks of completion of proceedings, not conviction.",
+        "Conflating disposal with conviction is the error corrected as C-003 on 2026-09-03. The same correction records that Bangladesh's arrivals-based 0.46 percent is not comparable to the trial-based comparator rates cited for the United Kingdom, India and South Africa; those comparator values were not found in the published register or dataset and are not reproduced here. C-004, issued the same day, corrected the source registry count from 91 to 65 named sources."
+      ],
+      "chart": "/assets/img/charts/impunity-disposal-vs-conviction.svg",
+      "chart_alt": "Two-part comparison: measured conviction rates of 0.12 to 3.66 percent against the CEDAW case disposal figure of 53.52 percent, labelled as disposal only and never as conviction.",
+      "caption": "Disposal is not conviction. The 53.52 percent CEDAW figure measures case clearance by any outcome; measured conviction rates span 0.12 to 3.66 percent on their own denominators (C-003).",
+      "table": {
+        "caption": "Metric reconciliation, as corrected on 2026-09-03.",
+        "headers": ["Figure", "What it measures", "Status"],
+        "rows": [
+          ["0.46%", "Convictions divided by OCC arrivals, 2001–Jul 2024", "Confirmed (R-01)"],
+          ["0.12%–3.66%", "Seven measured conviction rates on distinct denominators", "Confirmed (methodology)"],
+          ["53.52%", "Case disposal rate, all outcomes", "Not a conviction rate (C-003)"],
+          ["65", "Named sources in the archived registry: 54 Confirmed, 11 Supported", "Corrected from 91 (C-004)"]
+        ]
+      },
+      "sources": [
+        {"label": "Corrections log C-003 / C-004", "url": "/corrections/"},
+        {"label": "Evidence appendix", "url": "/investigations/the-impunity-machine/evidence/"}
+      ],
+      "source_note": "C-003 and C-004 entries in corrections/index.html; the evidence appendix reproduces the denominator inventory, the 65-source registry statement and the disposal-versus-conviction distinction verbatim."
+    },
+    {
+      "id": "path",
+      "title": "The path narrows before the case exists",
+      "kicker": "Attrition",
+      "paragraphs": [
+        "The attrition this investigation documents happens at three levels, measured in three different populations. First, non-disclosure: the UNFPA and Bangladesh Bureau of Statistics Violence Against Women Survey 2024 finds that 62–64 percent of women who experience non-partner sexual violence never disclose it. Second, timing: among survivors who do reach services, 78 percent arrive after the 72-hour forensic window (BRAC 2022). Third, laboratory: 92 percent of the samples the national DNA laboratory received in 2025 sat unprocessed in September 2025.",
+        "These stages are separate institutional bottlenecks, not one continuous funnel measured through the same people. The published report presents them as distinct aggregates, and no published source links them case by case. This rebuild keeps them separate for the same reason: joining them would manufacture a precision the underlying records do not contain."
+      ],
+      "chart": "/assets/img/charts/impunity-survivor-path-aggregates.svg",
+      "chart_alt": "Three-stage diagram of aggregate attrition: 62 to 64 percent non-disclosure, 78 percent arriving after the 72-hour window, and 92 percent DNA backlog, each labelled with its own source.",
+      "caption": "Aggregate institutional stages only — distinct surveys and populations; not a single unified funnel. No case-level linkage is published.",
+      "table": {
+        "caption": "Aggregate stage measures and their published sources.",
+        "headers": ["Stage", "Measure", "Source"],
+        "rows": [
+          ["Disclosure", "62–64% never disclose non-partner sexual violence", "UNFPA / BBS VAW Survey 2024"],
+          ["Forensic window", "78% arrive after 72 hours", "BRAC 2022 (R-07)"],
+          ["DNA laboratory", "92% of 2025 samples unprocessed", "NFDPL, Sep 2025 (R-04)"]
+        ]
+      },
+      "sources": [
+        {"label": "Methodology page", "url": "/investigations/the-impunity-machine/methodology/"},
+        {"label": "R-04 / R-07 · claim register", "url": "/claims/BD-INV-002.json"}
+      ],
+      "source_note": "R-07 (78 percent, Confirmed) and R-04 (92 percent, Confirmed) in the claim register; the 62–64 percent disclosure figure appears in the published survivor-path chart and the methodology page's visual-method note and is not a numbered register claim."
+    },
+    {
+      "id": "window",
+      "title": "Evidence expires before most survivors arrive",
+      "kicker": "The window",
+      "paragraphs": [
+        "The BRAC 2022 survey finds 78 percent of survivors arrive after the 72-hour forensic window. The complementary 22 percent is arithmetic (100 minus 78), not separately published; the CSV carries the 78 percent measure, not a 22 percent observation. The public sources differ on the statutory attribution of the 90-day limit: the claim register cites the 2025 Amendment Ordinance and the evidence appendix cites WCRPA section 20, so this report does not choose between them.",
+        "The statute's reach stops at the mandate. No institution publishes records of hospital refusals to examine — the dataset records gap GA-012 as a confirmed absence, not a measured zero. A mandate whose compliance nobody tracks is a failure nobody can count."
+      ],
+      "chart": "/assets/img/charts/impunity-v2-window.svg",
+      "chart_alt": "Two-bar comparison: 78 percent of survivors arriving after the 72-hour forensic window against 22 percent arriving within it, with a note that section 32 compliance tracking is absent.",
+      "caption": "Arrival timing relative to the 72-hour forensic window, BRAC 2022. The 22 percent within-window share is derived (100 − 78); section 32 hospital-examination compliance is untracked (GA-012).",
+      "table": {
+        "caption": "The 72-hour window, as published.",
+        "headers": ["Measure", "Value", "Basis"],
+        "rows": [
+          ["Arrive after 72 hours", "78%", "BRAC 2022 (R-07, Confirmed)"],
+          ["Arrive within 72 hours", "22%", "Derived: 100 − 78"],
+          ["Section 32 examination compliance", "Unpublished", "Confirmed absence, GA-012"]
+        ]
+      },
+      "sources": [
+        {"label": "R-07 · claim register", "url": "/claims/BD-INV-002.json"},
+        {"label": "Dataset: BD-INV-002.csv", "url": "/data/BD-INV-002.csv"}
+      ],
+      "source_note": "R-07 (Confirmed) carries the 78 percent figure and GA-012 absence. The complementary 22 percent is arithmetic (100 minus 78); the CSV does not publish a separate 22 percent observation. The statutory attribution for the 90-day limit differs between claim register and evidence appendix and remains unresolved."
+    },
+    {
+      "id": "lab",
+      "title": "Two machines, 1,204 unprocessed samples",
+      "kicker": "The laboratory",
+      "paragraphs": [
+        "In 2025 the National Forensic DNA Profiling Laboratory received 1,304 biological samples. As of September 2025, 1,204 of them — 92.3 percent — remained unprocessed. The processed count of 100 is not separately published; it is derived as 1,304 minus 1,204, and the dataset labels it as derived.",
+        "The bottleneck has consequences the records document: 789 active court trials stalled awaiting certified profiles. The national capacity behind that queue is two DNA machines serving the entire country, fed by 14 One-Stop Crisis Centres concentrated in divisional headquarters. District-wise turnaround timestamps are not published — gap GA-007."
+      ],
+      "chart": "/assets/img/charts/impunity-dna.svg",
+      "chart_alt": "Stacked bar of 2025 DNA samples: 1,204 unprocessed (92.3 percent) against a small processed remainder, labelled with the September 2025 status.",
+      "caption": "National Forensic DNA Profiling Laboratory caseload: 1,304 biological samples received in 2025, status as of September 2025. The 100 processed samples are derived (1,304 − 1,204), not separately published.",
+      "table": {
+        "caption": "DNA laboratory figures, as published and as derived.",
+        "headers": ["Measure", "Value", "Basis"],
+        "rows": [
+          ["Samples received, 2025", "1,304", "MoWCA lab reports (R-04)"],
+          ["Unprocessed, Sep 2025", "1,204 (92.3%)", "NFDPL (R-04)"],
+          ["Processed", "100", "Derived: 1,304 − 1,204"],
+          ["Trials stalled awaiting profiles", "789", "Dataset row 15, gap GA-007 context"],
+          ["National DNA machines", "2", "R-03 (Confirmed)"]
+        ]
+      },
+      "sources": [
+        {"label": "R-04 / R-03 · claim register", "url": "/claims/BD-INV-002.json"},
+        {"label": "Evidence appendix", "url": "/investigations/the-impunity-machine/evidence/"}
+      ],
+      "source_note": "R-04 (Confirmed) supplies 1,304, 1,204 and the 92 percent backlog with the derived 100; R-03 (Confirmed) supplies the two machines and the 14 centres; CSV row 15 carries 789 stalled cases; the evidence appendix states the 92.33 percent calculation."
+    },
+    {
+      "id": "clock",
+      "title": "2,349 days against a 90-day limit",
+      "kicker": "The clock",
+      "paragraphs": [
+        "The 90-day trial completion limit is cited in the published investigation. The sources differ on its statutory attribution: the claim register cites the 2025 Amendment Ordinance, while the evidence appendix cites section 20 of the WCRPA. The public compliance rate remains unpublished, so this report names the limit without choosing between those citations.",
+        "What no one publishes is how often the 90-day limit is met. The claim register grades the compliance rate a confirmed absence (GA-003), not a measured zero. The absence itself is the finding: after 23 years of the statute, no agency publishes a district-by-district compliance audit."
+      ],
+      "chart": "/assets/img/charts/impunity-90day-vs-wait.svg",
+      "chart_alt": "Two horizontal bars on the same scale: the 90-day statutory limit against the 2,349-day measured average verdict wait, annotated 26.1×.",
+      "caption": "Statutory limit versus measured wait, BRAC 2022 (385 cases, 16 districts). 2,349 ÷ 90 = 26.1×. The 90-day compliance rate is unpublished (GA-003).",
+      "table": {
+        "caption": "Tribunal timeline figures, as published.",
+        "headers": ["Measure", "Value", "Basis"],
+        "rows": [
+          ["Statutory limit", "90 days", "R-05 source line: 2025 Amendment Ordinance"],
+          ["Average verdict wait", "2,349 days", "BRAC 2022, 385 cases, 16 districts"],
+          ["Multiple", "26.1×", "Calculated: 2,349 ÷ 90"],
+          ["Compliance rate", "Unpublished", "Confirmed absence, GA-003"]
+        ]
+      },
+      "sources": [
+        {"label": "R-05 · claim register", "url": "/claims/BD-INV-002.json"},
+        {"label": "Methodology page", "url": "/investigations/the-impunity-machine/methodology/"}
+      ],
+      "source_note": "R-05 (Confirmed) supplies the 2,349-day average, the 90-day limit and the unpublished compliance rate; the 26.1× multiple is recomputed from the same two published figures and matches the published chart."
+    },
+    {
+      "id": "queue",
+      "title": "The queue grew by 11,896 cases in one year",
+      "kicker": "The queue",
+      "paragraphs": [
+        "In 2024, 17,544 new WCRPA cases were filed while 5,648 were disposed of. The net is 11,896 cases added to the backlog in a single year — an inflow-to-disposal ratio of about 3.1 to 1. Both figures come from the live report's system failure audit and are graded Confirmed as R-08.",
+        "Disposal is not conviction here either: the 5,648 disposals include acquittals, withdrawals and dismissals alongside convictions. The standing queue behind the annual growth is roughly 150,000 pending cases as of March 2025 — the tracker reports two published estimates, SHARE-Net's 148,314 and the Daily Star's 151,317, and states the total as approximate because the two cutoffs differ."
+      ],
+      "chart": "/assets/img/charts/impunity-backlog.svg",
+      "chart_alt": "Two-column comparison of 2024 WCRPA filings (17,544) against disposals (5,648) with a highlighted net backlog of plus 11,896 cases.",
+      "caption": "2024 tribunal flow, per the live report's system failure audit: 17,544 filings versus 5,648 disposals, plus 11,896 net backlog (3.1× inflow). Disposals include all outcomes, not convictions alone.",
+      "table": {
+        "caption": "Queue figures, as published.",
+        "headers": ["Measure", "Value", "Basis"],
+        "rows": [
+          ["New filings, 2024", "17,544", "Live report system failure audit (R-08)"],
+          ["Disposals, 2024", "5,648", "Same audit (R-08)"],
+          ["Net backlog growth", "+11,896", "Calculated: 17,544 − 5,648"],
+          ["Pending cases, Mar 2025", "About 150,000", "SHARE-Net 148,314; Daily Star 151,317"]
+        ]
+      },
+      "sources": [
+        {"label": "R-08 · claim register", "url": "/claims/BD-INV-002.json"},
+        {"label": "Aggregate tracker", "url": "/investigations/the-impunity-machine/tracker/"}
+      ],
+      "source_note": "R-08 (Confirmed) and CSV rows 16–19 carry the filings, disposals, net growth and pending-case estimates; the tracker page carries both pending-case sources and their approximate total."
+    },
+    {
+      "id": "severity",
+      "title": "Maximum penalty, near-zero certainty",
+      "kicker": "Severity",
+      "paragraphs": [
+        "In October 2020 the WCRPA was amended to add the death penalty. The published sequence that followed is documented, not experimental: conviction rates stayed below 3.7 percent across every measurement, and the backlog grew by 11,896 cases in 2024 alone. R-02 grades that sequence Confirmed while noting it is a sequence, not a controlled experiment.",
+        "The bureau's probability model quantifies the certainty side. Model A multiplies reporting (1.46 percent), charge-sheet (59 percent) and trial-conviction (2.5 percent) rates to reach 0.0215 percent — about 1 in 4,650. Model B yields 0.0400 percent and Model C 0.2756 percent; the sensitivity bounds run from 0.00034 percent to 0.2756 percent. The tier is Supported, not Confirmed: the model assumes the stages are statistically independent, and it is a model, not a count.",
+        "Around the calculation sits the infrastructure: 14 One-Stop Crisis Centres, 50 of 64 districts without a full centre, two national DNA machines, and twelve datasets confirmed absent (GA-001 to GA-012) — including the one that would settle the severity debate, a pre- and post-2020 conviction comparison (GA-006)."
+      ],
+      "chart": "/assets/img/charts/new/impunity-v2-severity.svg",
+      "chart_alt": "Penal-policy timeline: October 2020 death-penalty expansion, 2021–2023 published conviction rates remaining below 3.7 percent, and the 2024 backlog surge of plus 11,896 cases.",
+      "caption": "The severity–certainty sequence: October 2020 WCRPA death-penalty amendment, no published conviction-rate improvement, and the 2024 backlog surge (R-02).",
+      "table": {
+        "caption": "Probability model variants and sensitivity bounds, as published.",
+        "headers": ["Variant", "Calculation", "Probability", "1 in"],
+        "rows": [
+          ["Model A (mid-reference)", "0.0146 × 0.59 × 0.025", "0.0215%", "About 4,650"],
+          ["Model B (disclosure pathway)", "0.38 × 0.27 × 0.0039", "0.0400%", "2,500"],
+          ["Model C (trial-centric)", "0.38 × 0.27 × 0.59 × 0.487 × 0.0935", "0.2756%", "About 360"],
+          ["Sensitivity floor", "—", "0.00034%", "About 294,000"],
+          ["Sensitivity ceiling", "—", "0.2756%", "About 360"]
+        ]
+      },
+      "sources": [
+        {"label": "R-02 / R-06 · claim register", "url": "/claims/BD-INV-002.json"},
+        {"label": "Methodology page", "url": "/investigations/the-impunity-machine/methodology/"}
+      ],
+      "source_note": "R-02 (Confirmed) carries the amendment sequence; R-06 (Supported) carries the model variants, sensitivity bounds and the independence limitation; R-03 (Confirmed) carries the infrastructure figures; the methodology page states the model inputs and formulas."
+    }
+  ],
+  "limitations": [
+    "The 0.46 percent rate divides 310 convictions by 66,711 OCC arrivals; it is not a rate among prosecuted trials and is not comparable to trial-based comparator rates (C-003). Comparator values were not found in the published register or dataset and are omitted.",
+    "The DNA processed count of 100 is derived (1,304 − 1,204) and the 22 percent within-window share is derived (100 − 78); neither is separately published.",
+    "Pending cases are stated as about 150,000 because the two published estimates (148,314 and 151,317) use different administrative cutoffs.",
+    "The probability model (R-06, Supported) assumes statistically independent stages and is a model, not a direct count; its survey inputs carry self-report bias and confidence intervals.",
+    "The 90-day compliance rate is a confirmed absence (GA-003), not a measured zero; twelve datasets (GA-001 to GA-012) remain unpublished.",
+    "All figures are aggregates; no case-level record is published or reproduced. The data dictionary file referenced by the legacy methodology and tracker pages is not present in this checkout; the CSV carries its own source notes.",
+    "The claim register's note of twelve independent measurements conflicts with the methodology page's seven documented measurements; both are preserved rather than silently reconciled (see editorial_review)."
+  ],
+  "methodology": [
+    "This rebuild draws only on existing published material: the claim register claims/BD-INV-002.json (R-01 to R-08), the aggregate dataset data/BD-INV-002.csv, the corrections log, and the live methodology, evidence and tracker pages.",
+    "Evidence tiers are mapped as published: CONFIRMED to Confirmed, PROBABLE to Supported, and CONFIRMED ABSENT to a documented gap. No claim is introduced without a named published source.",
+    "All arithmetic was recomputed with tool checks: 310 ÷ 66,711 = 0.4647 percent (published as 0.46); 1,204 ÷ 1,304 = 92.33 percent; 17,544 − 5,648 = 11,896; 2,349 ÷ 90 = 26.1; model products 0.0215, 0.0400 and 0.2756 percent. Published figures are used as published.",
+    "The source registry holds 65 named sources (54 Confirmed, 11 Supported) per correction C-004; the earlier count of 91 is not used anywhere in this object."
+  ],
+  "corrections": [
+    {"date": "2026-09-03", "text": "C-003: Clarified that the CEDAW figure of 53.52 percent is a case disposal rate (including acquittals, compromises, withdrawals and dismissals), never a conviction rate; noted that the Bangladesh 0.46 percent rate and the UK, India and South Africa comparators use different denominators and must not be read as like-for-like."},
+    {"date": "2026-09-03", "text": "C-004: Corrected the active source registry count from 91 to 65 named sources (54 Confirmed, 11 Supported); S-26 re-mapped to registry entry S-37 (UNFPA/BBS VAW Survey 2024 Highlights)."}
+  ],
+  "resources": [
+    {"label": "Evidence appendix", "url": "/investigations/the-impunity-machine/evidence/", "note": "Denominator inventory, official-record table, correction record and the twelve gap entries."},
+    {"label": "Methodology", "url": "/investigations/the-impunity-machine/methodology/", "note": "Evidence tiers, conviction-rate table, probability model derivation and limitations."},
+    {"label": "Aggregate tracker", "url": "/investigations/the-impunity-machine/tracker/", "note": "Frozen published totals; no live case feed is republished."},
+    {"label": "Claim register (JSON)", "url": "/claims/BD-INV-002.json", "note": "All eight claims R-01 to R-08 with grades and source notes."},
+    {"label": "Dataset (CSV)", "url": "/data/BD-INV-002.csv", "note": "Aggregate measures, values and source notes."},
+    {"label": "Corrections log", "url": "/corrections/", "note": "C-003 and C-004, dated and permanent."}
+  ],
+  "related": ["blood-routes", "the-lead-belt"],
+  "provenance": [
+    "claims/BD-INV-002.json",
+    "data/BD-INV-002.csv",
+    "corrections/index.html",
+    "investigations/the-impunity-machine/index.html",
+    "investigations/the-impunity-machine/evidence/index.html",
+    "investigations/the-impunity-machine/methodology/index.html"
+  ],
+  "open_questions": [
+    "The public claim register's note says twelve independent conviction-rate measurements; the methodology and evidence appendix show seven documented rates. This report reproduces the seven listed figures and leaves that count discrepancy unresolved.",
+    "Published materials differ on whether the 90-day limit is attributed to the 2025 Amendment Ordinance or WCRPA section 20; the public compliance rate is unpublished.",
+    "Pending-case estimates differ (SHARE-Net 148,314 versus Daily Star 151,317) and are therefore reported as approximate."
+  ],
+  "editorial_review": [
+    "Measurement count conflict: the claim register note for R-01 says twelve independent measurements while the methodology and evidence pages publish seven documented measurements. Both are preserved; reconciliation is an owner decision (the legacy v2 page records the same open question).",
+    "Legacy scene figures excluded: the main page's SVG funnel shows 11,043 FIR cases (16.6 percent) and 8,767 charge sheets (13.1 percent), a '66,401 cases lost' label, and scene text citing an 81-day DNA wait and 61/73-day urinalysis/semen delays. None of these appear in the claim register, CSV or methodology, so this rebuild omits them.",
+    "Chart wording overshoots the register: impunity-90day-vs-wait.svg states the 90-day compliance rate is 'zero in published sample', while R-05 grades compliance as a confirmed absence (GA-003), not a measured zero.",
+    "Backlog scale conflict: impunity-backlog.svg states cumulative unresolved tribunal caseload 'beyond 178,000 cases', while the tracker and CSV state about 150,000 pending as of March 2025. The measures may differ; left unresolved here.",
+    "Statutory attribution conflict: the timeline chart attributes the 90-day limit to WCRPA section 20, while the register's R-05 source line cites the 2025 Amendment Ordinance. This object names the limit without statutory attribution beyond the register.",
+    "Dates: the legacy page carries dateModified 2026-11-10 with no corresponding logged correction; revised in this object is kept at the last logged correction date, 2026-09-03.",
+    "Referenced but absent file: the legacy methodology and tracker pages cite data/BD-INV-002-dictionary.md, which is not present in this checkout.",
+    "The legacy main page frames the investigation with a 'Fictional prediction' motif (The Missing Variable). This rebuild drops that framing and presents the data only."
+  ]
+}

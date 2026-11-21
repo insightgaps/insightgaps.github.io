@@ -1,100 +1,83 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Search — Insight Gaps Bureau</title>
-<meta name="description" content="Search published investigations, evidence, and methodology.">
-<meta name="theme-color" content="#16130f">
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Search | Insight Gaps Bureau</title>
+<meta name="description" content="Search published investigations, evidence and methodology from Insight Gaps Bureau, Dhaka.">
+<meta name="theme-color" content="#fafcfb">
 <link rel="canonical" href="https://www.insightgaps.com/search/">
 <link rel="alternate" type="application/atom+xml" title="Insight Gaps Bureau" href="/feed.xml">
-<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%2316130f'/%3E%3Ctext x='32' y='42' font-family='Georgia,serif' font-size='32' fill='%23fdfcf8' text-anchor='middle'%3EIG%3C/text%3E%3C/svg%3E">
-
-<meta property="og:type" content="website">
-<meta property="og:site_name" content="Insight Gaps Bureau">
-<meta property="og:title" content="Search">
-<meta property="og:description" content="Search published investigations, evidence, and methodology.">
-<meta property="og:url" content="https://www.insightgaps.com/search/">
-<meta property="og:image" content="https://www.insightgaps.com/assets/img/og-image.png">
-<meta property="og:image:width" content="1200">
-<meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="Insight Gaps Bureau wordmark: Evidence before narrative. Independent forensic data journalism from Dhaka. Wordmark only, not a photograph and not chart data.">
-<meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:image" content="https://www.insightgaps.com/assets/img/og-image.png">
-<meta name="twitter:image:alt" content="Insight Gaps Bureau wordmark: Evidence before narrative. Wordmark only, not a photograph.">
-<meta name="twitter:title" content="Search">
-<meta name="twitter:description" content="Search published investigations, evidence, and methodology.">
 <link rel="stylesheet" href="/assets/css/style.css">
-
-
+<link rel="stylesheet" href="/assets/css/editorial.css">
+<link rel="stylesheet" href="/assets/css/editorial-extra.css">
+<meta property="og:type" content="website"><meta property="og:site_name" content="Insight Gaps Bureau"><meta property="og:title" content="Search | Insight Gaps Bureau"><meta property="og:description" content="Search published investigations, evidence and methodology."><meta property="og:url" content="https://www.insightgaps.com/search/">
+<style>
+.search-main { max-width: 1440px; margin: 0 auto; padding: 0 clamp(20px,5vw,72px) 80px; }
+.search-intro { max-width: 770px; padding: 70px 0 30px; }
+.search-intro .eyebrow { margin: 0 0 10px; }
+.search-intro h1 { margin: 0 0 14px; font: 400 76px/1 Georgia,serif; }
+.search-intro > p:last-child { max-width: 60ch; margin: 0; color: var(--ed-muted); font-size: 20px; line-height: 1.5; }
+.search-form { display: flex; gap: 10px; align-items: stretch; max-width: 720px; margin: 0 0 6px; font: 15px/1.5 Arial,sans-serif; }
+.search-form label { align-self: center; }
+.search-form input { flex: 1 1 auto; min-width: 0; min-height: 44px; padding: 10px 12px; color: var(--ed-ink); background: var(--ed-surface); border: 1px solid var(--ed-line); border-radius: 3px; font: inherit; }
+.search-form button { min-height: 44px; padding: 0 18px; color: #fff; background: var(--ed-ink); border: 1px solid var(--ed-ink); border-radius: 3px; font: inherit; cursor: pointer; }
+.search-form button:hover { background: var(--ed-accent); border-color: var(--ed-accent); }
+.search-status { min-height: 44px; margin: 8px 0 18px; color: var(--ed-muted); font: 14px/1.6 Arial,sans-serif; }
+.search-results { margin: 0; padding: 0; list-style: none; border-top: 1px solid var(--ed-line); }
+.search-results li { padding: 20px 0; border-bottom: 1px solid var(--ed-line); }
+.search-results .result-title { display: inline-block; font: 400 24px/1.3 Georgia,serif; text-decoration: none; }
+.search-results .result-title:hover { color: var(--ed-accent); }
+.search-results .result-url { display: block; margin: 4px 0 0; color: var(--ed-accent); font: 13px/1.5 Arial,sans-serif; }
+.search-results p { margin: 8px 0 0; max-width: 68ch; color: var(--ed-muted); font-size: 15px; line-height: 1.6; }
+.search-browse { margin-top: 34px; padding: 26px 30px; border: 1px solid var(--ed-line); background: var(--ed-soft); }
+.search-browse h2 { margin: 0 0 8px; font-size: 26px; }
+.search-browse > p { margin: 0 0 12px; max-width: 72ch; color: var(--ed-muted); font-size: 15px; }
+.search-browse nav { display: flex; flex-wrap: wrap; gap: 8px 20px; font: 14px/1.5 Arial,sans-serif; }
+.search-browse nav a { min-height: 44px; display: inline-flex; align-items: center; }
+@media (max-width: 600px) {
+  .search-main { padding-inline: 20px; }
+  .search-intro { padding: 52px 0 24px; }
+  .search-intro h1 { font-size: 56px; }
+  .search-form { flex-wrap: wrap; }
+  .search-form label { flex-basis: 100%; }
+  .search-form input { flex-basis: 100%; }
+  .search-form button { min-width: 100%; }
+}
+</style>
 </head>
-<body>
-<a href="#main-content" class="skip-link">Skip to content</a>
-<header class="site-header">
-  <div class="site-header__inner">
-    <a href="/" class="site-header__logo">Insight&nbsp;Gaps<small>Independent data journalism · Dhaka</small></a>
-    <nav class="site-nav" aria-label="Primary navigation">
-      <a href="/investigations/">Investigations</a>
-      <a href="/evidence/">Evidence</a>
-      <a href="/archive/">Archive</a>
-      <a href="/about/">About</a>
-      <a href="/methodology/">Methodology</a>
-      <a href="/corrections/">Corrections</a>
-      <a href="/search/">Search</a>
+<body class="editorial search-page">
+<a class="skip-link" href="#main-content">Skip to content</a>
+<header class="editorial-header">
+  <a class="wordmark" href="/" aria-label="Insight Gaps Bureau home">Insight Gaps <span>Bureau · Dhaka</span></a>
+  <details class="site-menu"><summary aria-label="Open navigation">Menu</summary>
+    <nav aria-label="Primary navigation">
+      <a href="/investigations/">Investigations</a><a href="/evidence/">Evidence</a>
+      <a href="/analysis/">Analysis</a><a href="/archive/">Archive</a>
+      <a href="/about/">About</a><a href="/learn/">Learn</a><a href="/methodology/">Methodology</a>
+      <a href="/corrections/">Corrections</a><a href="/search/">Search</a>
     </nav>
-  </div>
+  </details>
+  <nav class="wide-nav" aria-label="Primary navigation">
+    <a href="/investigations/">Investigations</a><a href="/evidence/">Evidence</a>
+    <a href="/analysis/">Analysis</a><a href="/archive/">Archive</a>
+    <a href="/about/">About</a><a href="/learn/">Learn</a><a href="/methodology/">Methodology</a>
+    <a href="/corrections/">Corrections</a><a href="/search/">Search</a>
+  </nav>
 </header>
-<main id="main-content">
-<div class="page">
-<div class="page--narrow">
-<div class="prose">
-<h1>Search</h1>
-<p>Search is provided by Pagefind, a fully static search library with no server and no tracking. After the site is built, run <code>npm run search:index</code> to generate the search index from the built pages.</p>
-<p>The hidden unlinked folder is excluded from search: its pages carry <code>data-pagefind-ignore</code> and are not in the sitemap. The in-progress page is excluded from the sitemap and is not a published investigation.</p>
-<p>If the search index has not been generated yet, use the <a href="/investigations/">investigations index</a> and the <a href="/archive/">archive</a> to browse published work.</p>
-<div id="search"></div>
-<noscript><p>Search needs JavaScript; browse the <a href="/investigations/">investigations index</a> and the <a href="/archive/">archive</a> instead.</p></noscript>
-<link href="/_pagefind/pagefind-ui.css" rel="stylesheet">
-<script src="/_pagefind/pagefind-ui.js" defer></script>
-<script>
-window.addEventListener('DOMContentLoaded', () => {
-  if (window.PagefindUI) {
-    new PagefindUI({ element: "#search", bundlePath: "/_pagefind/", showSubResults: true });
-  } else {
-    document.getElementById("search").innerHTML = "<p>Search is unavailable right now; browse the <a href=\"/investigations/\">investigations index</a> and the <a href=\"/archive/\">archive</a> instead.</p>";
-  }
-});
-</script>
-
-</div>
-</div>
-
-</div>
+<main id="main-content" class="search-main">
+<header class="search-intro"><p class="eyebrow">Published work only</p><h1>Search</h1><p>Search the published investigations, their evidence pages, methods and the public corrections record. The index is built locally from an approved public route list; drafts, review material and client records are never indexed.</p></header>
+<form class="search-form" id="search-form" action="/search/" method="get" role="search">
+  <label for="q">Search published work</label>
+  <input id="q" name="q" type="search" placeholder="e.g. road deaths or lead" autocomplete="off">
+  <button type="submit" class="search-button">Search</button>
+</form>
+<p class="search-status" id="search-status" role="status">Type a word or phrase to search published investigations, evidence and methodology.</p>
+<ol class="search-results" id="search-results" aria-label="Search results"></ol>
+<noscript>
+<section class="search-browse"><h2>Browse without search</h2><p>Search loads a local index with JavaScript. Browse the complete <a href="/investigations/">investigations index</a> and the <a href="/archive/">archive</a>, or start with the <a href="/evidence/">evidence and datasets</a> and <a href="/methodology/">methodology</a> pages.</p></section>
+</noscript>
+<section class="search-browse"><h2>Other ways in</h2><p>Every searchable page is also reachable through the site's indexes.</p><nav aria-label="Browse published work"><a href="/investigations/">Investigations</a><a href="/evidence/">Evidence</a><a href="/analysis/">Analysis</a><a href="/archive/">Archive</a><a href="/methodology/">Methodology</a><a href="/corrections/">Corrections</a></nav></section>
 </main>
-<footer class="site-footer">
-  <div class="site-footer__inner">
-    <p>Insight Gaps Bureau — Independent forensic data journalism from Dhaka, Bangladesh. Evidence before narrative. Every claim traceable to a source, or marked untraced.</p>
-    <nav aria-label="Footer navigation">
-      <a href="/investigations/">Investigations</a>
-      <a href="/evidence/">Evidence</a>
-      <a href="/archive/">Archive</a>
-      <a href="/about/">About</a>
-      <a href="/about/#funding">Funding</a>
-      <a href="/methodology/">Methodology</a>
-      <a href="/methodology/#ethics">Ethics</a>
-      <a href="/methodology/#verification">Verification</a>
-      <a href="/corrections/">Corrections</a>
-      <a href="/search/">Search</a>
-      <a href="/feed.xml">Feed</a>
-    </nav>
-    <p><small>Content licensed CC BY 4.0 unless a dataset states otherwise. Corrections are shown on the affected story as well as in the permanent corrections log.</small></p>
-  </div>
-</footer>
-<script>
-/* Progressive enhancement only: tables are readable without JavaScript.
-   When JavaScript is available, tables that overflow horizontally become
-   keyboard-focusable regions so keyboard users can scroll them. */
-(function(){try{var tables=document.querySelectorAll('table');tables.forEach(function(tb){if(tb.scrollWidth>tb.clientWidth){tb.setAttribute('tabindex','0');tb.setAttribute('role','region');if(!tb.getAttribute('aria-label')){var cap=tb.querySelector('caption');tb.setAttribute('aria-label',cap?cap.textContent.trim():'Data table, scrollable');}}});}catch(e){}})();
-</script>
+<footer class="editorial-footer"><a href="/">Insight Gaps Bureau</a><p>Independent forensic data journalism from Dhaka, Bangladesh. Evidence before narrative.</p><nav aria-label="Trust and contact"><a href="/methodology/">Methodology</a><a href="/corrections/">Corrections</a><a href="/trust/ai-use/">AI use</a><a href="/contact/">Contact</a><a href="/feed.xml">Feed</a></nav><small>Original reporting licensed CC BY 4.0 unless otherwise stated.</small></footer>
+<script src="/assets/js/search.js" defer></script>
 </body>
 </html>

@@ -1,0 +1,90 @@
+# Learn About Article Schema Markup | Google Search Central  |  Documentation  |  Google for Developers
+URL: https://developers.google.com/search/docs/appearance/structured-data/article
+Author: Author markup best practices
+
+Learn About Article Schema Markup | Google Search Central | Documentation | Google for Developers
+
+Article (`Article`,
+
+) structured data
+
+Adding `Article` structured data to your news, blog, and sports article pages can help Google understand more about the web page and show better title text, images, and date information for the article in search results on Google Search and other properties (for example, Google News and the Google Assistant). While there's no markup requirement to be eligible for Google News features like Top stories, you can add `Article` to more explicitly tell Google what your content is about (for example, that it's a news article, who the author is, or what the title of the article is). 
+
+## Example Copy link to this section: Example
+
+ Here's an example of a page with `Article` structured data. 
+
+```
+<html>
+  <head>
+    <title>Title of a News Article</title>
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "NewsArticle",
+      "headline": "Title of a News Article",
+      "image": [
+        "https://example.com/photos/1x1/photo.jpg",
+        "https://example.com/photos/4x3/photo.jpg",
+        "https://example.com/photos/16x9/photo.jpg"
+       ],
+      "datePublished": "2024-01-05T08:00:00+08:00",
+      "dateModified": "2024-02-05T09:20:00+08:00",
+      "author": [{
+          "@type": "Person",
+          "name": "Jane Doe",
+          "url": "https://example.com/profile/janedoe123"
+        },{
+          "@type": "Person",
+          "name": "John Doe",
+          "url": "https://example.com/profile/johndoe123"
+      }]
+    }
+    </script>
+  </head>
+  <body>
+  </body>
+</html>
+```
+
+```
+<html>
+  <head>
+    <title>Title of a News Article</title>
+  </head>
+  <body>
+    <div itemscope itemtype="https://schema.org/NewsArticle">
+      <div itemprop="headline">Title of News Article</div>
+      <meta itemprop="image" content="https://example.com/photos/1x1/photo.jpg" />
+      <meta itemprop="image" content="https://example.com/photos/4x3/photo.jpg" />
+      <img itemprop="image" src="https://example.com/photos/16x9/photo.jpg" />
+      <div>
+        <span itemprop="datePublished" content="2024-01-05T08:00:00+08:00">
+          January 5, 2024 at 8:00am
+        </span>
+        (last modified
+        <span itemprop="dateModified" content="2024-02-05T09:20:00+08:00">
+          February 5, 2024 at 9:20am
+        </span>
+        )
+      </div>
+      <div>
+        by
+        <span itemprop="author" itemscope itemtype="https://schema.org/Person">
+          <a itemprop="url" href="https://example.com/profile/janedoe123">
+            <span itemprop="name">Jane Doe</span>
+          </a>
+        </span>
+        and
+        <span itemprop="author" itemscope itemtype="https://schema.org/Person">
+          <a itemprop="url" href="https://example.com/profile/johndoe123">
+            <span itemprop="name">John Doe</span>
+          </a>
+        </span>
+      </div>
+    </div>
+  </body>
+</html>
+```
+
+## Ho

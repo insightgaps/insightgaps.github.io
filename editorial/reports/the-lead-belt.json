@@ -1,0 +1,282 @@
+{
+  "slug": "the-lead-belt",
+  "id": "BD-INV-003",
+  "title": "The Lead Belt",
+  "label": "Environmental health",
+  "status": "Published investigation",
+  "published": "2026-05-25",
+  "revised": "2026-09-03",
+  "dek": "Mapped and measured: 294 contaminated sites across 93 upazilas, 121 unique schools inside 500-metre screening buffers, a 1,702-fold soil exceedance at one featured site — and 22 years of official record without a single recorded cleanup.",
+  "intro": [
+    "Across Bangladesh, the end of a used car battery is rarely the end of the story. Most of the country's spent batteries are melted back down in thousands of small workshops, and where that work happens, soil contamination has been measured and mapped. The Lead Belt is the bureau's account of what those measurements show once they are placed next to the addresses of schools.",
+    "This is a spatial and documentary account. It measures proximity, records published soil chemistry, and traces the public record of enforcement and cleanup. It does not test children, and it does not claim that a school's distance from a site caused any individual's illness. What it documents is narrower and, on the record, stark: 294 mapped sites, 44 of them with schools inside a 500-metre screen, and no permanent remediation recorded in 22 years."
+  ],
+  "image": "/assets/img/hero-lead-belt-gemini.jpg",
+  "image_alt": "Illustrated isometric cross-section, clearly an illustration rather than a documentary photograph: an industrial plant with smokestacks and storage tanks on the left, an orange contamination plume spreading through cutaway soil toward a fenced playground and residential building on the right.",
+  "theme": "red",
+  "chapters": [
+    {
+      "id": "counting",
+      "title": "The map and its numbers",
+      "kicker": "Counting",
+      "paragraphs": [
+        "The base layer is a national assessment: 294 contaminated sites mapped across Bangladesh using Pure Earth and University of Dhaka assessment data, spread across 93 upazilas in all eight divisions (R-01). The 93 matters because an earlier headline count of 507 upazila boundaries was wrong; correction C-005 fixed it, and this report carries the corrected number.",
+        "From those 294 sites the screen narrows to a headline sample. Forty-four sites have at least one school within 500 metres; those 44 sites produce 145 school–site intersections; those intersections resolve to 121 unique schools, because 24 schools fall inside more than one site's buffer and were counted once per site. The report keeps the two numbers apart: 145 is a count of intersections, not of schools.",
+        "A later re-run against an archived OpenStreetMap snapshot produced different counts — 51 sites, 166 intersections, 125 unique schools across all 294 sites. That is a documented replication difference, not a silent correction; both rule sets are preserved in the methodology page and the dataset."
+      ],
+      "chart": "/assets/img/charts/lead-counts.svg",
+      "chart_alt": "Flow diagram: 294 mapped sites narrowing to 44 headline assessed sites, then to 145 intersections within 500 metres and 121 unique schools, with the 24-overlap explanation and the archived-snapshot re-run note (51 sites, 166 intersections, 125 unique schools).",
+      "caption": "Published counts, March 2026 analysis: 294 sites mapped, 44 headline sites, 145 school–site intersections, 121 unique schools. Intersections are not schools; the archived-snapshot re-run (51 / 166 / 125) is documented alongside, not merged.",
+      "table": {
+        "caption": "Counts underlying the map, published versus reconstructed",
+        "headers": ["Measure", "Value"],
+        "rows": [
+          ["Contaminated sites mapped", "294"],
+          ["Upazilas with mapped sites", "93"],
+          ["Headline sites with schools within 500 m", "44"],
+          ["School–site intersections within 500 m", "145"],
+          ["Unique schools for the headline sites", "121"],
+          ["Overlap instances (145 − 121)", "24"],
+          ["Reconstructed snapshot: sites / intersections / unique schools", "51 / 166 / 125"]
+        ]
+      },
+      "sources": [
+        {"label": "R-01, R-02 · claim register", "url": "/claims/BD-INV-003.json"},
+        {"label": "Dataset: count rows", "url": "/data/BD-INV-003.csv"},
+        {"label": "Methodology: reconciliation", "url": "/investigations/the-lead-belt/methodology/"}
+      ],
+      "source_note": "R-01 and R-02 in the claim register carry the 294/93 and 145/121 figures; the 51/166/125 re-run rows come from the methodology page and the dataset notes."
+    },
+    {
+      "id": "proximity",
+      "title": "Fifty-nine metres, one featured site",
+      "kicker": "Proximity",
+      "paragraphs": [
+        "The closest measured gap in the report is at Kamrangir Char, Dhaka — site BD-4591 — where 59 metres separate a school gate from an active battery smelting operation. The 59-metre figure is scoped to that one featured site; it is not a network-wide minimum, and correction C-005 fixed earlier wording that implied otherwise.",
+        "The screen that found it is simple and stated: a Haversine great-circle distance from every contaminated site to every school node in an OpenStreetMap snapshot from March 2026, with proximity recorded at 500 metres or less. Inside BD-4591's buffer sit 18 educational institutions. Satellite imagery is used as corroboration — it can show proximity, activity and change, but it cannot measure soil lead or blood lead, and the report never calls it proof."
+      ],
+      "chart": "/assets/img/charts/lead-schematic.svg",
+      "chart_alt": "Schematic, not a map: a furnace and a primary school separated by 59 metres at site BD-4591, inside a 500-metre screening buffer that contains 18 educational institutions.",
+      "caption": "Featured site BD-4591, Kamrangir Char: 59 metres from school gate to furnace; 18 educational institutions inside the 500-metre buffer. Schematic representation, not a geospatial map.",
+      "table": {
+        "caption": "Featured-site proximity facts",
+        "headers": ["Measure", "Value"],
+        "rows": [
+          ["Featured site", "BD-4591 · Kamrangir Char, Dhaka"],
+          ["Closest school gate distance", "59 m"],
+          ["Schools within the 500 m buffer", "18"],
+          ["Screening threshold", "≤ 500 m, Haversine great-circle distance"],
+          ["School source", "OpenStreetMap snapshot, March 2026"]
+        ]
+      },
+      "sources": [
+        {"label": "R-02 · claim register", "url": "/claims/BD-INV-003.json"},
+        {"label": "Evidence appendix: featured site", "url": "/investigations/the-lead-belt/evidence/"},
+        {"label": "Methodology: Haversine screen", "url": "/investigations/the-lead-belt/methodology/"}
+      ],
+      "source_note": "The 59-metre and 18-school figures are scoped to BD-4591 in the claim register and evidence appendix; screening parameters and the satellite-corroboration rule come from the methodology page."
+    },
+    {
+      "id": "projection",
+      "title": "39,875 is a projection, not a diagnosis",
+      "kicker": "The number",
+      "paragraphs": [
+        "One figure from this investigation has travelled further than any other, and it is the one most often misread. About 39,875 exposure instances are projected by multiplying 145 school–site intersections by an average enrolment of 275 students per school, taken from the Directorate of Primary Education's Annual Primary School Census 2024. These are modelled student-buffer instances — a population estimate, not a list of children.",
+        "The unique-school estimate is about 33,275: 121 unique schools times the same 275 average. The audited range around the projection runs from 24,650 to 50,750. The 6,600-instance difference between the two headline numbers corresponds to the 24 overlap instances counted once per site: 24 × 275 = 6,600.",
+        "None of these numbers was produced by testing children. No child was clinically examined for this analysis, and the report must not be read, in any of its versions, as saying that 39,875 children were poisoned. Claim R-05 is graded Supported rather than Confirmed precisely because it is a projection."
+      ],
+      "chart": "/assets/img/charts/lead-exposure-projection.svg",
+      "chart_alt": "Derivation graphic: 145 intersections multiplied by 275 average enrolment equals about 39,875 projected exposure instances, with the unique-school estimate of about 33,275 shown separately and the projection labelled as modelled instances, not tested children.",
+      "caption": "145 × 275 = about 39,875 projected exposure instances; unique-school estimate about 33,275 (121 × 275). A projection from census averages, not a count of tested children (R-05, Supported).",
+      "table": {
+        "caption": "The exposure projection, step by step",
+        "headers": ["Measure", "Value"],
+        "rows": [
+          ["School–site intersections", "145"],
+          ["Average enrolment per school", "275 (DPE Annual Primary School Census 2024)"],
+          ["Projected exposure instances", "39,875 (145 × 275)"],
+          ["Unique schools", "121"],
+          ["Unique-school student estimate", "33,275 (121 × 275)"],
+          ["Audited range", "24,650 – 50,750"],
+          ["Overlap-instance difference", "6,600 (24 × 275)"]
+        ]
+      },
+      "sources": [
+        {"label": "R-05 · claim register", "url": "/claims/BD-INV-003.json"},
+        {"label": "Dataset: projection rows", "url": "/data/BD-INV-003.csv"},
+        {"label": "Correction C-005", "url": "/corrections/"}
+      ],
+      "source_note": "R-05 is graded Supported; the dataset records 39,875, 33,275 and the 24,650–50,750 audited range; C-005 records the reframing away from extreme-risk language."
+    },
+    {
+      "id": "toxicity",
+      "title": "1,702 times a comparator",
+      "kicker": "Soil",
+      "paragraphs": [
+        "The highest soil lead reading in the assessment is 680,872 ppm at Kathgora, Savar — site BD-4921 — about 1,702 times the 400 ppm reference level the report uses as its comparator: 680,872 ÷ 400 rounds to 1,702. At Kamrangir Char, site BD-4591 reads 330,001 ppm, 825 times that level; at Jatrabari, site BD-4802 reads 297,787 ppm, 744 times.",
+        "The highest measured soil lead value is 680,872 ppm at Kathgora, Savar (R-03), reported as about 1,702 times the 400 ppm residential safety reference cited by the source. This retelling repeats the cited comparison and does not make a separate claim about the reference's legal status or risk at lower concentrations.",
+        "An existing chart of these readings rounds the peak values for display and adds an industrial reference line the claim register does not contain, so this chapter presents the exact assay values in a table instead."
+      ],
+      "chart": "",
+      "chart_alt": "",
+      "caption": "",
+      "table": {
+        "caption": "Peak soil lead readings against the 400 ppm comparator",
+        "headers": ["Site", "Reading and multiple"],
+        "rows": [
+          ["Kathgora, Savar (BD-4921)", "680,872 ppm · 1,702× (680,872 ÷ 400 = 1,702.2)"],
+          ["Kamrangir Char (BD-4591)", "330,001 ppm · 825× (330,001 ÷ 400 = 825.0)"],
+          ["Jatrabari (BD-4802)", "297,787 ppm · 744× (297,787 ÷ 400 = 744.5)"],
+          ["Comparator", "400 ppm residential soil guidance value — historical comparator, not a universal safe threshold"]
+        ]
+      },
+      "sources": [
+        {"label": "R-03 · claim register", "url": "/claims/BD-INV-003.json"},
+        {"label": "Dataset: soil rows", "url": "/data/BD-INV-003.csv"},
+        {"label": "Evidence appendix: peak concentrations", "url": "/investigations/the-lead-belt/evidence/"}
+      ],
+      "source_note": "Exact assay values and multiples come from R-03 and the dataset; the evidence appendix lists the three featured-site readings."
+    },
+    {
+      "id": "zones",
+      "title": "Sixty-eight zones, sixty-five exceedances",
+      "kicker": "Severity",
+      "paragraphs": [
+        "The assessment classifies 68 of the mapped sites as designated critical contamination zones. Sixty-five sites exceed 100,000 ppm of soil lead — 250 times the 400 ppm comparator. These are different sets built from different rules: one is a site classification, the other a measured concentration crossing a line.",
+        "Correction C-005 exists largely because the two numbers had been merged in an earlier label. This report keeps them apart, states both, and attaches the arithmetic: 100,000 ÷ 400 = 250. Merging them would understate the classification's scope or overstate the exceedance count."
+      ],
+      "chart": "/assets/img/charts/new/lead-critical-zones.svg",
+      "chart_alt": "Three-tier count graphic: 294 mapped sites, 68 designated critical contamination zones, and 65 sites exceeding 100,000 ppm, presented as distinct audited figures.",
+      "caption": "Among 294 mapped sites: 68 designated critical zones; 65 sites exceed 100,000 ppm (250 × the 400 ppm comparator). The two figures measure different things.",
+      "table": {
+        "caption": "Severity classes among the mapped sites",
+        "headers": ["Measure", "Value"],
+        "rows": [
+          ["Mapped contaminated sites", "294"],
+          ["Designated critical contamination zones", "68"],
+          ["Sites exceeding 100,000 ppm", "65"],
+          ["100,000 ppm as a multiple of 400 ppm", "250×"]
+        ]
+      },
+      "sources": [
+        {"label": "R-08 · claim register", "url": "/claims/BD-INV-003.json"},
+        {"label": "Dataset: critical rows", "url": "/data/BD-INV-003.csv"},
+        {"label": "Correction C-005", "url": "/corrections/"}
+      ],
+      "source_note": "R-08 states the 68/65 distinction; C-005 records why the two figures were separated after publication."
+    },
+    {
+      "id": "blood",
+      "title": "What the blood survey measures",
+      "kicker": "Population",
+      "paragraphs": [
+        "The population evidence comes from the UNICEF and Bangladesh Bureau of Statistics Multiple Indicator Cluster Survey 2025, which measured children against a 3.5 µg/dL blood-lead reference level. Nationally, 38.3 percent of surveyed children exceeded it. Dhaka Division — the region the published report labels the industrial smelting core — recorded 65.2 percent; Rajshahi was lowest at 15.9 percent, with Khulna at 48.0, Sylhet at 46.7 and Chattogram at 42.1.",
+        "These are divisional population survey rates, not clinical cohort measurements, and this report does not claim they were caused by the sites it mapped. The survey establishes how common elevated blood lead is; the spatial analysis establishes where schools sit relative to sites. The two bodies of evidence sit beside each other without being fused into a causal chain the sources do not support."
+      ],
+      "chart": "/assets/img/charts/lead-divisions.svg",
+      "chart_alt": "Bar graphic of MICS 2025 elevated blood-lead shares: Dhaka 65.2%, Khulna 48.0%, Sylhet 46.7%, Chattogram 42.1%, national 38.3%, Rajshahi 15.9%.",
+      "caption": "UNICEF / BBS MICS 2025, share of surveyed children at or above the 3.5 µg/dL reference level, by division. Population survey shares, not clinical cohort rates.",
+      "table": {
+        "caption": "Elevated blood lead (≥3.5 µg/dL), MICS 2025",
+        "headers": ["Division", "Share above reference (%)"],
+        "rows": [
+          ["Dhaka", "65.2"],
+          ["Khulna", "48.0"],
+          ["Sylhet", "46.7"],
+          ["Chattogram", "42.1"],
+          ["National", "38.3"],
+          ["Rajshahi", "15.9"]
+        ]
+      },
+      "sources": [
+        {"label": "R-06 · claim register", "url": "/claims/BD-INV-003.json"},
+        {"label": "Dataset: MICS rows", "url": "/data/BD-INV-003.csv"},
+        {"label": "Evidence appendix: survey record", "url": "/investigations/the-lead-belt/evidence/"}
+      ],
+      "source_note": "Divisional shares from R-06 (MICS 2025, Table TC.S5 p.98); the register notes these are population survey rates, not clinical cohort rates."
+    },
+    {
+      "id": "reckoning",
+      "title": "Twenty-two years, zero cleanups",
+      "kicker": "Reckoning",
+      "paragraphs": [
+        "The battery-waste economy that produced these sites is sharply split. Six formal, licensed recyclers process about 30 percent of battery waste; more than 6,000 informal workshops process about 70 percent. In February 2025 the environment ministry signed a memorandum of understanding with Pure Earth and development partners acknowledging the unmonitored recycling clusters, and in April 2025 Department of Environment mobile courts closed 28 informal smelting workshops in Jatrabari and Savar.",
+        "What the public record does not contain is a completed cleanup. Across 22 years of documentation — from the 2003 statistics bureau survey of 12,207 informal battery reconditioning operations, through the 2019 national assessment, to the enforcement drives of 2025 — zero sites are recorded as permanently remediated at the coordinates analysed. Closures and chimney demolitions are not remediation, and the claim is scoped strictly to the public record.",
+        "The widest numbers in the report come from epidemiological modelling published in The Lancet Planetary Health in 2023, which estimated about 138,054 cardiovascular deaths and a 28.63 billion dollar annual economic loss in Bangladesh attributable to lead exposure. Those are modelled national estimates, not counted deaths, and they are labelled as such wherever they appear."
+      ],
+      "chart": "/assets/img/charts/new/lead-timeline-2003-2026.svg",
+      "chart_alt": "Timeline of selected official-record milestones from 2003 to 2026, ending on zero permanent soil cleanups; closures and demolitions appear on the record, permanent remediation does not.",
+      "caption": "Selected milestones of the official record, 2003–2026. Twenty-two years of documentation; zero permanent soil remediations recorded at the analysed coordinates.",
+      "table": {
+        "caption": "Official-record milestones",
+        "headers": ["Year", "Event"],
+        "rows": [
+          ["2003", "BBS surveys 12,207 informal battery reconditioning operations"],
+          ["2019", "Pure Earth and University of Dhaka complete the 294-site assessment"],
+          ["2021", "icddr,b and Stanford publish the Kathgora pediatric blood-lead study"],
+          ["Feb 2025", "MoEFCC–Pure Earth–DoE memorandum of understanding"],
+          ["Apr 2025", "DoE mobile courts close 28 workshops in Jatrabari and Savar; no soil remediation"],
+          ["Mar 2026", "Bureau audits 44 school-adjacent sites: 145 intersections within 500 m"],
+          ["Public record", "0 sites permanently remediated at the analysed coordinates"]
+        ]
+      },
+      "sources": [
+        {"label": "R-04, R-07 · claim register", "url": "/claims/BD-INV-003.json"},
+        {"label": "Evidence appendix: timeline", "url": "/investigations/the-lead-belt/evidence/"},
+        {"label": "Dataset: market and Lancet rows", "url": "/data/BD-INV-003.csv"}
+      ],
+      "source_note": "R-04 scopes the zero-remediation finding to the public record at the analysed coordinates; R-07 carries the 6/6,000 and 30/70 split; the Lancet model appears in the evidence appendix and dataset as a modelled estimate."
+    }
+  ],
+  "limitations": [
+    "The 39,875 figure is a projection of modelled exposure instances (145 × 275 average enrolment), not a count of tested children; no clinical testing of schoolchildren is part of this investigation.",
+    "Headline proximity counts are locked to the March 2026 analysis; a re-run against the archived OpenStreetMap snapshot across all 294 sites produces 51 sites, 166 intersections and 125 unique schools — a documented replication difference, not a silent correction.",
+    "The 400 ppm residential soil value is used as a historical comparator for reading the measurements, not as a universal threshold below which soil is safe for children.",
+    "MICS 2025 blood-lead shares are divisional population survey rates at the 3.5 µg/dL reference level, not clinical cohort measurements, and are not causally linked to any mapped site in this report.",
+    "Spatial proximity inside a 500-metre screen cannot establish individual exposure, uptake or health outcomes; satellite imagery corroborates proximity and change only.",
+    "The zero-remediation finding is scoped to the public record at the analysed coordinates; enforcement closures and demolitions are not remediation.",
+    "The master dataset v5 referenced by the live investigation is not present in the repository, so a full independent re-run is not currently possible; the gap is stated, not filled with a substitute dataset."
+  ],
+  "methodology": [
+    "Spatial screen: Haversine great-circle distance from each contaminated site to each school node (Earth radius 6,371,000 m); proximity recorded at 500 metres or less.",
+    "School source: OpenStreetMap snapshot of March 2026 (9,846 nodes, ODbL attribution), deduplicated to 5 decimal places (about ±1.1 m) to avoid double-mapping campuses.",
+    "Site source: Pure Earth Contaminated Sites Index (2016–2019) and University of Dhaka assessment data; soil readings from laboratory XRF assays.",
+    "Enrolment model: average 275 students per school from the Directorate of Primary Education Annual Primary School Census 2024.",
+    "Blood-lead context: UNICEF and Bangladesh Bureau of Statistics MICS 2025 divisional shares at the 3.5 µg/dL reference level.",
+    "Corroboration: satellite imagery (zoom 16 and 18 sweeps) used as corroboration, never proof; satellite shows proximity and change only.",
+    "Right of reply: the Department of Environment and the Department of Inspection for Factories and Establishments were approached in March 2026 with a 72-hour window; the report publishes with or without response and invents no reply."
+  ],
+  "corrections": [
+    {
+      "date": "2026-09-03",
+      "text": "Correction C-005 reconciled spatial and count figures across the report and its data payload: the critical-areas label now distinguishes 68 designated critical zones from the 65 sites exceeding 100,000 ppm; the upazila count was corrected to 93 (the earlier headline figure of 507 was wrong); the headline exposure figure was reframed as about 39,875 modelled exposure instances, with a unique-school estimate of about 33,275 and an audited range of 24,650–50,750, rather than children at extreme risk; the 59-metre closest-school finding was scoped to featured site BD-4591; a provenance note documented the snapshot-replication discrepancy (166 / 51 / 125 versus 145 / 44 / 121); and the manifest date was corrected to 2026-05-25."
+    }
+  ],
+  "resources": [
+    {"label": "Evidence appendix", "url": "/investigations/the-lead-belt/evidence/", "note": "Official-record tables, event timeline and the published corrections record."},
+    {"label": "Methodology and reproducibility", "url": "/investigations/the-lead-belt/methodology/", "note": "Haversine logic, OpenStreetMap snapshot details and the count reconciliation."},
+    {"label": "Claim register", "url": "/claims/BD-INV-003.json", "note": "Eight claims R-01 to R-08 with verification grades."},
+    {"label": "Dataset", "url": "/data/BD-INV-003.csv", "note": "Aggregate measures and audited values as CSV."},
+    {"label": "Corrections log", "url": "/corrections/", "note": "Permanent corrections log including C-005."}
+  ],
+  "related": ["blood-routes", "the-impunity-machine", "the-missing-variable"],
+  "provenance": [
+    "claims/BD-INV-003.json",
+    "data/BD-INV-003.csv",
+    "corrections/index.html",
+    "investigations/the-lead-belt/methodology/index.html",
+    "investigations/the-lead-belt/evidence/index.html"
+  ],
+  "open_questions": [
+    "The archived-snapshot rerun differs from the published headline counts (51 sites / 166 intersections / 125 unique schools versus 44 / 145 / 121); the methodology page also states 132 unique schools for 166 intersections, and the derivation for 125 versus 132 is not published.",
+    "The published 744× Jatrabari figure has no ppm value in the cited register; this report uses the published multiple but readers cannot independently reproduce it from a ppm reading.",
+    "The 39,875 estimate is a model of exposure instances, not a tested child count; the master dataset version needed for full site-level replication is not in this repository."
+  ],
+  "editorial_review": [
+    "The live report page's structured data still carries datePublished 2026-07-20 and dateModified 2026-11-10, while correction C-005 and data/investigations.json record the manifest date as 2026-05-25 (revised 2026-09-03); this report uses the corrected dates and the mismatch is left for the page owners to reconcile.",
+    "lead-exceedance.svg rounds the peak soil values (681,000 / 330,000 / 297,600 ppm) and adds a 1,200 ppm industrial reference line not present in the claim register; the toxicity chapter therefore uses a table with the exact register values instead of the chart.",
+    "lead-chain.svg's caption includes a causal attribution line (informal furnace operations beside schools drive the residential soil contamination) that the claim register does not establish; the industry chapter cites the 6/6,000 and 30/70 split without repeating that line.",
+    "The methodology page reports 132 unique schools and 166 intersections when newly mapped schools are included, while the provenance note documents 125 / 166 / 51; both variants are preserved here rather than silently merged.",
+    "The published evidence table labels Dhaka Division Industrial Core / Highest Risk; that is an interpretive label, repeated in this report only as an attributed label, not as an analytical finding."
+  ]
+}
