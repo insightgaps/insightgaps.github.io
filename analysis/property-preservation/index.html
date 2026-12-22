@@ -94,4 +94,78 @@ for(const [o,a,f] of [[byP,P,'Property ID'],[byW,W,'WO Number']])a.forEach(x=>o[
 as=$('#asof').value=iso(Date.now());const miss=Object.keys(sig).filter(k=>!got[k]).map(k=>sig[k]);say(`Loaded your workbook, dated today.${miss.length?' No sheet found with: '+esc(miss.join(', '))+'.':''}`);render()}catch{say('Could not read that file. Use an .xlsx workbook, and stay online so the reader can load.')}e.target.value=''};
 document.addEventListener('keydown',e=>{if(e.key=='Enter'&&e.target.dataset.p)show(e.target.dataset.p)});
 $('#q').oninput=e=>{q=e.target.value.toLowerCase();render()};$('#asof').value=as;$('#asof').onchange=e=>{as=e.target.value||D.asof;render()};render();
-</script></body></html>
+</script>
+<!-- Ask chat: client-side only, answers from embedded demo data -->
+<style>
+#askChatBtn{position:fixed;right:18px;bottom:18px;z-index:9998;background:#0f766e;color:#fff;border:0;border-radius:999px;padding:12px 18px;font-weight:700;box-shadow:0 8px 24px rgba(0,0,0,.25)}
+#askChatBtn:hover{background:#115e59}
+#askChat{position:fixed;right:18px;bottom:74px;z-index:9999;width:min(390px,calc(100vw - 24px));height:min(560px,calc(100vh - 96px));background:var(--card);color:var(--ink);border:1px solid var(--line);border-radius:14px;box-shadow:0 18px 50px rgba(0,0,0,.30);display:none;flex-direction:column;overflow:hidden}
+#askChat.open{display:flex}
+#askChat header{background:#0f766e;color:#fff;padding:12px 14px;display:flex;justify-content:space-between;align-items:center}
+#askChat header b{font-size:16px}#askChat header small{display:block;opacity:.9}
+#askClose{background:transparent;color:#fff;border:0;font-size:20px;line-height:1}
+#askMsgs{flex:1;overflow:auto;padding:12px;display:flex;flex-direction:column;gap:9px;background:var(--bg)}
+.askMsg{max-width:88%;padding:9px 11px;border-radius:12px;white-space:pre-wrap;overflow-wrap:anywhere}
+.askMsg.bot{align-self:flex-start;background:var(--card);border:1px solid var(--line)}
+.askMsg.me{align-self:flex-end;background:#0f766e;color:#fff}
+#askChips{display:flex;gap:6px;flex-wrap:wrap;padding:8px 10px;border-top:1px solid var(--line);background:var(--card)}
+#askChips button{border-radius:999px;padding:5px 9px;font-size:12px}
+#askForm{display:flex;gap:8px;padding:10px;border-top:1px solid var(--line);background:var(--card)}
+#askInput{flex:1;min-width:0}#askSend{background:#0f766e;color:#fff;border-color:#0f766e;font-weight:700}
+@media(max-width:640px){#askChat{right:12px;bottom:70px}#askChatBtn{right:12px;bottom:12px}}
+</style>
+<button id="askChatBtn" type="button" aria-haspopup="dialog" aria-expanded="false">💬 Ask</button>
+<section id="askChat" role="dialog" aria-label="Ask about this demo dashboard" aria-hidden="true">
+<header><div><b>Ask about this demo</b><small>Demo data only · answers in your browser</small></div><button id="askClose" type="button" aria-label="Close chat">×</button></header>
+<div id="askMsgs" aria-live="polite"></div>
+<div id="askChips">
+<button type="button">How many active work orders?</button><button type="button">How much money is still due?</button><button type="button">Which jobs are overdue?</button><button type="button">What can you answer?</button>
+</div>
+<form id="askForm"><input id="askInput" type="text" autocomplete="off" placeholder="Ask about jobs, money, crew…" aria-label="Your question"><button id="askSend" type="submit">Send</button></form>
+</section>
+<script>
+(()=>{const $=id=>document.getElementById(id),btn=$('askChatBtn'),panel=$('askChat'),msgs=$('askMsgs'),input=$('askInput');
+const money=n=>'$'+Math.round(+n||0).toLocaleString('en-US'),sum=(a,f)=>a.reduce((t,x)=>t+(+f(x)||0),0);
+const isOpen=w=>['Assigned','In Progress','Ready for Office'].includes(w.Status);
+const isLate=w=>['Assigned','In Progress'].includes(w.Status)&&w['Due Date']<as;
+const countBy=(a,f)=>{const c={};a.forEach(x=>{const k=f(x)||'Unknown';c[k]=(c[k]||0)+1});return Object.entries(c).sort((a,b)=>b[1]-a[1]).map(([k,v])=>`${k}: ${v}`).join('\n')};
+const woLine=w=>`${w['WO Number']} — ${w['WO Type']} at ${w['Property Address']} · ${w.Status} · crew ${w['Crew Name']||'not assigned'} · due ${w['Due Date']||'—'}`;
+function add(text,me){const d=document.createElement('div');d.className='askMsg '+(me?'me':'bot');d.textContent=text;msgs.appendChild(d);msgs.scrollTop=msgs.scrollHeight}
+function findRecord(q){
+ const id=q.match(/DEMO-(?:WO|P|C)-\d+/i); if(id){const v=id[0].toUpperCase();
+  const w=W.find(x=>x['WO Number'].toUpperCase()===v); if(w)return woLine(w)+`\nClient: ${w['Client Name']}\nScope: ${w['Scope / Description']||'—'}`;
+  const p=P.find(x=>x['Property ID'].toUpperCase()===v); if(p)return `${p['Property ID']} — ${p.Address}, ${p.City}, ${p.State} ${p.ZIP}\n${p['Property Type']} · ${p.Status} · client ${p['Client Name']}\nWork orders here: ${W.filter(w=>w['Property ID']===p['Property ID']).length}`;
+  const c=D.k.find(x=>x['Crew ID'].toUpperCase()===v); if(c)return crewAnswer(c);}
+ const words=q.toLowerCase().replace(/[^a-z0-9 ]/g,' ').split(/\s+/).filter(x=>x.length>2&&!['what','which','where','when','show','tell','about','demo','work','order','orders','property','crew','this','that','with','from'].includes(x));
+ if(words.length){const score=x=>words.filter(w=>JSON.stringify(x).toLowerCase().includes(w)).length;
+  const hits=W.map(w=>[score(w),w]).filter(x=>x[0]>=Math.min(2,words.length)).sort((a,b)=>b[0]-a[0]).slice(0,5);
+  if(hits.length)return 'Matching demo work orders:\n'+hits.map(x=>'• '+woLine(x[1])).join('\n');}
+ return null}
+function crewAnswer(c){const jobs=W.filter(w=>w['Crew ID']===c['Crew ID']);return `${c.Name} (${c['Crew ID']}) — ${c.Role}, based in ${c['Home Base']}, rating ${c.Rating}.\nSkills: ${c.Skills}\nDemo jobs: ${jobs.length} total, ${jobs.filter(isOpen).length} active, ${jobs.filter(isLate).length} overdue.`}
+function answer(raw){const q=raw.toLowerCase().trim();
+ if(/^(hi|hello|hey)\b/.test(q))return 'Hi! Ask me about this demo dashboard — active jobs, overdue work, money due, bids, properties, clients, or crew. All data here is fictional demo data.';
+ if(/what can you|help|how.*use|features/.test(q))return 'You can ask things like:\n• How many active / overdue work orders?\n• How much was billed, received, or is still due?\n• Show overdue jobs\n• Bids by status\n• Who is on the crew?\n• Tell me about DEMO-WO-1001\n• Search an address or crew name\nAnswers come only from the fictional demo data on this page.';
+ if(/demo-(wo|p|c)-\d+/.test(q)){const found=findRecord(raw);if(found)return found}
+ if(/demo|real data|fictional|sample/.test(q))return `Yes — all data is demo only. This snapshot is dated ${as}: ${P.length} fictional properties, ${W.length} work orders, ${D.b.length} bids, ${I.length} invoices, ${D.k.length} crew, and ${D.c.length} clients.`;
+ if(/overdue|late|past due/.test(q)&&!/invoice|money|payment|due amount|balance/.test(q)){const late=W.filter(isLate).sort((a,b)=>a['Due Date'].localeCompare(b['Due Date']));return `${late.length} active demo jobs are past their due date (as of ${as}). Earliest:\n`+late.slice(0,8).map(w=>'• '+woLine(w)).join('\n')}
+ if(/active|open job|open work|in progress|assigned/.test(q)){const open=W.filter(isOpen);return `${open.length} work orders are active in the demo.\n`+countBy(open,w=>w.Status)+`\n${open.filter(isLate).length} of them are overdue.`}
+ if(/money|billed|received|balance|still due|amount due|invoice|payment|paid|receivable/.test(q)){const billed=sum(I,x=>x.Amount),received=sum(I,x=>x['Amount Received']),balance=sum(I,x=>x.Balance);return `Demo money (as of ${as}):\n• Billed: ${money(billed)}\n• Received: ${money(received)}\n• Still due: ${money(balance)}\nInvoices: ${I.length}\n`+countBy(I,x=>x.Status)}
+ if(/bid/.test(q))return `${D.b.length} demo bids:\n`+countBy(D.b,x=>x.Status)+`\nTotal bid amount: ${money(sum(D.b,x=>x['Bid Amount']))}; approved amount: ${money(sum(D.b,x=>x['Approved Amount']))}.`;
+ if(/crew|contractor|worker|who/.test(q)){const named=D.k.find(c=>q.includes(c.Name.toLowerCase())||q.includes(c.Name.split(' ')[0].toLowerCase()));if(named)return crewAnswer(named);return `${D.k.length} fictional crew members:\n`+D.k.map(c=>`• ${c.Name} — ${c.Role}, ${c['Home Base']}, ${W.filter(w=>w['Crew ID']===c['Crew ID']&&isOpen(w)).length} active jobs`).join('\n')}
+ if(/client/.test(q))return `${D.c.length} fictional clients:\n`+D.c.map(c=>`• ${c['Client Name']} — ${P.filter(p=>p['Client ID']===c['Client ID']).length} properties, ${W.filter(w=>w['Client ID']===c['Client ID']&&isOpen(w)).length} active jobs`).join('\n');
+ if(/propert|house|address/.test(q)&&!/demo-/.test(q))return `${P.length} fictional properties:\n`+countBy(P,p=>p.Status)+`\nAsk for a property ID (for example DEMO-P-032) or part of an address to see details.`;
+ if(/type|grass|inspection|secure|winter|debris|eviction/.test(q))return 'Work orders by type:\n'+countBy(W,w=>w['WO Type']);
+ if(/status|closed|cancelled|canceled/.test(q))return 'Work orders by status:\n'+countBy(W,w=>w.Status);
+ if(/how many|total|count|summary|overview/.test(q))return `Demo snapshot ${as}:\n• ${P.length} properties\n• ${W.length} work orders (${W.filter(isOpen).length} active, ${W.filter(isLate).length} overdue)\n• ${D.b.length} bids\n• ${I.length} invoices\n• ${money(sum(I,x=>x.Balance))} still due\n• ${D.k.length} crew · ${D.c.length} clients`;
+ const found=findRecord(raw); if(found)return found;
+ return 'I can answer from the demo data on this page. Try: “How many active work orders?”, “How much is still due?”, “Which jobs are overdue?”, a crew name, an address, or an ID like DEMO-WO-1001.'}
+let greeted=false;
+function toggle(open){panel.classList.toggle('open',open);panel.setAttribute('aria-hidden',String(!open));btn.setAttribute('aria-expanded',String(open));if(open){if(!greeted){add('Hi! Ask me anything about this demo dashboard. All data is fictional demo data.');greeted=true}setTimeout(()=>input.focus(),30)}}
+btn.onclick=()=>toggle(!panel.classList.contains('open'));$('askClose').onclick=()=>toggle(false);
+document.addEventListener('keydown',e=>{if(e.key==='Escape'&&panel.classList.contains('open'))toggle(false)});
+function ask(text){const t=text.trim();if(!t)return;add(t,true);input.value='';setTimeout(()=>add(answer(t)),120)}
+$('askForm').onsubmit=e=>{e.preventDefault();ask(input.value)};
+document.querySelectorAll('#askChips button').forEach(b=>b.onclick=()=>ask(b.textContent));
+})();
+</script>
+</body></html>
