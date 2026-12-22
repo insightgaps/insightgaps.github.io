@@ -19,6 +19,7 @@ table{width:100%;border-collapse:collapse;white-space:nowrap}th,td{padding:7px 9
 dialog{color:var(--ink);background:var(--card);border:1px solid var(--line);border-radius:8px;width:min(900px,94vw);max-height:88vh}
 @media(max-width:760px){body{display:block}aside{position:static;height:auto}nav{display:flex;overflow-x:auto}nav button{white-space:nowrap}}
 </style></head><body>
+<div role="note" style="grid-column:1/-1;background:#fff4d6;color:#5c4300;border-bottom:2px solid #e5b83b;padding:10px 16px;text-align:center;font-weight:600">All data on this page is for demo only — fictional sample data, not real properties, clients, crew, or money.</div>
 <aside><h1>Preservation Operations</h1><nav id="nav"></nav></aside>
 <main><header><input id="q" type="search" placeholder="Search address, WO, crew, client" aria-label="Search"><label>As of <input type="date" id="asof"></label><button data-imp>Import workbook</button><button data-brief>Copy daily brief</button><input type="file" id="file" accept=".xlsx,.xls" hidden></header>
 <div id="msg" class="mut" role="status">Showing fictional demo data.</div><div class="kpi" id="kpi"></div><section id="view"></section></main><dialog id="dlg"></dialog>
