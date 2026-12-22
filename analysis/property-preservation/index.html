@@ -112,7 +112,7 @@ $('#q').oninput=e=>{q=e.target.value.toLowerCase();render()};$('#asof').value=as
 #askChips button{border-radius:999px;padding:5px 9px;font-size:12px}
 #askForm{display:flex;gap:8px;padding:10px;border-top:1px solid var(--line);background:var(--card)}
 #askInput{flex:1;min-width:0}#askSend{background:#0f766e;color:#fff;border-color:#0f766e;font-weight:700}
-@media(max-width:640px){#askChat{right:12px;bottom:70px}#askChatBtn{right:12px;bottom:12px}}
+@media(max-width:640px){#askChat{right:12px;left:12px;bottom:70px;width:calc(100vw - 24px);height:auto;max-height:55vh}#askChatBtn{right:12px;bottom:12px;padding:10px 16px}#askChat header{padding:9px 12px}#askMsgs{padding:9px;gap:7px}.askMsg{padding:7px 9px;font-size:14px}#askChips{gap:5px;padding:6px 8px}#askChips button{padding:4px 8px;font-size:11px}#askForm{padding:8px}}
 </style>
 <button id="askChatBtn" type="button" aria-haspopup="dialog" aria-expanded="true">💬 Ask</button>
 <section id="askChat" class="open" role="dialog" aria-label="Ask about this demo dashboard" aria-hidden="false">
@@ -161,7 +161,7 @@ function answer(raw){const q=raw.toLowerCase().trim();
  return 'I can answer from the demo data on this page. Try: “How many active work orders?”, “How much is still due?”, “Which jobs are overdue?”, a crew name, an address, or an ID like DEMO-WO-1001.'}
 let greeted=false;
 function toggle(open){panel.classList.toggle('open',open);panel.setAttribute('aria-hidden',String(!open));btn.setAttribute('aria-expanded',String(open));if(open){if(!greeted){add('Hi! Ask me anything about this demo dashboard. All data is fictional demo data.');greeted=true}setTimeout(()=>input.focus(),30)}}
-btn.onclick=()=>toggle(!panel.classList.contains('open'));$('askClose').onclick=()=>toggle(false);if(!greeted){add('Hi! Ask me anything about this demo dashboard. All data is fictional demo data.');greeted=true}
+btn.onclick=()=>toggle(!panel.classList.contains('open'));$('askClose').onclick=()=>toggle(false);toggle(window.innerWidth>640)
 document.addEventListener('keydown',e=>{if(e.key==='Escape'&&panel.classList.contains('open'))toggle(false)});
 function ask(text){const t=text.trim();if(!t)return;add(t,true);input.value='';setTimeout(()=>add(answer(t)),120)}
 $('askForm').onsubmit=e=>{e.preventDefault();ask(input.value)};
