@@ -45762,13 +45762,28 @@ function clientFlow(){let names=Object.fromEntries(D.c.map(c=>[c["Client ID"],c[
 function overTimeChart(){let m={};let ensure=k=>m[k]=m[k]||{inv:0,recv:0,paid:0};
  D.i.forEach(x=>{let k=String(x["Invoice Date"]).slice(0,7);if(k){ensure(k).inv+=Number(x.Amount||0);ensure(k).paid+=Number(x.Amount||0)*PAID_RATIO}});
  D.y.forEach(x=>{let k=String(x["Payment Date"]).slice(0,7);if(k)ensure(k).recv+=Number(x.Amount||0)});
- let ks=Object.keys(m).sort().slice(-12),W=760,H=280,L=58,R=16,T=18,B=42,max=Math.max(...ks.flatMap(k=>[m[k].inv,m[k].recv,m[k].paid]),1);
- let X=i=>L+i*(W-L-R)/Math.max(ks.length-1,1),Y=v=>T+(1-v/max)*(H-T-B);
- let series=[["Receivable (invoiced)","inv","#2dd4bf"],["Received","recv","#38bdf8"],["Paid (modelled)","paid","#fbbf24"]];
- let grid=[0,.25,.5,.75,1].map(f=>{let y=Y(max*f);return `<line x1="${L}" y1="${y}" x2="${W-R}" y2="${y}" stroke="#1e293b"/><text x="${L-8}" y="${y+4}" fill="#94a3b8" font-size="11" text-anchor="end">$${Math.round(max*f/1000)}k</text>`}).join("");
- let lines=series.map(([label,key,color])=>`<polyline fill="none" stroke="${color}" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" points="${ks.map((k,i)=>X(i)+","+Y(m[k][key])).join(" ")}"/>`+ks.map((k,i)=>`<circle cx="${X(i)}" cy="${Y(m[k][key])}" r="4" fill="${color}"><title>${k} ${label}: ${money(m[k][key])}</title></circle>`).join("")).join("");
- let labels=ks.map((k,i)=>`<text x="${X(i)}" y="${H-14}" fill="#94a3b8" font-size="11" text-anchor="middle">${k.slice(2)}</text>`).join("");
- return `<div class="legend">${series.map(x=>`<span><i style="background:${x[2]}"></i>${x[0]}</span>`).join("")}</div><div style="overflow:auto"><svg viewBox="0 0 ${W} ${H}" width="100%" height="280" role="img" aria-label="Receivable received paid over time fictional chart">${grid}${lines}${labels}</svg></div><p class="muted">Monthly fictional totals. Receivable = invoiced that month; Received = payments that month; Paid = fictional modelled contractor-paid share of invoiced. Hover points for values.</p>`}
+ let ks=Object.keys(m).sort().slice(-12);
+ // cumulative over time, like a cash-flow trend
+ let cum={inv:0,recv:0,paid:0},rows=ks.map(k=>{cum.inv+=m[k].inv;cum.recv+=m[k].recv;cum.paid+=m[k].paid;return{k,inv:cum.inv,recv:cum.recv,paid:cum.paid,mi:m[k].inv,mr:m[k].recv,mp:m[k].paid}});
+ let W=860,H=340,L=64,R=118,T=24,B=46,max=Math.max(...rows.map(r=>r.inv),1)*1.08;
+ let X=i=>L+i*(W-L-R)/Math.max(rows.length-1,1),Y=v=>T+(1-v/max)*(H-T-B);
+ let smooth=pts=>{if(pts.length<3)return "M"+pts.map(p=>p.join(",")).join(" L");let d=`M${pts[0][0]},${pts[0][1]}`;
+  for(let i=0;i<pts.length-1;i++){let p0=pts[Math.max(i-1,0)],p1=pts[i],p2=pts[i+1],p3=pts[Math.min(i+2,pts.length-1)];
+   let c1=[p1[0]+(p2[0]-p0[0])/6,p1[1]+(p2[1]-p0[1])/6],c2=[p2[0]-(p3[0]-p1[0])/6,p2[1]-(p3[1]-p1[1])/6];
+   d+=` C${c1[0].toFixed(1)},${c1[1].toFixed(1)} ${c2[0].toFixed(1)},${c2[1].toFixed(1)} ${p2[0]},${p2[1]}`}return d};
+ let series=[["Receivable","inv","mi","#2dd4bf"],["Received","recv","mr","#38bdf8"],["Paid","paid","mp","#fbbf24"]];
+ let grid=[0,.25,.5,.75,1].map(f=>{let y=Y(max*f/1.08);return `<line x1="${L}" y1="${y}" x2="${W-R}" y2="${y}" stroke="#1e293b" stroke-dasharray="3 5"/><text x="${L-9}" y="${y+4}" fill="#94a3b8" font-size="11" text-anchor="end">$${Math.round(max*f/1.08/1000)}k</text>`}).join("");
+ let defs=`<defs>${series.map((x,i)=>`<linearGradient id="g${i}" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="${x[3]}" stop-opacity=".28"/><stop offset="1" stop-color="${x[3]}" stop-opacity="0"/></linearGradient>`).join("")}</defs>`;
+ let areas=series.map(([label,key,mk,color],si)=>{let pts=rows.map((r,i)=>[+X(i).toFixed(1),+Y(r[key]).toFixed(1)]);let line=smooth(pts);
+  let area=line+` L${X(rows.length-1)},${Y(0)} L${X(0)},${Y(0)} Z`;
+  let dots=rows.map((r,i)=>`<circle cx="${X(i)}" cy="${Y(r[key])}" r="3.5" fill="#020617" stroke="${color}" stroke-width="2"><title>${r.k} ${label} cumulative ${money(r[key])} · month ${money(r[mk])}</title></circle>`).join("");
+  let last=rows[rows.length-1];
+  return `<path d="${area}" fill="url(#g${si})"/><path d="${line}" fill="none" stroke="${color}" stroke-width="3.5" stroke-linecap="round"/>${dots}<text x="${W-R+10}" y="${Y(last[key])+4}" fill="${color}" font-size="13" font-weight="700">${label}</text><text x="${W-R+10}" y="${Y(last[key])+20}" fill="#e2e8f0" font-size="12">${money(last[key])}</text>`}).join("");
+ let labels=rows.map((r,i)=>i%2||rows.length<8?`<text x="${X(i)}" y="${H-16}" fill="#94a3b8" font-size="11" text-anchor="middle">${r.k.slice(2)}</text>`:"").join("");
+ let last=rows[rows.length-1],due=last.inv-last.recv;
+ return `<div class="legend">${series.map(x=>`<span><i style="background:${x[3]}"></i>${x[0]} (cumulative)</span>`).join("")}<span>Due gap: <b style="color:#fb7185">${money(due)}</b></span></div>
+ <div style="overflow:auto"><svg viewBox="0 0 ${W} ${H}" width="100%" height="340" role="img" aria-label="Cumulative receivable received paid over time fictional chart">${defs}${grid}${areas}${labels}</svg></div>
+ <p class="muted">Cumulative fictional cash flow, last ${rows.length} months. Receivable = invoiced; Received = payments received; Paid = fictional modelled contractor-paid share. Gap between Receivable and Received = due. Hover points for monthly + cumulative values.</p>`}
 function clientEfficiency(){let names=Object.fromEntries(D.c.map(c=>[c["Client ID"],c["Client Name"]]));let m={};D.i.forEach(x=>{let k=names[x["Client ID"]]||x["Client ID"];m[k]=m[k]||{b:0,r:0};m[k].b+=Number(x.Amount||0);m[k].r+=Number(x["Amount Received"]||0)});let o={};Object.entries(m).forEach(([k,v])=>o[k]=v.b?+(v.r/v.b*100).toFixed(1):0);return bars(o,v=>v+"% received")}
 function agingBuckets(open){let asof=new Date(D.asof),o={"Not due yet":0,"1–30 days overdue":0,"31–60 days overdue":0,"61–90 days overdue":0,"90+ days overdue":0};
  open.forEach(x=>{let d=Math.floor((asof-new Date(x["Due Date"]))/864e5),k=d<=0?"Not due yet":d<=30?"1–30 days overdue":d<=60?"31–60 days overdue":d<=90?"61–90 days overdue":"90+ days overdue";o[k]+=Number(x.Balance||0)});return bars(o,v=>money(v))}
