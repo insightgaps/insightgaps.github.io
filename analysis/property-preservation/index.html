@@ -23,7 +23,51 @@ h2{font-size:16px;margin:0 0 12px} table{width:100%;border-collapse:collapse;fon
 .row{display:flex;justify-content:space-between;gap:10px;padding:7px 0;border-bottom:1px solid #1f2937;font-size:13px}
 .hidden{display:none}.muted{color:#94a3b8}.money{font-variant-numeric:tabular-nums}
 @media(max-width:900px){aside{width:76px}.logo,.banner,.sidefoot{display:none}nav button{font-size:0}nav button:first-letter{font-size:16px}main{margin-left:76px;padding:14px}.kpis,.grid,.grid3{grid-template-columns:1fr}}
-.bar.alt i{background:#38bdf8}.legend{display:flex;gap:14px;font-size:12px;color:#94a3b8;margin:6px 0}.legend i{display:inline-block;width:10px;height:10px;border-radius:2px;margin-right:5px}.month{margin:8px 0}.month b{font-size:12px;color:#cbd5e1}.bar.paid i{background:#fbbf24}.bar.due i{background:#fb7185}</style></head><body><div class="layout">
+.bar.alt i{background:#38bdf8}.legend{display:flex;gap:14px;font-size:12px;color:#94a3b8;margin:6px 0}.legend i{display:inline-block;width:10px;height:10px;border-radius:2px;margin-right:5px}.month{margin:8px 0}.month b{font-size:12px;color:#cbd5e1}.bar.paid i{background:#fbbf24}.bar.due i{background:#fb7185}
+/* phone layout */
+.chart-hint{display:none}
+@media(max-width:640px){
+ html,body{overflow-x:hidden}
+ .layout{flex-direction:column}
+ aside{position:sticky;top:0;z-index:20;width:auto;inset:auto;padding:12px 12px 10px;gap:8px;border-right:0;border-bottom:1px solid #1e293b}
+ .logo{display:block;font-size:16px;padding:0 2px}
+ .logo br{display:none}
+ .logo span{margin-left:.28em}
+ .banner{display:block;margin:0;font-size:11px;padding:7px 9px}
+ .sidefoot{display:none}
+ nav{display:flex;gap:6px;overflow-x:auto;padding-bottom:4px;-webkit-overflow-scrolling:touch;scrollbar-width:none}
+ nav::-webkit-scrollbar{display:none}
+ nav button{width:auto;flex:0 0 auto;white-space:nowrap;font-size:13px;padding:10px 14px;min-height:44px;background:#1e293b}
+ nav button:first-letter{font-size:13px}
+ main{margin-left:0;padding:14px 12px 28px;max-width:100%;min-width:0}
+ header{flex-direction:column;align-items:stretch;gap:10px}
+ h1{font-size:22px}
+ #search{width:100%;font-size:16px;min-height:46px}
+ .kpis{grid-template-columns:1fr 1fr;gap:10px}
+ .kpi b{font-size:19px;overflow-wrap:anywhere}
+ .grid,.grid3{grid-template-columns:minmax(0,1fr);gap:12px}
+ .panel{padding:13px;min-width:0;overflow:hidden}
+ .grid>*,.grid3>*,.kpis>*{min-width:0}
+ table{min-width:540px}
+ th,td{padding:8px 7px}
+ td{max-width:230px;overflow-wrap:break-word}
+ .pill{white-space:nowrap}
+ .row{flex-wrap:wrap}
+ .row span{min-width:0;overflow-wrap:break-word}
+ .legend{flex-wrap:wrap;gap:8px 12px}
+ .chart-scroll,.tbl-scroll{overflow-x:auto;-webkit-overflow-scrolling:touch;scrollbar-width:none}
+ .chart-scroll::-webkit-scrollbar,.tbl-scroll::-webkit-scrollbar{display:none}
+ .chart-scroll svg{min-width:620px}
+ .chart-hint{display:block;color:#94a3b8;font-size:11px;margin:4px 0 0}
+}
+@media(max-width:900px) and (min-width:641px){
+ .grid,.grid3{grid-template-columns:minmax(0,1fr)}
+ .panel{min-width:0;overflow:hidden}
+ main{min-width:0}
+ header{flex-wrap:wrap}
+ #search{flex:1;min-width:180px}
+}
+</style></head><body><div class="layout">
 <aside><div class="logo">Property Preservation<br><span>Dashboard OS</span></div>
 <div class="banner">DEMO ONLY — fictional/sample data. No real client, property, crew or money data.</div>
 <nav id="nav"></nav><div class="sidefoot">Trial3-close layout<br>8 tabs · dark sidebar · panels<br>As of <span id="asof"></span></div></aside>
@@ -45742,7 +45786,7 @@ const counts=(a,k)=>a.reduce((m,x)=>(m[x[k]]=(m[x[k]]||0)+1,m),{});
 function pill(s){let c=/Ready|Paid|Approved|Closed|Pass/.test(s)?"ok":/QC Hold|Overdue|Rejected|Cancelled/.test(s)?"bad":/Pending|Assigned|Progress|Partial/.test(s)?"warn":"";return `<span class="pill ${c}">${esc(s)}</span>`}
 function table(rows,cols,limit=60){rows=rows.filter(r=>!q||JSON.stringify(r).toLowerCase().includes(q)).slice(0,limit);
  if(!rows.length)return '<p class="muted">No matching fictional records.</p>';
- return `<div style="overflow:auto"><table><thead><tr>${cols.map(c=>`<th>${esc(c[0])}</th>`).join("")}</tr></thead><tbody>${rows.map(r=>`<tr>${cols.map(c=>`<td>${c[2]?c[2](r):esc(r[c[1]])}</td>`).join("")}</tr>`).join("")}</tbody></table></div><p class="muted">Showing ${rows.length} rows</p>`}
+ return `<div class="tbl-scroll" style="overflow:auto"><table><thead><tr>${cols.map(c=>`<th>${esc(c[0])}</th>`).join("")}</tr></thead><tbody>${rows.map(r=>`<tr>${cols.map(c=>`<td>${c[2]?c[2](r):esc(r[c[1]])}</td>`).join("")}</tr>`).join("")}</tbody></table></div><p class="muted">Showing ${rows.length} rows</p>`}
 function bars(obj,fmt=v=>v){let max=Math.max(...Object.values(obj),1);return Object.entries(obj).sort((a,b)=>b[1]-a[1]).map(([k,v])=>`<div class="row"><span>${esc(k)}</span><b>${fmt(v)}</b></div><div class="bar"><i style="width:${v/max*100}%"></i></div>`).join("")}
 function agg(a,kf,vf=x=>1){return a.reduce((m,x)=>{let k=typeof kf==="function"?kf(x):x[kf];m[k]=(m[k]||0)+(typeof vf==="function"?vf(x):Number(x[vf]||0));return m},{})}
 function monthlyChart(){let m={};D.i.forEach(x=>{let k=String(x["Invoice Date"]).slice(0,7);if(!k)return;m[k]=m[k]||{b:0,r:0};m[k].b+=Number(x.Amount||0);m[k].r+=Number(x["Amount Received"]||0)});let ks=Object.keys(m).sort().slice(-12),max=Math.max(...ks.flatMap(k=>[m[k].b,m[k].r]),1);
@@ -45758,7 +45802,7 @@ function monthlyFlow(){let m={};D.i.forEach(x=>{let k=String(x["Invoice Date"]).
  let grid=[0,.5,1].map(f=>`<line x1="${L}" y1="${Y(max*f)}" x2="${W-R}" y2="${Y(max*f)}" stroke="#1e293b" stroke-dasharray="3 5"/><text x="${L-6}" y="${Y(max*f)+4}" fill="#94a3b8" font-size="10" text-anchor="end">$${Math.round(max*f/1000)}k</text>`).join("");
  let cols=ks.map((k,i)=>{let v=m[k],x=L+i*gw+gw/2,paid=v.inv*PAID_RATIO;
   return `<rect x="${x-bw-1}" y="${Y(v.inv)}" width="${bw}" height="${Y(0)-Y(v.inv)}" rx="3" fill="#2dd4bf"><title>${k} Invoiced ${money(v.inv)} · Paid ${money(paid)} · Due ${money(v.due)}</title></rect><rect x="${x+1}" y="${Y(v.recv)}" width="${bw}" height="${Y(0)-Y(v.recv)}" rx="3" fill="#38bdf8"><title>${k} Received ${money(v.recv)}</title></rect><text x="${x}" y="${H-18}" fill="#94a3b8" font-size="10" text-anchor="middle">${k.slice(5)}</text><text x="${x}" y="${H-6}" fill="#64748b" font-size="9" text-anchor="middle">${k.slice(2,4)}</text>`}).join("");
- return `<div class="legend"><span><i style="background:#2dd4bf"></i>Invoiced</span><span><i style="background:#38bdf8"></i>Received</span><span class="muted">hover a bar for paid / due</span></div><svg viewBox="0 0 ${W} ${H}" width="100%" height="240" role="img" aria-label="Monthly invoiced versus received fictional chart">${grid}${cols}</svg>`}
+ return `<div class="legend"><span><i style="background:#2dd4bf"></i>Invoiced</span><span><i style="background:#38bdf8"></i>Received</span><span class="muted">hover a bar for paid / due</span></div><div class="chart-scroll"><svg viewBox="0 0 ${W} ${H}" width="100%" height="240" role="img" aria-label="Monthly invoiced versus received fictional chart">${grid}${cols}</svg></div><p class="chart-hint">Scroll chart sideways to see all months.</p>`}
 function clientFlow(){let names=Object.fromEntries(D.c.map(c=>[c["Client ID"],c["Client Name"]]));let m={};D.i.forEach(x=>{let k=names[x["Client ID"]]||x["Client ID"];m[k]=m[k]||{inv:0,recv:0,due:0};m[k].inv+=Number(x.Amount||0);m[k].recv+=Number(x["Amount Received"]||0);m[k].due+=Number(x.Balance||0)});
  return Object.entries(m).sort((a,b)=>b[1].inv-a[1].inv).map(([k,v])=>{let pct=v.inv?v.recv/v.inv*100:0;
   return `<div style="padding:10px 0;border-bottom:1px solid #1f2937"><div class="row" style="border:0;padding:0 0 6px"><span><b>${esc(k)}</b></span><b>${money(v.inv)}</b></div><div class="bar alt"><i style="width:${pct}%"></i></div><div class="muted" style="font-size:12px;margin-top:5px">Received ${money(v.recv)} (${pct.toFixed(0)}%) · <span style="color:#fb7185">Due ${money(v.due)}</span></div></div>`}).join("")}
@@ -45786,8 +45830,8 @@ function overTimeChart(){let m={};let ensure=k=>m[k]=m[k]||{inv:0,recv:0,paid:0}
  let labels=rows.map((r,i)=>i%2||rows.length<8?`<text x="${X(i)}" y="${H-16}" fill="#94a3b8" font-size="11" text-anchor="middle">${r.k.slice(2)}</text>`:"").join("");
  let last=rows[rows.length-1],due=last.inv-last.recv;
  return `<div class="legend">${series.map(x=>`<span><i style="background:${x[3]}"></i>${x[0]} (cumulative)</span>`).join("")}<span>Due gap: <b style="color:#fb7185">${money(due)}</b></span></div>
- <div style="overflow:auto"><svg viewBox="0 0 ${W} ${H}" width="100%" height="340" role="img" aria-label="Cumulative receivable received paid over time fictional chart">${defs}${grid}${areas}${labels}</svg></div>
- <p class="muted">Cumulative fictional cash flow, last ${rows.length} months. Receivable = invoiced; Received = payments received; Paid = fictional modelled contractor-paid share. Gap between Receivable and Received = due. Hover points for monthly + cumulative values.</p>`}
+ <div class="chart-scroll" style="overflow:auto"><svg viewBox="0 0 ${W} ${H}" width="100%" height="340" role="img" aria-label="Cumulative receivable received paid over time fictional chart">${defs}${grid}${areas}${labels}</svg></div>
+ <p class="muted">Cumulative fictional cash flow, last ${rows.length} months. Receivable = invoiced; Received = payments received; Paid = fictional modelled contractor-paid share. Gap between Receivable and Received = due. Tap or hover points for monthly + cumulative values.</p><p class="chart-hint">Scroll chart sideways to see all months.</p>`}
 function clientEfficiency(){let names=Object.fromEntries(D.c.map(c=>[c["Client ID"],c["Client Name"]]));let m={};D.i.forEach(x=>{let k=names[x["Client ID"]]||x["Client ID"];m[k]=m[k]||{b:0,r:0};m[k].b+=Number(x.Amount||0);m[k].r+=Number(x["Amount Received"]||0)});let o={};Object.entries(m).forEach(([k,v])=>o[k]=v.b?+(v.r/v.b*100).toFixed(1):0);return bars(o,v=>v+"% received")}
 function agingBuckets(open){let asof=new Date(D.asof),o={"Not due yet":0,"1–30 days overdue":0,"31–60 days overdue":0,"61–90 days overdue":0,"90+ days overdue":0};
  open.forEach(x=>{let d=Math.floor((asof-new Date(x["Due Date"]))/864e5),k=d<=0?"Not due yet":d<=30?"1–30 days overdue":d<=60?"31–60 days overdue":d<=90?"61–90 days overdue":"90+ days overdue";o[k]+=Number(x.Balance||0)});return bars(o,v=>money(v))}
@@ -45796,7 +45840,7 @@ function duePressure(act){let asof=new Date(D.asof),o={"Overdue":0,"Due in 7 day
 function kpis(){let billed=sum(D.i,"Amount"),recv=sum(D.i,"Amount Received"),active=D.w.filter(x=>!["Closed","Cancelled"].includes(x.Status)).length;
  let ready=D.w.filter(x=>x.Status.includes("Ready")).length,qc=D.w.filter(x=>x.Status.includes("QC Hold")).length;
  $("#kpis").innerHTML=[[active,"Active work orders"],[ready+" / "+qc,"Ready / QC Hold"],[money(billed),"Billed (fictional)"],[money(recv)+" · "+(recv/billed*100).toFixed(1)+"%","Received"]].map(x=>`<div class="panel kpi"><span>${x[1]}</span><b>${x[0]}</b></div>`).join("")}
-function render(){ $("#title").textContent=cur; document.querySelectorAll("nav button").forEach(b=>b.classList.toggle("active",b.textContent===cur)); kpis(); let v="";
+function render(){ $("#title").textContent=cur; document.querySelectorAll("nav button").forEach(b=>b.classList.toggle("active",b.textContent===cur)); if(innerWidth<=640){let ab=document.querySelector("nav button.active");if(ab)ab.scrollIntoView({inline:"center",block:"nearest"})} kpis(); let v="";
  if(cur==="Action Queue"){let act=D.w.filter(x=>!["Closed","Cancelled"].includes(x.Status)).sort((a,b)=>String(a["Due Date"]).localeCompare(b["Due Date"]));
   v=`<div class="grid"><div class="panel"><h2>Needs action first</h2>${table(act,[["WO","WO Number"],["Address","Property Address"],["Type","WO Type"],["Due","Due Date"],["Status","Status",r=>pill(r.Status)],["Crew","Crew Name"]],25)}</div>
   <div><div class="panel"><h2>Status mix</h2>${bars(counts(D.w,"Status"))}</div><br><div class="panel"><h2>Due pressure</h2>${duePressure(act)}</div><br><div class="panel"><h2>Follow-up problems</h2>${D.pr.map(p=>`<div class="row"><span>${esc(p.Title)}</span>${pill(p.Priority)}</div>`).join("")}</div></div></div>`}
